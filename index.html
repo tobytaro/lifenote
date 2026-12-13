@@ -588,16 +588,10 @@
       line-height: 1.6;
     }
 
-    /* Gentle Reveal on Scroll */
+    /* Always visible — never trap images at opacity: 0 on mobile/Safari */
     .reveal {
-      opacity: 0;
-      transform: translateY(16px);
-      transition: opacity 0.7s var(--ease), transform 0.7s var(--ease);
-    }
-
-    .reveal.in {
       opacity: 1;
-      transform: translateY(0);
+      transform: none;
     }
 
     /* Lightbox with Mobile-Friendly Close Button */
@@ -859,7 +853,7 @@
       <div class="duo-spread">
         <figure class="figure reveal">
           <div class="figure-img" data-lightbox-src="assets/duo-outer-list.jpg">
-            <img src="assets/duo-outer-list.jpg" alt="iPhone Duo Closed Outer Display" loading="lazy" />
+            <img src="assets/duo-outer-list.jpg" alt="iPhone Duo Closed Outer Display" />
           </div>
           <div class="fig-meta">
             <span class="fig-idx">01</span>
@@ -870,7 +864,7 @@
 
         <figure class="figure reveal">
           <div class="figure-img" data-lightbox-src="assets/duo-half-split.jpg">
-            <img src="assets/duo-half-split.jpg" alt="iPhone Duo Half-Open 50/50 Split" loading="lazy" />
+            <img src="assets/duo-half-split.jpg" alt="iPhone Duo Half-Open 50/50 Split" />
           </div>
           <div class="fig-meta">
             <span class="fig-idx">02</span>
@@ -881,7 +875,7 @@
 
         <figure class="figure reveal">
           <div class="figure-img" data-lightbox-src="assets/duo-open-split.jpg">
-            <img src="assets/duo-open-split.jpg" alt="iPhone Duo Fully Open Dual-Column Reading" loading="lazy" />
+            <img src="assets/duo-open-split.jpg" alt="iPhone Duo Fully Open Dual-Column Reading" />
           </div>
           <div class="fig-meta">
             <span class="fig-idx">03</span>
@@ -909,7 +903,7 @@
       <div class="phone-trio">
         <div class="phone-item reveal">
           <div class="phone-shell" data-lightbox-src="assets/iphone-list.jpg">
-            <img src="assets/iphone-list.jpg" alt="Titleless Rice-Paper Journal Stream" loading="lazy" />
+            <img src="assets/iphone-list.jpg" alt="Titleless Rice-Paper Journal Stream" />
           </div>
           <div class="phone-caption-idx">01 · STREAM</div>
           <h3 data-i18n="craft.p1.t">Titleless Journal</h3>
@@ -918,7 +912,7 @@
 
         <div class="phone-item elevated reveal">
           <div class="phone-shell" data-lightbox-src="assets/iphone-poster.jpg">
-            <img src="assets/iphone-poster.jpg" alt="Editorial Monograph Poster Studio" loading="lazy" />
+            <img src="assets/iphone-poster.jpg" alt="Editorial Monograph Poster Studio" />
           </div>
           <div class="phone-caption-idx">02 · MONOGRAPH</div>
           <h3 data-i18n="craft.p2.t">Editorial Posters</h3>
@@ -927,7 +921,7 @@
 
         <div class="phone-item reveal">
           <div class="phone-shell" data-lightbox-src="assets/iphone-detail.jpg">
-            <img src="assets/iphone-detail.jpg" alt="Offline Voice Transcription and Ambient Colophon" loading="lazy" />
+            <img src="assets/iphone-detail.jpg" alt="Offline Voice Transcription and Ambient Colophon" />
           </div>
           <div class="phone-caption-idx">03 · VOICE</div>
           <h3 data-i18n="craft.p3.t">Offline Transcription</h3>
@@ -951,7 +945,7 @@
       <div class="book-spread">
         <figure class="figure reveal">
           <div class="figure-img" data-lightbox-src="assets/duo-open-calendar.jpg">
-            <img src="assets/duo-open-calendar.jpg" alt="Split Warm Paper Calendar on iPhone Duo" loading="lazy" />
+            <img src="assets/duo-open-calendar.jpg" alt="Split Warm Paper Calendar on iPhone Duo" />
           </div>
           <div class="fig-meta">
             <span class="fig-idx">01</span>
@@ -962,7 +956,7 @@
 
         <figure class="figure reveal">
           <div class="figure-img" data-lightbox-src="assets/duo-open-map.jpg">
-            <img src="assets/duo-open-map.jpg" alt="Widescreen Footprint Map on iPhone Duo" loading="lazy" />
+            <img src="assets/duo-open-map.jpg" alt="Widescreen Footprint Map on iPhone Duo" />
           </div>
           <div class="fig-meta">
             <span class="fig-idx">02</span>
@@ -1065,17 +1059,6 @@
     lightbox.addEventListener("click", closeLightbox);
     lightboxClose.addEventListener("click", e => { e.stopPropagation(); closeLightbox(); });
     document.addEventListener("keydown", e => { if (e.key === "Escape") closeLightbox(); });
-
-    // Gentle scroll reveal
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(en => {
-        if (en.isIntersecting) {
-          en.target.classList.add("in");
-          io.unobserve(en.target);
-        }
-      });
-    }, { threshold: 0.05 });
-    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 
     // Bilingual EN / ZH (updates both desktop & mobile Hero art)
     const i18n = {
