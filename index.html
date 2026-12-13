@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LifeNote 4.1 — Warm Paper Private Journal · Crafted for iPhone Duo</title>
-  <meta name="description" content="A calm, local-first Warm Paper journal maintained since 2011. Now rebuilt with native 3-posture iPhone Duo design, 100% offline voice transcription, Monograph Posters, and lossless Vault data sovereignty." />
+  <meta name="description" content="A calm, local-first Warm Paper journal since 2011. Native 3-posture iPhone Duo design, 100% offline voice transcription, and Monograph Posters." />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://tobytaro.github.io/lifenote/" />
   <meta property="og:title" content="LifeNote 4.1 — Warm Paper Private Journal for iPhone & iPhone Duo" />
-  <meta property="og:description" content="15 years of independent craft. Warm rice-paper aesthetic, native 3-posture iPhone Duo support, 100% offline voice transcription, and zero accounts or tracking." />
+  <meta property="og:description" content="15 years of independent craft. Warm rice-paper aesthetic, native 3-posture iPhone Duo support, and 100% offline voice transcription." />
   <meta property="og:image" content="https://tobytaro.github.io/lifenote/assets/og-cover.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="LifeNote 4.1 — Warm Paper Private Journal" />
@@ -34,12 +34,12 @@
       --pill: #F2EDE6;
       --shadow-sm: 0 8px 24px rgba(31, 24, 16, 0.06);
       --shadow-md: 0 22px 54px rgba(31, 24, 16, 0.11);
-      --shadow-lg: 0 32px 76px rgba(31, 24, 16, 0.16);
+      --shadow-lg: 0 30px 72px rgba(31, 24, 16, 0.15);
       --serif: ui-serif, "New York", Georgia, "Songti SC", "Noto Serif CJK SC", serif;
       --sans: ui-sans-serif, -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
       --mono: ui-monospace, "SF Mono", Menlo, monospace;
-      --radius-lg: 26px;
-      --radius-md: 18px;
+      --radius-lg: 24px;
+      --radius-md: 16px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -47,31 +47,31 @@
 
     body {
       background:
-        radial-gradient(60% 45% at 18% 8%, rgba(200, 100, 59, 0.075), transparent 68%),
-        radial-gradient(55% 42% at 85% 24%, rgba(214, 198, 176, 0.18), transparent 65%),
+        radial-gradient(60% 45% at 18% 6%, rgba(200, 100, 59, 0.07), transparent 68%),
+        radial-gradient(55% 42% at 85% 20%, rgba(214, 198, 176, 0.16), transparent 65%),
         linear-gradient(180deg, var(--canvas-hi) 0%, var(--canvas) 35%, var(--canvas-sec) 100%);
       color: var(--ink);
-      line-height: 1.6;
+      line-height: 1.55;
       overflow-x: hidden;
     }
 
     a { color: inherit; text-decoration: none; }
 
-    /* Navigation */
+    /* Compact Sticky Nav */
     .nav-wrap {
       position: sticky;
       top: 0;
       z-index: 50;
       backdrop-filter: saturate(180%) blur(20px);
       -webkit-backdrop-filter: saturate(180%) blur(20px);
-      background: rgba(250, 248, 245, 0.80);
+      background: rgba(250, 248, 245, 0.84);
       border-bottom: 1px solid rgba(230, 224, 214, 0.72);
     }
 
     .nav {
-      max-width: 1140px;
+      max-width: 1160px;
       margin: 0 auto;
-      padding: 14px 24px;
+      padding: 11px 24px;
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -81,20 +81,20 @@
     .brand {
       display: flex;
       align-items: center;
-      gap: 11px;
+      gap: 10px;
     }
 
     .brand img {
-      width: 34px;
-      height: 34px;
-      border-radius: 9px;
-      box-shadow: 0 3px 10px rgba(29, 27, 25, 0.12);
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(29, 27, 25, 0.12);
       border: 1px solid rgba(230, 224, 214, 0.9);
     }
 
     .brand-name {
       font-family: var(--serif);
-      font-size: 20px;
+      font-size: 19px;
       font-weight: 600;
       letter-spacing: -0.02em;
     }
@@ -113,26 +113,20 @@
       display: flex;
       align-items: center;
       gap: 24px;
-      font-size: 14px;
+      font-size: 13.5px;
       color: var(--ink-sec);
     }
 
     .nav-links a:hover { color: var(--ink); }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
 
     .lang-btn {
       font-family: var(--sans);
       font-size: 13px;
       font-weight: 500;
       color: var(--ink-sec);
-      background: rgba(255, 255, 255, 0.85);
+      background: rgba(255, 255, 255, 0.9);
       border: 1px solid var(--border);
-      padding: 7px 13px;
+      padding: 6px 14px;
       border-radius: 999px;
       cursor: pointer;
       transition: all 0.18s ease;
@@ -140,164 +134,61 @@
 
     .lang-btn:hover { color: var(--ink); border-color: #cfc6b8; background: #fff; }
 
-    .btn-primary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      background: var(--accent);
-      color: #fff;
-      font-weight: 500;
-      font-size: 14px;
-      padding: 9px 18px;
-      border-radius: 999px;
-      box-shadow: 0 8px 20px rgba(200, 100, 59, 0.28);
-      transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
-    }
-
-    .btn-primary:hover {
-      background: var(--accent-hover);
-      transform: translateY(-1px);
-      box-shadow: 0 12px 26px rgba(200, 100, 59, 0.34);
-    }
-
-    .btn-secondary {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      background: rgba(255, 255, 255, 0.92);
-      color: var(--ink);
-      border: 1px solid var(--border);
-      font-weight: 500;
-      font-size: 15px;
-      padding: 13px 24px;
-      border-radius: 999px;
-      box-shadow: var(--shadow-sm);
-      transition: transform 0.18s ease, border-color 0.18s ease;
-    }
-
-    .btn-secondary:hover { transform: translateY(-1px); border-color: #c9bfb0; }
-
-    .btn-lg { font-size: 15px; padding: 13px 26px; }
-
-    /* Container & Sections */
     .container {
-      max-width: 1140px;
+      max-width: 1160px;
       margin: 0 auto;
       padding: 0 24px;
     }
 
-    section { padding: 84px 0; }
-
-    /* Editorial Pill */
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      background: rgba(255, 255, 255, 0.92);
-      border: 1px solid var(--border);
-      padding: 7px 16px;
-      border-radius: 999px;
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--ink-sec);
-      box-shadow: 0 4px 14px rgba(31, 24, 16, 0.05);
-      margin-bottom: 22px;
+    /* Visual-First Hero: Immediate Cinema Video + Duo Visual Above the Fold */
+    .hero {
+      padding: 26px 0 42px;
     }
 
-    .eyebrow .dot {
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px 20px;
+      margin-bottom: 18px;
+    }
+
+    .hero-top h1 {
+      font-family: var(--serif);
+      font-size: clamp(26px, 3.2vw, 38px);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .hero-top .hero-sub {
+      font-size: 14.5px;
+      color: var(--ink-sec);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .hero-top .dot {
       width: 7px;
       height: 7px;
       border-radius: 50%;
       background: var(--accent);
+      flex-shrink: 0;
     }
 
-    /* Hero */
-    .hero {
-      padding: 72px 0 56px;
-      text-align: center;
-    }
-
-    .hero h1 {
-      font-family: var(--serif);
-      font-size: clamp(40px, 6vw, 72px);
-      font-weight: 600;
-      line-height: 1.07;
-      letter-spacing: -0.025em;
-      max-width: 860px;
-      margin: 0 auto 22px;
-      color: var(--ink);
-    }
-
-    .hero p.lead {
-      font-size: clamp(17px, 2vw, 20px);
-      color: var(--ink-sec);
-      max-width: 680px;
-      margin: 0 auto 34px;
-      line-height: 1.62;
-    }
-
-    .hero-cta {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 14px;
-      margin-bottom: 18px;
-    }
-
-    .hero-meta {
-      font-size: 13px;
-      color: var(--ink-ter);
-      margin-bottom: 48px;
-      font-variant-numeric: tabular-nums;
-    }
-
-    .hero-visual {
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      background: var(--card);
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow-lg);
-      cursor: zoom-in;
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .hero-visual:hover { transform: translateY(-3px); }
-    .hero-visual img { display: block; width: 100%; height: auto; }
-
-    /* Section Headers */
-    .sec-head {
-      text-align: center;
-      max-width: 720px;
-      margin: 0 auto 48px;
-    }
-
-    .sec-head h2 {
-      font-family: var(--serif);
-      font-size: clamp(30px, 4.2vw, 48px);
-      font-weight: 600;
-      line-height: 1.14;
-      letter-spacing: -0.02em;
-      margin-bottom: 14px;
-    }
-
-    .sec-head p {
-      font-size: 17px;
-      color: var(--ink-sec);
-    }
-
-    /* Cinema Video Showcase */
+    /* Stage: Primary 16:9 Cinema Showcase */
     .video-card {
       position: relative;
-      max-width: 980px;
-      margin: 0 auto;
+      width: 100%;
       border-radius: var(--radius-lg);
       overflow: hidden;
       background: #141210;
       border: 1px solid var(--border);
       box-shadow: var(--shadow-lg);
       aspect-ratio: 16 / 9;
+      max-height: 74vh;
     }
 
     .video-poster {
@@ -317,12 +208,11 @@
       object-fit: cover;
       display: block;
       transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1), filter 0.3s ease;
-      filter: brightness(0.92);
     }
 
     .video-poster:hover img {
-      transform: scale(1.025);
-      filter: brightness(1.0);
+      transform: scale(1.02);
+      filter: brightness(1.04);
     }
 
     .play-badge {
@@ -332,19 +222,19 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      gap: 14px;
-      background: radial-gradient(circle at center, rgba(16, 12, 9, 0.25), rgba(16, 12, 9, 0.48));
+      gap: 12px;
+      background: radial-gradient(circle at center, rgba(16, 12, 9, 0.14), rgba(16, 12, 9, 0.38));
     }
 
     .play-circle {
-      width: 82px;
-      height: 82px;
+      width: 78px;
+      height: 78px;
       border-radius: 50%;
       background: rgba(200, 100, 59, 0.94);
       backdrop-filter: blur(12px);
       display: grid;
       place-items: center;
-      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.38), 0 0 0 10px rgba(255, 255, 255, 0.16);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.38), 0 0 0 10px rgba(255, 255, 255, 0.18);
       transition: transform 0.24s ease, background 0.2s ease;
     }
 
@@ -353,18 +243,17 @@
       background: var(--accent);
     }
 
-    .play-circle svg { width: 28px; height: 28px; fill: #fff; margin-left: 4px; }
+    .play-circle svg { width: 26px; height: 26px; fill: #fff; margin-left: 4px; }
 
     .play-label {
-      color: rgba(252, 249, 243, 0.95);
-      font-size: 14px;
+      color: rgba(252, 249, 243, 0.96);
+      font-size: 13.5px;
       font-weight: 500;
-      letter-spacing: 0.02em;
-      background: rgba(22, 18, 14, 0.62);
+      background: rgba(22, 18, 14, 0.60);
       backdrop-filter: blur(10px);
-      padding: 6px 16px;
+      padding: 6px 15px;
       border-radius: 999px;
-      border: 1px solid rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.2);
     }
 
     .video-card iframe {
@@ -375,49 +264,83 @@
       border: 0;
     }
 
-    .video-caption {
-      text-align: center;
-      margin-top: 18px;
-      font-size: 14px;
+    .stage-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--ink-ter);
+    }
+
+    .stage-bar a {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    /* Sections */
+    section { padding: 54px 0; }
+
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px 24px;
+      margin-bottom: 24px;
+    }
+
+    .sec-head h2 {
+      font-family: var(--serif);
+      font-size: clamp(24px, 3vw, 34px);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+    }
+
+    .sec-head p {
+      font-size: 15px;
       color: var(--ink-sec);
     }
 
-    .video-caption a {
-      color: var(--accent);
-      font-weight: 500;
-      border-bottom: 1px solid rgba(200, 100, 59, 0.35);
-      padding-bottom: 1px;
+    /* Duo Full-Width Hero Banner */
+    .duo-banner {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: var(--card);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      cursor: zoom-in;
+      margin-bottom: 24px;
+      transition: transform 0.3s ease;
     }
 
-    /* Duo 3-Posture Grid */
+    .duo-banner:hover { transform: translateY(-2px); }
+    .duo-banner img { display: block; width: 100%; height: auto; }
+
+    /* Visual Cards */
     .duo-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 24px;
+      gap: 20px;
     }
 
     .card {
-      background: rgba(255, 255, 255, 0.90);
+      background: rgba(255, 255, 255, 0.92);
       border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 24px;
+      border-radius: var(--radius-md);
+      overflow: hidden;
       box-shadow: var(--shadow-sm);
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      transition: transform 0.26s ease, box-shadow 0.26s ease;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
 
-    .card:hover {
-      transform: translateY(-4px);
-      box-shadow: var(--shadow-md);
-    }
+    .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
 
     .card-shot {
-      border-radius: 16px;
       overflow: hidden;
       background: var(--canvas-sec);
-      border: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
       aspect-ratio: 4 / 3;
       cursor: zoom-in;
     }
@@ -433,222 +356,152 @@
 
     .card:hover .card-shot img { transform: scale(1.03); }
 
+    .card-body { padding: 16px 18px 18px; }
+
     .card-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      width: fit-content;
       font-family: var(--mono);
       font-size: 11px;
       font-weight: 600;
-      letter-spacing: 0.03em;
       color: var(--accent);
-      background: var(--accent-soft);
-      padding: 4px 10px;
-      border-radius: 999px;
       text-transform: uppercase;
+      letter-spacing: 0.04em;
     }
 
     .card h3 {
       font-family: var(--serif);
-      font-size: 22px;
+      font-size: 19px;
       font-weight: 600;
-      letter-spacing: -0.015em;
+      margin: 4px 0 5px;
     }
 
     .card p {
-      font-size: 15px;
+      font-size: 13.5px;
       color: var(--ink-sec);
-      line-height: 1.58;
     }
 
-    /* iPhone Trio Feature Showcase */
+    /* iPhone Trio Gallery */
     .iphone-showcase {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 28px;
-      align-items: start;
+      gap: 22px;
     }
 
     .phone-card {
-      background: rgba(255, 255, 255, 0.90);
+      background: rgba(255, 255, 255, 0.92);
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 26px 24px 28px;
+      padding: 22px 20px 20px;
       box-shadow: var(--shadow-sm);
       text-align: center;
-      transition: transform 0.26s ease, box-shadow 0.26s ease;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
     }
 
-    .phone-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
+    .phone-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
 
     .phone-frame {
       width: 100%;
-      max-width: 264px;
-      margin: 0 auto 22px;
-      border-radius: 34px;
-      padding: 8px;
+      max-width: 256px;
+      margin: 0 auto 16px;
+      border-radius: 32px;
+      padding: 7px;
       background: linear-gradient(145deg, #2d2a27, #151413);
-      box-shadow: 0 22px 44px rgba(29, 27, 25, 0.20);
+      box-shadow: 0 18px 38px rgba(29, 27, 25, 0.18);
       cursor: zoom-in;
     }
 
     .phone-frame img {
       display: block;
       width: 100%;
-      border-radius: 27px;
+      border-radius: 26px;
       background: var(--canvas);
     }
 
     .phone-card h3 {
       font-family: var(--serif);
-      font-size: 21px;
+      font-size: 18.5px;
       font-weight: 600;
-      margin-bottom: 8px;
+      margin-bottom: 4px;
     }
 
     .phone-card p {
-      font-size: 14.5px;
+      font-size: 13.5px;
       color: var(--ink-sec);
-      line-height: 1.56;
     }
 
-    /* Widescreen Duo Gallery (2 columns) */
+    /* Widescreen 2-up */
     .wide-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 26px;
-      margin-top: 28px;
-    }
-
-    .wide-shot {
-      aspect-ratio: 16 / 11;
-    }
-
-    /* Privacy & Founding Pro Grid */
-    .principles-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
       gap: 22px;
+      margin-top: 22px;
     }
 
-    .principle {
+    .wide-shot { aspect-ratio: 16 / 11; }
+
+    /* Compact Key Facts Strip */
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .fact {
       background: rgba(255, 255, 255, 0.88);
       border: 1px solid var(--border);
       border-radius: var(--radius-md);
-      padding: 28px;
+      padding: 20px;
       box-shadow: var(--shadow-sm);
     }
 
-    .principle-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 12px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      display: grid;
-      place-items: center;
-      margin-bottom: 16px;
-      font-size: 20px;
-    }
-
-    .principle h3 {
-      font-family: var(--serif);
-      font-size: 21px;
-      font-weight: 600;
-      margin-bottom: 8px;
-    }
-
-    .principle p {
-      font-size: 15px;
-      color: var(--ink-sec);
-      line-height: 1.62;
-    }
-
-    /* Pricing / Founding Pro Banner */
-    .pro-banner {
-      margin-top: 32px;
-      background: linear-gradient(135deg, #FFFFFF 0%, #F7F3EC 100%);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 36px 40px;
-      box-shadow: var(--shadow-md);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    .pro-banner h3 {
-      font-family: var(--serif);
-      font-size: 28px;
-      font-weight: 600;
-      margin-bottom: 8px;
-    }
-
-    .pro-banner p {
-      font-size: 15.5px;
-      color: var(--ink-sec);
-      max-width: 660px;
-    }
-
-    .pro-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 14px;
-    }
-
-    .pro-pill {
+    .fact-k {
       font-family: var(--mono);
-      font-size: 12.5px;
-      background: var(--pill);
-      border: 1px solid var(--border);
-      color: var(--ink);
-      padding: 6px 13px;
-      border-radius: 999px;
-    }
-
-    .pro-pill.highlight {
-      background: var(--accent-soft);
-      border-color: rgba(200, 100, 59, 0.35);
+      font-size: 11px;
       color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
       font-weight: 600;
+      margin-bottom: 6px;
     }
 
-    /* Footer Colophon */
+    .fact h3 {
+      font-family: var(--serif);
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+
+    .fact p {
+      font-size: 13.5px;
+      color: var(--ink-sec);
+    }
+
+    /* Footer */
     footer {
       border-top: 1px solid var(--border);
-      padding: 56px 24px 68px;
+      padding: 40px 24px 52px;
       text-align: center;
       color: var(--ink-sec);
     }
 
     .colophon-mark {
       font-family: var(--mono);
-      font-size: 12px;
+      font-size: 11.5px;
       letter-spacing: 0.16em;
       color: var(--ink-ter);
-      margin-bottom: 18px;
-      text-transform: uppercase;
+      margin-bottom: 14px;
     }
 
     .footer-links {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 22px;
-      font-size: 14px;
-      margin-bottom: 18px;
+      gap: 20px;
+      font-size: 13.5px;
+      margin-bottom: 14px;
     }
 
     .footer-links a:hover { color: var(--accent); }
-
-    .footer-note {
-      font-size: 13px;
-      color: var(--ink-ter);
-    }
+    .footer-note { font-size: 12.5px; color: var(--ink-ter); }
 
     /* Lightbox */
     .lightbox {
@@ -669,24 +522,25 @@
     .lightbox img {
       max-width: 94vw;
       max-height: 90vh;
-      border-radius: 18px;
+      border-radius: 16px;
       box-shadow: 0 32px 90px rgba(0, 0, 0, 0.55);
     }
 
-    /* Responsive */
     @media (max-width: 920px) {
-      .duo-grid, .iphone-showcase, .wide-grid, .principles-grid {
-        grid-template-columns: 1fr;
-      }
+      .duo-grid, .iphone-showcase, .wide-grid { grid-template-columns: 1fr; }
+      .facts-grid { grid-template-columns: repeat(2, 1fr); }
       .nav-links { display: none; }
-      section { padding: 62px 0; }
-      .pro-banner { padding: 28px 24px; }
+      section { padding: 40px 0; }
+    }
+
+    @media (max-width: 520px) {
+      .facts-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Top Navigation -->
+  <!-- Compact Navigation -->
   <div class="nav-wrap">
     <nav class="nav">
       <a href="#" class="brand">
@@ -697,78 +551,53 @@
       <div class="nav-links">
         <a href="#film" data-i18n="nav.film">Film</a>
         <a href="#duo" data-i18n="nav.duo">iPhone Duo</a>
-        <a href="#gallery" data-i18n="nav.gallery">Craft</a>
-        <a href="#privacy" data-i18n="nav.privacy">Privacy</a>
+        <a href="#gallery" data-i18n="nav.gallery">Screenshots</a>
+        <a href="#facts" data-i18n="nav.facts">Overview</a>
       </div>
-      <div class="nav-actions">
-        <button id="langToggle" class="lang-btn" type="button">中文</button>
-        <a class="btn-primary" href="#film" data-i18n="nav.cta">Watch Film</a>
-      </div>
+      <button id="langToggle" class="lang-btn" type="button">中文</button>
     </nav>
   </div>
 
-  <!-- Hero -->
-  <header class="hero">
+  <!-- Visual-First Hero: Film Immediately Above the Fold -->
+  <header class="hero" id="film">
     <div class="container">
-      <div class="eyebrow">
-        <span class="dot"></span>
-        <span data-i18n="hero.eyebrow">15 Years of Independent Craft · Coming Free Dec 29, 2026</span>
-      </div>
-      <h1 data-i18n="hero.title">Keep life’s quiet moments on warm paper.</h1>
-      <p class="lead" data-i18n="hero.lead">
-        Originally launched on the App Store in 2011, LifeNote returns in 4.1 with a Warm Paper redesign, 100% offline voice transcription, and native 3-posture iPhone Duo design.
-      </p>
-      <div class="hero-cta">
-        <a class="btn-primary btn-lg" href="#film" data-i18n="hero.ctaVideo">▶ Watch 30s Showcase</a>
-        <a class="btn-secondary" href="#duo" data-i18n="hero.ctaDuo">Explore iPhone Duo</a>
-      </div>
-      <div class="hero-meta" data-i18n="hero.meta">
-        iOS Exclusive · 6 Languages · 175 Territories · No Accounts · No Ads · No Tracking
-      </div>
-      <div class="hero-visual" data-lightbox-src="assets/hero-duo-en.jpg">
-        <img id="heroDuoImg" src="assets/hero-duo-en.jpg" alt="LifeNote 4.1 crafted for iPhone Duo across Closed, Half-Open, and Fully Open postures" />
-      </div>
-    </div>
-  </header>
-
-  <!-- 30s Live Motion Showcase Film -->
-  <section id="film">
-    <div class="container">
-      <div class="sec-head">
-        <div class="eyebrow"><span class="dot"></span><span data-i18n="film.eyebrow">30-Second Showcase Film</span></div>
-        <h2 data-i18n="film.title">Real interactions, felt in motion.</h2>
-        <p data-i18n="film.desc">
-          Watch live iOS screen captures of LifeNote 4.1 — from one-handed iPhone Duo outer display browsing and press-and-hold quick capture orbs to borderless magazine reading and Monograph Posters.
-        </p>
+      <div class="hero-top">
+        <h1 data-i18n="hero.title">Warm Paper Redesign · Crafted for iPhone Duo</h1>
+        <div class="hero-sub">
+          <span class="dot"></span>
+          <span data-i18n="hero.sub">Since 2011 · Free Download Dec 29, 2026</span>
+        </div>
       </div>
 
       <div class="video-card" id="videoCard">
-        <button class="video-poster" id="playVideoBtn" type="button" aria-label="Play LifeNote 4.1 Showcase Video">
-          <img src="assets/video-poster.jpg" alt="LifeNote 4.1 Showcase Video Poster" />
+        <button class="video-poster" id="playVideoBtn" type="button" aria-label="Play LifeNote 4.1 Showcase Film">
+          <img src="assets/video-poster.jpg" alt="LifeNote 4.1 Showcase Film Poster" />
           <div class="play-badge">
             <div class="play-circle">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
             </div>
-            <span class="play-label" data-i18n="film.playLabel">Play 1080p Showcase (0:32)</span>
+            <span class="play-label" data-i18n="film.playLabel">Play 30s Live Showcase (1080p)</span>
           </div>
         </button>
       </div>
-      <p class="video-caption">
-        <span data-i18n="film.caption">Prefer opening directly?</span>
-        <a href="https://youtu.be/TqkbtPRSg9U" target="_blank" rel="noopener">https://youtu.be/TqkbtPRSg9U ↗</a>
-      </p>
-    </div>
-  </section>
 
-  <!-- Native 3-Posture iPhone Duo -->
+      <div class="stage-bar">
+        <span data-i18n="hero.meta">iOS Exclusive · 6 Languages · 175 Territories · Local-First & Offline Voice</span>
+        <a href="https://youtu.be/TqkbtPRSg9U" target="_blank" rel="noopener">YouTube · youtu.be/TqkbtPRSg9U ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- iPhone Duo 3-Posture Visual Showcase -->
   <section id="duo">
     <div class="container">
       <div class="sec-head">
-        <div class="eyebrow"><span class="dot"></span><span data-i18n="duo.eyebrow">Crafted for iPhone Duo</span></div>
-        <h2 data-i18n="duo.title">Folded simplicity. Unfolded power.</h2>
-        <p data-i18n="duo.desc">
-          Every posture is designed from first principles — adapting fluidly in real time as you fold, hover, or open to a full book spread.
-        </p>
+        <h2 data-i18n="duo.title">Native 3-Posture iPhone Duo</h2>
+        <p data-i18n="duo.desc">Closed one-handed outer dock · Half-open 50/50 crease split · Fully open dual-column reading</p>
+      </div>
+
+      <div class="duo-banner" data-lightbox-src="assets/hero-duo-en.jpg">
+        <img id="heroDuoImg" src="assets/hero-duo-en.jpg" alt="LifeNote 4.1 on iPhone Duo — Closed, Half-Open, and Fully Open" />
       </div>
 
       <div class="duo-grid">
@@ -776,178 +605,134 @@
           <div class="card-shot" data-lightbox-src="assets/duo-outer-list.jpg">
             <img src="assets/duo-outer-list.jpg" alt="iPhone Duo Closed Outer Display" loading="lazy" />
           </div>
-          <span class="card-tag" data-i18n="duo.c1.tag">Closed · 5.4" Outer</span>
-          <h3 data-i18n="duo.c1.title">One-Handed Speed</h3>
-          <p data-i18n="duo.c1.desc">
-            A vertical Liquid Glass 3-tab side dock and detached terracotta "+" button align naturally to your thumb. Press and hold to fan out floating Camera & Voice orbs.
-          </p>
+          <div class="card-body">
+            <span class="card-tag" data-i18n="duo.c1.tag">Closed · 5.4" Outer</span>
+            <h3 data-i18n="duo.c1.title">Vertical Liquid Glass Dock</h3>
+            <p data-i18n="duo.c1.desc">One-handed side dock & long-press "+" Camera/Voice capture orbs.</p>
+          </div>
         </article>
 
         <article class="card">
           <div class="card-shot" data-lightbox-src="assets/duo-half-split.jpg">
-            <img src="assets/duo-half-split.jpg" alt="iPhone Duo Half-Open 50/50 Flex Split" loading="lazy" />
+            <img src="assets/duo-half-split.jpg" alt="iPhone Duo Half-Open 50/50 Split" loading="lazy" />
           </div>
-          <span class="card-tag" data-i18n="duo.c2.tag">Half-Open · Flex Split</span>
-          <h3 data-i18n="duo.c2.title">50/50 Along the Crease</h3>
-          <p data-i18n="duo.c2.desc">
-            Reads iOS native division reserved regions to split cleanly right along the hinge in both Book and Tabletop postures — like holding a paper pocket notebook.
-          </p>
+          <div class="card-body">
+            <span class="card-tag" data-i18n="duo.c2.tag">Half-Open · Flex Split</span>
+            <h3 data-i18n="duo.c2.title">50/50 Along the Hinge</h3>
+            <p data-i18n="duo.c2.desc">Uses iOS division reserved regions in Book & Tabletop postures.</p>
+          </div>
         </article>
 
         <article class="card">
           <div class="card-shot" data-lightbox-src="assets/duo-open-split.jpg">
             <img src="assets/duo-open-split.jpg" alt="iPhone Duo Fully Open Dual-Column Reading" loading="lazy" />
           </div>
-          <span class="card-tag" data-i18n="duo.c3.tag">Fully Open · 7.6" Inner</span>
-          <h3 data-i18n="duo.c3.title">Dual-Column Monograph</h3>
-          <p data-i18n="duo.c3.desc">
-            Browse your timeline on the left while reading full-bleed photos, ambient location imprints, and offline voice transcriptions on the right with vertical page-turn gestures.
-          </p>
+          <div class="card-body">
+            <span class="card-tag" data-i18n="duo.c3.tag">Fully Open · 7.6" Inner</span>
+            <h3 data-i18n="duo.c3.title">Dual-Column Monograph</h3>
+            <p data-i18n="duo.c3.desc">Timeline on the left, full-bleed photos & voice transcriptions on the right.</p>
+          </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- Warm Paper Gallery -->
+  <!-- Screenshots Gallery -->
   <section id="gallery">
     <div class="container">
       <div class="sec-head">
-        <div class="eyebrow"><span class="dot"></span><span data-i18n="gal.eyebrow">Warm Paper Editorial Craft</span></div>
-        <h2 data-i18n="gal.title">Every quiet memory, beautifully kept.</h2>
-        <p data-i18n="gal.desc">
-          No noisy forms, no algorithmic feeds — just warm rice paper, Apple’s New York serif, inline voice waveforms, collectible posters, and a map of everywhere you’ve been.
-        </p>
+        <h2 data-i18n="gal.title">Warm Paper Craft</h2>
+        <p data-i18n="gal.desc">Click any screenshot to inspect full resolution</p>
       </div>
 
       <div class="iphone-showcase">
         <article class="phone-card">
           <div class="phone-frame" data-lightbox-src="assets/iphone-list.jpg">
-            <img src="assets/iphone-list.jpg" alt="LifeNote Warm Paper Journal Stream on iPhone" loading="lazy" />
+            <img src="assets/iphone-list.jpg" alt="Warm Paper Journal Stream" loading="lazy" />
           </div>
-          <h3 data-i18n="gal.p1.title">Titleless Rice-Paper Stream</h3>
-          <p data-i18n="gal.p1.desc">
-            Full-bleed photos, inline terracotta voice waveforms, and a floating Liquid Glass dock keep your focus entirely on lived moments.
-          </p>
+          <h3 data-i18n="gal.p1.title">Rice-Paper Stream</h3>
+          <p data-i18n="gal.p1.desc">Titleless photo & voice cards with Liquid Glass dock.</p>
         </article>
 
         <article class="phone-card">
           <div class="phone-frame" data-lightbox-src="assets/iphone-detail.jpg">
-            <img src="assets/iphone-detail.jpg" alt="LifeNote Editorial Detail with Offline Voice Transcription" loading="lazy" />
+            <img src="assets/iphone-detail.jpg" alt="Editorial Detail with Offline Voice Transcription" loading="lazy" />
           </div>
-          <h3 data-i18n="gal.p2.title">100% Offline Voice & Detail</h3>
-          <p data-i18n="gal.p2.desc">
-            Record thoughts on a walk and read automatic on-device transcriptions alongside location & weather colophons — zero cloud uploads.
-          </p>
+          <h3 data-i18n="gal.p2.title">100% Offline Voice</h3>
+          <p data-i18n="gal.p2.desc">On-device Speech transcription & ambient location colophon.</p>
         </article>
 
         <article class="phone-card">
           <div class="phone-frame" data-lightbox-src="assets/iphone-poster.jpg">
-            <img src="assets/iphone-poster.jpg" alt="LifeNote Editorial Monograph Poster Studio" loading="lazy" />
+            <img src="assets/iphone-poster.jpg" alt="Monograph Poster Studio" loading="lazy" />
           </div>
-          <h3 data-i18n="gal.p3.title">Monograph Poster Studio</h3>
-          <p data-i18n="gal.p3.desc">
-            Turn any journal entry into a collectible print with Rice Paper, Linen, and Darkroom themes plus Single, Gallery, Collage, and Postcard layouts.
-          </p>
+          <h3 data-i18n="gal.p3.title">Monograph Posters</h3>
+          <p data-i18n="gal.p3.desc">Rice Paper, Linen & Darkroom prints in 4 editorial layouts.</p>
         </article>
       </div>
 
       <div class="wide-grid">
         <article class="card">
           <div class="card-shot wide-shot" data-lightbox-src="assets/duo-open-calendar.jpg">
-            <img src="assets/duo-open-calendar.jpg" alt="Split Calendar View on iPhone Duo" loading="lazy" />
+            <img src="assets/duo-open-calendar.jpg" alt="Split Calendar on iPhone Duo" loading="lazy" />
           </div>
-          <span class="card-tag" data-i18n="gal.w1.tag">Time · Split Calendar</span>
-          <h3 data-i18n="gal.w1.title">Warm Paper Calendar</h3>
-          <p data-i18n="gal.w1.desc">
-            Terracotta dots mark every remembered day. Tap any date to revisit that slice of life side-by-side on iPhone Duo or inline on iPhone.
-          </p>
+          <div class="card-body">
+            <span class="card-tag" data-i18n="gal.w1.tag">Calendar</span>
+            <h3 data-i18n="gal.w1.title">Split Warm Paper Calendar</h3>
+            <p data-i18n="gal.w1.desc">Month grid paired with live daily entries on iPhone Duo.</p>
+          </div>
         </article>
 
         <article class="card">
           <div class="card-shot wide-shot" data-lightbox-src="assets/duo-open-map.jpg">
             <img src="assets/duo-open-map.jpg" alt="Widescreen Footprint Map on iPhone Duo" loading="lazy" />
           </div>
-          <span class="card-tag" data-i18n="gal.w2.tag">Space · Footprint Map</span>
-          <h3 data-i18n="gal.w2.title">Footprint Map & Replay</h3>
-          <p data-i18n="gal.w2.desc">
-            Automatically clusters your photos and voice notes on a serene Apple Map — and replays your journeys with animated trails in LifeNote Pro.
-          </p>
+          <div class="card-body">
+            <span class="card-tag" data-i18n="gal.w2.tag">Footprint Map</span>
+            <h3 data-i18n="gal.w2.title">Widescreen Map & Replay</h3>
+            <p data-i18n="gal.w2.desc">Photo & voice pins across Apple Maps with animated journey replay.</p>
+          </div>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- Privacy, Data Sovereignty & Founding Pro -->
-  <section id="privacy">
+  <!-- Concise Editorial Overview -->
+  <section id="facts">
     <div class="container">
-      <div class="sec-head">
-        <div class="eyebrow"><span class="dot"></span><span data-i18n="priv.eyebrow">Local-First & Built to Last</span></div>
-        <h2 data-i18n="priv.title">Your memories belong solely to you.</h2>
-        <p data-i18n="priv.desc">
-          Maintained by one solo indie developer for 15 years — designed so your journal stays private, portable, and readable for decades to come.
-        </p>
-      </div>
-
-      <div class="principles-grid">
-        <div class="principle">
-          <div class="principle-icon">🔒</div>
-          <h3 data-i18n="priv.b1.title">No Accounts. No Ads. No Tracking.</h3>
-          <p data-i18n="priv.b1.desc">
-            Open LifeNote and start writing immediately. Entries stay strictly on your device and in your personal iCloud — never touched by third-party servers. Protected with Face ID / Touch ID and independent passcode lock.
-          </p>
+      <div class="facts-grid">
+        <div class="fact">
+          <div class="fact-k" data-i18n="f1.k">Privacy</div>
+          <h3 data-i18n="f1.t">Local-First</h3>
+          <p data-i18n="f1.d">No accounts, ads, or tracking. Face ID lock & 100% offline transcription.</p>
         </div>
-
-        <div class="principle">
-          <div class="principle-icon">🎙️</div>
-          <h3 data-i18n="priv.b2.title">On-Device Offline Intelligence</h3>
-          <p data-i18n="priv.b2.desc">
-            Voice transcription runs 100% locally via Apple’s Speech framework, EXIF dates and GPS coordinates load automatically via PhotoKit, and JournalingSuggestions gently helps you capture meaningful moments.
-          </p>
+        <div class="fact">
+          <div class="fact-k" data-i18n="f2.k">Data Sovereignty</div>
+          <h3 data-i18n="f2.t">Free Lossless Vault</h3>
+          <p data-i18n="f2.d">One-tap structured export & lossless migration back to 2011.</p>
         </div>
-
-        <div class="principle">
-          <div class="principle-icon">📦</div>
-          <h3 data-i18n="priv.b3.title">Free Lossless Vault (AI-Ready)</h3>
-          <p data-i18n="priv.b3.desc">
-            Export or import your entire archive — text, original photos, videos, audio, and metadata — as a clean structured LifeNote Vault anytime, permanently free. Never locked in.
-          </p>
+        <div class="fact">
+          <div class="fact-k" data-i18n="f3.k">Business Model</div>
+          <h3 data-i18n="f3.t">Free + StoreKit 2 Pro</h3>
+          <p data-i18n="f3.d">14-day annual trial, monthly & lifetime with Family Sharing.</p>
         </div>
-
-        <div class="principle">
-          <div class="principle-icon">📖</div>
-          <h3 data-i18n="priv.b4.title">15 Years of Lossless Continuity</h3>
-          <p data-i18n="priv.b4.desc">
-            Entries written as far back as 2011 migrate cleanly into 4.1 with zero data loss, alongside a 30-day Recently Deleted safety net and multi-version iCloud snapshot backup.
-          </p>
+        <div class="fact">
+          <div class="fact-k" data-i18n="f4.k">Legacy Tribute</div>
+          <h3 data-i18n="f4.t">Founding Pro</h3>
+          <p data-i18n="f4.d">Prior buyers automatically receive permanent Pro via AppTransaction.</p>
         </div>
-      </div>
-
-      <div class="pro-banner">
-        <div>
-          <h3 data-i18n="pro.title">Moving to Free in v4.1 — with Founding Pro Tribute</h3>
-          <p data-i18n="pro.desc">
-            Core journaling, photos, offline voice transcription, Face ID lock, Calendar, Footprint Map, and lossless Vault export/import are permanently free. Upgrade to optional LifeNote Pro for iCloud Backup & Restore, Footprint Map Replay, and Linen & Darkroom Poster styles. Every user who purchased LifeNote prior to 4.1 automatically receives permanent Founding Pro via StoreKit 2.
-          </p>
-          <div class="pro-pills">
-            <span class="pro-pill highlight" data-i18n="pro.p1">Free Download · Dec 29, 2026</span>
-            <span class="pro-pill" data-i18n="pro.p2">Annual · 14-Day Free Trial</span>
-            <span class="pro-pill" data-i18n="pro.p3">Monthly & Early-Bird Lifetime</span>
-            <span class="pro-pill" data-i18n="pro.p4">Family Sharing Supported</span>
-          </div>
-        </div>
-        <a class="btn-primary btn-lg" href="#film" data-i18n="pro.cta">▶ Watch 30s Film</a>
       </div>
     </div>
   </section>
 
-  <!-- Editorial Colophon Footer -->
+  <!-- Footer -->
   <footer>
     <div class="container">
       <div class="colophon-mark">— LIFENOTE · CRAFTED INDEPENDENTLY SINCE 2011 —</div>
       <div class="footer-links">
         <a href="https://youtu.be/TqkbtPRSg9U" target="_blank" rel="noopener" data-i18n="foot.video">Showcase Film</a>
         <a href="https://tobytaro.github.io/lifenote-privacy/" target="_blank" rel="noopener" data-i18n="foot.privacy">Privacy Policy</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener" data-i18n="foot.eula">Terms (Apple EULA)</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener" data-i18n="foot.eula">Apple EULA</a>
       </div>
       <p class="footer-note" data-i18n="foot.copy">
         © 2011–2026 Ye Zhixiong · Solo indie developer behind App Store-featured Universe Surfing & Spider Ball.
@@ -961,14 +746,12 @@
   </div>
 
   <script>
-    // 1. Click-to-play privacy-friendly YouTube embed
     const playBtn = document.getElementById("playVideoBtn");
     const videoCard = document.getElementById("videoCard");
     playBtn.addEventListener("click", () => {
       videoCard.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/TqkbtPRSg9U?autoplay=1&rel=0&modestbranding=1" title="LifeNote 4.1 Showcase" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
     });
 
-    // 2. Screenshot Lightbox
     const lightbox = document.getElementById("lightbox");
     const lightboxImg = document.getElementById("lightboxImg");
     document.querySelectorAll("[data-lightbox-src]").forEach(el => {
@@ -981,140 +764,107 @@
     lightbox.addEventListener("click", () => lightbox.classList.remove("open"));
     document.addEventListener("keydown", e => { if (e.key === "Escape") lightbox.classList.remove("open"); });
 
-    // 3. Bilingual EN / ZH-Hans toggle
     const i18n = {
       en: {
         "nav.film": "Film",
         "nav.duo": "iPhone Duo",
-        "nav.gallery": "Craft",
-        "nav.privacy": "Privacy",
-        "nav.cta": "Watch Film",
-        "hero.eyebrow": "15 Years of Independent Craft · Coming Free Dec 29, 2026",
-        "hero.title": "Keep life’s quiet moments on warm paper.",
-        "hero.lead": "Originally launched on the App Store in 2011, LifeNote returns in 4.1 with a Warm Paper redesign, 100% offline voice transcription, and native 3-posture iPhone Duo design.",
-        "hero.ctaDuo": "Explore iPhone Duo",
-        "hero.ctaVideo": "▶ Watch 30s Showcase",
-        "hero.meta": "iOS Exclusive · 6 Languages · 175 Territories · No Accounts · No Ads · No Tracking",
-        "film.eyebrow": "30-Second Showcase Film",
-        "film.title": "Real interactions, felt in motion.",
-        "film.desc": "Watch live iOS screen captures of LifeNote 4.1 — from one-handed iPhone Duo outer display browsing and press-and-hold quick capture orbs to borderless magazine reading and Monograph Posters.",
-        "film.playLabel": "Play 1080p Showcase (0:32)",
-        "film.caption": "Prefer opening directly?",
-        "duo.eyebrow": "Crafted for iPhone Duo",
-        "duo.title": "Folded simplicity. Unfolded power.",
-        "duo.desc": "Every posture is designed from first principles — adapting fluidly in real time as you fold, hover, or open to a full book spread.",
+        "nav.gallery": "Screenshots",
+        "nav.facts": "Overview",
+        "hero.title": "Warm Paper Redesign · Crafted for iPhone Duo",
+        "hero.sub": "Since 2011 · Free Download Dec 29, 2026",
+        "film.playLabel": "Play 30s Live Showcase (1080p)",
+        "hero.meta": "iOS Exclusive · 6 Languages · 175 Territories · Local-First & Offline Voice",
+        "duo.title": "Native 3-Posture iPhone Duo",
+        "duo.desc": "Closed one-handed outer dock · Half-open 50/50 crease split · Fully open dual-column reading",
         "duo.c1.tag": "Closed · 5.4\" Outer",
-        "duo.c1.title": "One-Handed Speed",
-        "duo.c1.desc": "A vertical Liquid Glass 3-tab side dock and detached terracotta \"+\" button align naturally to your thumb. Press and hold to fan out floating Camera & Voice orbs.",
+        "duo.c1.title": "Vertical Liquid Glass Dock",
+        "duo.c1.desc": "One-handed side dock & long-press \"+\" Camera/Voice capture orbs.",
         "duo.c2.tag": "Half-Open · Flex Split",
-        "duo.c2.title": "50/50 Along the Crease",
-        "duo.c2.desc": "Reads iOS native division reserved regions to split cleanly right along the hinge in both Book and Tabletop postures — like holding a paper pocket notebook.",
+        "duo.c2.title": "50/50 Along the Hinge",
+        "duo.c2.desc": "Uses iOS division reserved regions in Book & Tabletop postures.",
         "duo.c3.tag": "Fully Open · 7.6\" Inner",
         "duo.c3.title": "Dual-Column Monograph",
-        "duo.c3.desc": "Browse your timeline on the left while reading full-bleed photos, ambient location imprints, and offline voice transcriptions on the right with vertical page-turn gestures.",
-        "gal.eyebrow": "Warm Paper Editorial Craft",
-        "gal.title": "Every quiet memory, beautifully kept.",
-        "gal.desc": "No noisy forms, no algorithmic feeds — just warm rice paper, Apple’s New York serif, inline voice waveforms, collectible posters, and a map of everywhere you’ve been.",
-        "gal.p1.title": "Titleless Rice-Paper Stream",
-        "gal.p1.desc": "Full-bleed photos, inline terracotta voice waveforms, and a floating Liquid Glass dock keep your focus entirely on lived moments.",
-        "gal.p2.title": "100% Offline Voice & Detail",
-        "gal.p2.desc": "Record thoughts on a walk and read automatic on-device transcriptions alongside location & weather colophons — zero cloud uploads.",
-        "gal.p3.title": "Monograph Poster Studio",
-        "gal.p3.desc": "Turn any journal entry into a collectible print with Rice Paper, Linen, and Darkroom themes plus Single, Gallery, Collage, and Postcard layouts.",
-        "gal.w1.tag": "Time · Split Calendar",
-        "gal.w1.title": "Warm Paper Calendar",
-        "gal.w1.desc": "Terracotta dots mark every remembered day. Tap any date to revisit that slice of life side-by-side on iPhone Duo or inline on iPhone.",
-        "gal.w2.tag": "Space · Footprint Map",
-        "gal.w2.title": "Footprint Map & Replay",
-        "gal.w2.desc": "Automatically clusters your photos and voice notes on a serene Apple Map — and replays your journeys with animated trails in LifeNote Pro.",
-        "priv.eyebrow": "Local-First & Built to Last",
-        "priv.title": "Your memories belong solely to you.",
-        "priv.desc": "Maintained by one solo indie developer for 15 years — designed so your journal stays private, portable, and readable for decades to come.",
-        "priv.b1.title": "No Accounts. No Ads. No Tracking.",
-        "priv.b1.desc": "Open LifeNote and start writing immediately. Entries stay strictly on your device and in your personal iCloud — never touched by third-party servers. Protected with Face ID / Touch ID and independent passcode lock.",
-        "priv.b2.title": "On-Device Offline Intelligence",
-        "priv.b2.desc": "Voice transcription runs 100% locally via Apple’s Speech framework, EXIF dates and GPS coordinates load automatically via PhotoKit, and JournalingSuggestions gently helps you capture meaningful moments.",
-        "priv.b3.title": "Free Lossless Vault (AI-Ready)",
-        "priv.b3.desc": "Export or import your entire archive — text, original photos, videos, audio, and metadata — as a clean structured LifeNote Vault anytime, permanently free. Never locked in.",
-        "priv.b4.title": "15 Years of Lossless Continuity",
-        "priv.b4.desc": "Entries written as far back as 2011 migrate cleanly into 4.1 with zero data loss, alongside a 30-day Recently Deleted safety net and multi-version iCloud snapshot backup.",
-        "pro.title": "Moving to Free in v4.1 — with Founding Pro Tribute",
-        "pro.desc": "Core journaling, photos, offline voice transcription, Face ID lock, Calendar, Footprint Map, and lossless Vault export/import are permanently free. Upgrade to optional LifeNote Pro for iCloud Backup & Restore, Footprint Map Replay, and Linen & Darkroom Poster styles. Every user who purchased LifeNote prior to 4.1 automatically receives permanent Founding Pro via StoreKit 2.",
-        "pro.p1": "Free Download · Dec 29, 2026",
-        "pro.p2": "Annual · 14-Day Free Trial",
-        "pro.p3": "Monthly & Early-Bird Lifetime",
-        "pro.p4": "Family Sharing Supported",
-        "pro.cta": "▶ Watch 30s Film",
+        "duo.c3.desc": "Timeline on the left, full-bleed photos & voice transcriptions on the right.",
+        "gal.title": "Warm Paper Craft",
+        "gal.desc": "Click any screenshot to inspect full resolution",
+        "gal.p1.title": "Rice-Paper Stream",
+        "gal.p1.desc": "Titleless photo & voice cards with Liquid Glass dock.",
+        "gal.p2.title": "100% Offline Voice",
+        "gal.p2.desc": "On-device Speech transcription & ambient location colophon.",
+        "gal.p3.title": "Monograph Posters",
+        "gal.p3.desc": "Rice Paper, Linen & Darkroom prints in 4 editorial layouts.",
+        "gal.w1.tag": "Calendar",
+        "gal.w1.title": "Split Warm Paper Calendar",
+        "gal.w1.desc": "Month grid paired with live daily entries on iPhone Duo.",
+        "gal.w2.tag": "Footprint Map",
+        "gal.w2.title": "Widescreen Map & Replay",
+        "gal.w2.desc": "Photo & voice pins across Apple Maps with animated journey replay.",
+        "f1.k": "Privacy",
+        "f1.t": "Local-First",
+        "f1.d": "No accounts, ads, or tracking. Face ID lock & 100% offline transcription.",
+        "f2.k": "Data Sovereignty",
+        "f2.t": "Free Lossless Vault",
+        "f2.d": "One-tap structured export & lossless migration back to 2011.",
+        "f3.k": "Business Model",
+        "f3.t": "Free + StoreKit 2 Pro",
+        "f3.d": "14-day annual trial, monthly & lifetime with Family Sharing.",
+        "f4.k": "Legacy Tribute",
+        "f4.t": "Founding Pro",
+        "f4.d": "Prior buyers automatically receive permanent Pro via AppTransaction.",
         "foot.video": "Showcase Film",
         "foot.privacy": "Privacy Policy",
-        "foot.eula": "Terms (Apple EULA)",
+        "foot.eula": "Apple EULA",
         "foot.copy": "© 2011–2026 Ye Zhixiong · Solo indie developer behind App Store-featured Universe Surfing & Spider Ball."
       },
       zh: {
         "nav.film": "演示短片",
         "nav.duo": "iPhone Duo",
-        "nav.gallery": "暖纸匠心",
-        "nav.privacy": "隐私与主权",
-        "nav.cta": "观看短片",
-        "hero.eyebrow": "15 年独立打磨 · 2026 年 12 月 29 日免费焕新",
-        "hero.title": "把安静的生活切片，留在温润宣纸上。",
-        "hero.lead": "始于 2011 年的本地优先私人手记。全新 LifeNote 4.1 以暖纸杂志美学彻底重塑，带来 100% 端侧离线语音转写，以及专为 iPhone Duo 打造的原生三形态折叠体验。",
-        "hero.ctaDuo": "探索 iPhone Duo 适配",
-        "hero.ctaVideo": "▶ 观看 30 秒实机短片",
-        "hero.meta": "iOS 独占 · 支持 6 国语言 · 175 地区 · 无账号 · 无广告 · 无追踪",
-        "film.eyebrow": "30 秒实机演示短片",
-        "film.title": "真实屏幕动效，一触即见。",
-        "film.desc": "实拍级开场搭配真实 iOS 屏幕操作录屏——从 iPhone Duo 合盖外屏单手浏览与长按「+」悬浮双极速球，到无边框杂志阅读与典藏海报工作室。",
-        "film.playLabel": "播放 1080p 演示片 (0:32)",
-        "film.caption": "也可以直接前往 YouTube 观看：",
-        "duo.eyebrow": "专为 iPhone Duo 深度打造",
-        "duo.title": "合上单手速记，展开双栏沉浸。",
-        "duo.desc": "三种硬件形态均从底层重新排布——合盖、半折悬停与完全展开实时无缝衔接，每一刻都恰到好处。",
+        "nav.gallery": "界面画廊",
+        "nav.facts": "核心概览",
+        "hero.title": "温润宣纸重塑 · 专为 iPhone Duo 打造",
+        "hero.sub": "始于 2011 · 2026 年 12 月 29 日免费上线",
+        "film.playLabel": "播放 30 秒实机演示片 (1080p)",
+        "hero.meta": "iOS 独占 · 6 国语言 · 175 地区 · 本地优先与端侧离线语音",
+        "duo.title": "iPhone Duo 原生三形态",
+        "duo.desc": "合盖外屏单手速记 · 半折 50/50 折痕分屏 · 全展开 180° 双栏阅读",
         "duo.c1.tag": "合盖 · 5.4\" 外屏",
-        "duo.c1.title": "单手零摩擦速记",
-        "duo.c1.desc": "右侧配备垂直 Liquid Glass 液态玻璃三视角 Dock 与独立陶土橙「+」钮，自然贴合拇指热区；长按即可弹出悬浮拍照与录音极速球。",
+        "duo.c1.title": "垂直液态玻璃侧边 Dock",
+        "duo.c1.desc": "贴合单手拇指热区，长按「+」弹出悬浮拍照与录音球。",
         "duo.c2.tag": "半展开 · 折角分屏",
         "duo.c2.title": "沿折痕精准 50/50 分栏",
-        "duo.c2.desc": "读取 iOS 原生折痕保留区（division reserved regions），在书本态与桌面态均沿中轴干净分栏，宛如手捧一本纸质袖珍手账。",
+        "duo.c2.desc": "调用 iOS 原生折痕保留区，自然适配书本与桌面态。",
         "duo.c3.tag": "完全展开 · 7.6\" 内屏",
-        "duo.c3.title": "180° 双栏杂志阅读",
-        "duo.c3.desc": "左栏精简时光流，右栏沉浸呈现大图、地点天气落款与端侧离线语音转写，支持 120Hz 顺滑垂直连续翻页。",
-        "gal.eyebrow": "温润纸感 · 杂志编排",
-        "gal.title": "每一段静默时光，皆成私人画册。",
-        "gal.desc": "没有繁琐表单，没有算法打扰——唯有宣纸底色、New York 衬线排版、内嵌原声波形、典藏杂志海报，以及连起城市与风景的足迹地图。",
-        "gal.p1.title": "纯无标题宣纸时光流",
-        "gal.p1.desc": "满幅影像卡片、陶土橙原声波形条与悬浮液态玻璃底栏，让视线永远停留在真实生活本身。",
-        "gal.p2.title": "100% 端侧离线语音与详情",
-        "gal.p2.desc": "散步随口一说即自动在本地离线转写为文字，搭配静默地名与天气落款，全程绝不上传第三方服务器。",
-        "gal.p3.title": "典藏杂志海报工作室",
-        "gal.p3.desc": "内置温润米纸、暖麻画卡、暗房炭墨三套收藏纸张与单幅 / 画框 / 拼版 / 明信片版式，一键生成高清长图。",
-        "gal.w1.tag": "时间 · 双栏日历",
-        "gal.w1.title": "无边框暖纸月历",
-        "gal.w1.desc": "陶土橙小圆点温柔标记每个写下记录的日子，轻点任意一天即可回看当天的生活切片。",
-        "gal.w2.tag": "空间 · 足迹地图",
-        "gal.w2.title": "暖纸足迹地图与轨迹回放",
-        "gal.w2.desc": "屏蔽商业噪音的温润 Apple 地图自动聚合照片与声景图钉，Pro 会员支持虚线足迹动画回放。",
-        "priv.eyebrow": "本地优先 · 长期主义",
-        "priv.title": "你写下的每一页，永远只属于你。",
-        "priv.desc": "由独立开发者持续维护 15 年——不设门槛、不锁数据，让你的私人记忆跨越数十年依然完整可读。",
-        "priv.b1.title": "无账号、无广告、无追踪",
-        "priv.b1.desc": "打开即写。所有文字与原图仅存放在你的设备与个人 iCloud 中，开发者无法查看；支持 Face ID / Touch ID 与独立应用密码锁。",
-        "priv.b2.title": "纯净端侧智能",
-        "priv.b2.desc": "基于 Apple Speech 框架 100% 离线语音转写，PhotoKit 自动提取拍摄时间与经纬度，并接入 JournalingSuggestions 温柔捕捉生活瞬间。",
-        "priv.b3.title": "永久免费的无损记忆库（AI-Ready）",
-        "priv.b3.desc": "随时一键将文字、原图、视频、音频与元数据打包导出为结构化 LifeNote Vault 记忆库——换机归档或接入个人 AI 工具都完全自由。",
-        "priv.b4.title": "跨越 15 年的无损守护",
-        "priv.b4.desc": "2011 年以来的旧版本日记均可无损平滑迁移至 4.1，并提供 30 天「最近删除」防误删保护与多版本 iCloud 快照备份。",
-        "pro.title": "4.1 正式免费开放 · 致敬老用户创始 Pro 会员",
-        "pro.desc": "基础日记、多图视频、本地离线语音转写、Face ID 锁、日历、足迹地图与无损记忆库导出/导入全部永久免费。如需 iCloud 备份恢复、足迹地图动画回放及亚麻/暗房海报主题，可选购 LifeNote Pro。所有 4.1 前付费购买的老用户将通过 StoreKit 2 自动永久获赠「创始 Pro 会员」。",
-        "pro.p1": "12 月 29 日免费下载",
-        "pro.p2": "按年订阅 · 含 14 天免费试用",
-        "pro.p3": "按月与早鸟终生买断",
-        "pro.p4": "支持家人共享",
-        "pro.cta": "▶ 观看 30 秒短片",
+        "duo.c3.title": "双栏杂志阅读",
+        "duo.c3.desc": "左侧时光流，右侧满幅大图与离线语音转写，支持垂直翻页。",
+        "gal.title": "暖纸细节画廊",
+        "gal.desc": "点击任意截图可全屏放大查看细节",
+        "gal.p1.title": "宣纸时光流",
+        "gal.p1.desc": "纯无标题图文与声波卡片，搭配悬浮液态玻璃底栏。",
+        "gal.p2.title": "100% 端侧离线语音",
+        "gal.p2.desc": "本地实时转写文字，附带静默地名与天气纸底落款。",
+        "gal.p3.title": "典藏杂志海报",
+        "gal.p3.desc": "米纸 / 亚麻 / 暗房三套收藏纸张与四款杂志版式。",
+        "gal.w1.tag": "日历",
+        "gal.w1.title": "双栏暖纸月历",
+        "gal.w1.desc": "陶土橙圆点标记记录日，展开态左右联动浏览。",
+        "gal.w2.tag": "足迹地图",
+        "gal.w2.title": "宽屏地图与轨迹回放",
+        "gal.w2.desc": "暖纸 Apple 地图聚合照片声景图钉，Pro 支持虚线动画回放。",
+        "f1.k": "隐私",
+        "f1.t": "本地优先",
+        "f1.d": "无账号、无广告、无追踪；支持 Face ID 锁与离线转写。",
+        "f2.k": "数据主权",
+        "f2.t": "免费无损记忆库",
+        "f2.d": "一键无损导出导入，2011 年老日记无缝平滑迁移。",
+        "f3.k": "商业模式",
+        "f3.t": "免费 + StoreKit 2 Pro",
+        "f3.d": "按年含 14 天试用、按月与早鸟买断，支持家人共享。",
+        "f4.k": "致敬老用户",
+        "f4.t": "创始 Pro 会员",
+        "f4.d": "此前已付费购买的老用户通过 AppTransaction 永久免费享 Pro。",
         "foot.video": "演示短片",
         "foot.privacy": "隐私政策",
-        "foot.eula": "使用条款 (Apple EULA)",
+        "foot.eula": "Apple 标准条款",
         "foot.copy": "© 2011–2026 Ye Zhixiong · 曾获 App Store 推荐《Universe Surfing》与《Spider Ball》的独立开发者出品。"
       }
     };
@@ -1122,20 +872,15 @@
     let currentLang = "en";
     const toggleBtn = document.getElementById("langToggle");
     const heroDuoImg = document.getElementById("heroDuoImg");
-
-    function applyLang(lang) {
-      currentLang = lang;
-      document.documentElement.lang = lang === "zh" ? "zh-Hans" : "en";
+    toggleBtn.addEventListener("click", () => {
+      currentLang = currentLang === "en" ? "zh" : "en";
+      document.documentElement.lang = currentLang === "zh" ? "zh-Hans" : "en";
       document.querySelectorAll("[data-i18n]").forEach(el => {
         const key = el.getAttribute("data-i18n");
-        if (i18n[lang][key]) el.textContent = i18n[lang][key];
+        if (i18n[currentLang][key]) el.textContent = i18n[currentLang][key];
       });
-      toggleBtn.textContent = lang === "zh" ? "EN" : "中文";
-      heroDuoImg.src = lang === "zh" ? "assets/hero-duo-zh.jpg" : "assets/hero-duo-en.jpg";
-    }
-
-    toggleBtn.addEventListener("click", () => {
-      applyLang(currentLang === "en" ? "zh" : "en");
+      toggleBtn.textContent = currentLang === "zh" ? "EN" : "中文";
+      heroDuoImg.src = currentLang === "zh" ? "assets/hero-duo-zh.jpg" : "assets/hero-duo-en.jpg";
     });
   </script>
 </body>
