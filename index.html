@@ -450,15 +450,11 @@
       grid-template-columns: repeat(3, 1fr);
       gap: clamp(24px, 4vw, 56px);
       align-items: start;
-      padding-top: 20px;
+      padding-top: 8px;
     }
 
     .phone-item {
       text-align: center;
-    }
-
-    .phone-item.elevated {
-      transform: translateY(-28px);
     }
 
     .phone-shell {
@@ -481,6 +477,8 @@
     .phone-shell img {
       display: block;
       width: 100%;
+      aspect-ratio: 1320 / 2868;
+      object-fit: cover;
       border-radius: 33px;
       background: var(--canvas);
     }
