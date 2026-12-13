@@ -351,7 +351,7 @@
 
     /* Seamless Paper-Printed Duo Hero */
     .duo-hero-seamless {
-      margin: 0 0 clamp(32px, 5vw, 64px);
+      margin: 0 0 clamp(22px, 3vw, 38px);
       cursor: zoom-in;
     }
 
@@ -374,12 +374,19 @@
       margin-bottom: 14px;
     }
 
-    /* Asymmetric Editorial Spread (Desktop) -> Horizontal Snap Gallery (Mobile) */
-    .duo-spread {
+    /* Concise 3-Column Editorial Notes directly beneath Duo Hero (zero redundant images!) */
+    .duo-notes {
       display: grid;
-      grid-template-columns: 0.68fr 1fr 1fr;
-      gap: clamp(18px, 2.6vw, 32px);
-      align-items: end;
+      grid-template-columns: repeat(3, 1fr);
+      gap: clamp(18px, 3vw, 40px);
+      padding-top: 24px;
+      border-top: 0.75px solid var(--rule);
+    }
+
+    .duo-note-item {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
     }
 
     .figure {
@@ -696,35 +703,11 @@
         display: block;
       }
 
-      /* Horizontal Editorial Snap Gallery for Duo Postures on Mobile */
-      .duo-spread {
-        display: flex;
-        overflow-x: auto;
-        scroll-snap-type: x mandatory;
-        -webkit-overflow-scrolling: touch;
-        gap: 16px;
-        margin-left: calc(var(--pad-x) * -1);
-        margin-right: calc(var(--pad-x) * -1);
-        padding: 4px var(--pad-x) 14px;
-        scrollbar-width: none;
-        align-items: flex-start;
-      }
-
-      .duo-spread::-webkit-scrollbar { display: none; }
-
-      .duo-spread .figure {
-        flex: 0 0 82vw;
-        max-width: 340px;
-        scroll-snap-align: center;
-      }
-
-      .duo-spread .figure:first-child .figure-img {
-        max-height: 410px;
-      }
-
-      .duo-spread .figure:first-child .figure-img img {
-        object-fit: cover;
-        object-position: top center;
+      /* Stacked concise 3-posture notes on Mobile */
+      .duo-notes {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding-top: 20px;
       }
 
       /* Horizontal Magazine Carousel for 3 iPhones on Mobile */
@@ -848,41 +831,30 @@
         </picture>
       </div>
 
-      <div class="swipe-hint" data-i18n="ui.swipe">← Swipe to browse postures →</div>
-
-      <div class="duo-spread">
-        <figure class="figure reveal">
-          <div class="figure-img" data-lightbox-src="assets/duo-outer-list.jpg">
-            <img src="assets/duo-outer-list.jpg" alt="iPhone Duo Closed Outer Display" />
-          </div>
+      <div class="duo-notes">
+        <div class="duo-note-item">
           <div class="fig-meta">
             <span class="fig-idx">01</span>
             <span class="fig-title" data-i18n="duo.f1.t">Closed · 5.4" Outer</span>
           </div>
           <p class="fig-note" data-i18n="duo.f1.d">Vertical Liquid Glass side dock & long-press "+" capture orbs.</p>
-        </figure>
+        </div>
 
-        <figure class="figure reveal">
-          <div class="figure-img" data-lightbox-src="assets/duo-half-split.jpg">
-            <img src="assets/duo-half-split.jpg" alt="iPhone Duo Half-Open 50/50 Split" />
-          </div>
+        <div class="duo-note-item">
           <div class="fig-meta">
             <span class="fig-idx">02</span>
             <span class="fig-title" data-i18n="duo.f2.t">Half-Open · Flex Split</span>
           </div>
           <p class="fig-note" data-i18n="duo.f2.d">50/50 adaptive split along the hinge using iOS division reserved regions.</p>
-        </figure>
+        </div>
 
-        <figure class="figure reveal">
-          <div class="figure-img" data-lightbox-src="assets/duo-open-split.jpg">
-            <img src="assets/duo-open-split.jpg" alt="iPhone Duo Fully Open Dual-Column Reading" />
-          </div>
+        <div class="duo-note-item">
           <div class="fig-meta">
             <span class="fig-idx">03</span>
             <span class="fig-title" data-i18n="duo.f3.t">Fully Open · 7.6" Spread</span>
           </div>
           <p class="fig-note" data-i18n="duo.f3.d">Dual-column magazine view with vertical page-turn gestures.</p>
-        </figure>
+        </div>
       </div>
     </div>
   </section>
