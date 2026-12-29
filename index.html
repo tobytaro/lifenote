@@ -984,8 +984,8 @@
 
       <div class="phone-trio">
         <div class="phone-item reveal">
-          <div class="phone-shell" data-lightbox-src="assets/iphone-list.jpg">
-            <img src="assets/iphone-list.jpg" alt="Titleless Rice-Paper Journal Stream" data-i18n-alt="alt.journal" />
+          <div class="phone-shell" data-lightbox-src="assets/iphone-list-en.jpg" data-lang-shot="iphone-list">
+            <img src="assets/iphone-list-en.jpg" alt="Titleless Rice-Paper Journal Stream" data-i18n-alt="alt.journal" data-lang-shot="iphone-list" />
           </div>
           <div class="phone-caption-idx">01 · STREAM</div>
           <h3 data-i18n="craft.p1.t">Titleless Journal</h3>
@@ -993,8 +993,8 @@
         </div>
 
         <div class="phone-item reveal">
-          <div class="phone-shell" data-lightbox-src="assets/iphone-poster.jpg">
-            <img src="assets/iphone-poster.jpg" alt="Editorial Monograph Poster Studio" data-i18n-alt="alt.poster" />
+          <div class="phone-shell" data-lightbox-src="assets/iphone-poster-en.jpg" data-lang-shot="iphone-poster">
+            <img src="assets/iphone-poster-en.jpg" alt="Editorial Monograph Poster Studio" data-i18n-alt="alt.poster" data-lang-shot="iphone-poster" />
           </div>
           <div class="phone-caption-idx">02 · MONOGRAPH</div>
           <h3 data-i18n="craft.p2.t">Editorial Posters</h3>
@@ -1002,8 +1002,8 @@
         </div>
 
         <div class="phone-item reveal">
-          <div class="phone-shell" data-lightbox-src="assets/iphone-detail.jpg">
-            <img src="assets/iphone-detail.jpg" alt="Offline Voice Transcription and Ambient Colophon" data-i18n-alt="alt.voice" />
+          <div class="phone-shell" data-lightbox-src="assets/iphone-detail-en.jpg" data-lang-shot="iphone-detail">
+            <img src="assets/iphone-detail-en.jpg" alt="Offline Voice Transcription and Ambient Colophon" data-i18n-alt="alt.voice" data-lang-shot="iphone-detail" />
           </div>
           <div class="phone-caption-idx">03 · VOICE</div>
           <h3 data-i18n="craft.p3.t">Offline Transcription</h3>
@@ -1026,8 +1026,8 @@
 
       <div class="book-spread">
         <figure class="figure reveal">
-          <div class="figure-img" data-lightbox-src="assets/duo-open-calendar.jpg">
-            <img src="assets/duo-open-calendar.jpg" alt="Split Warm Paper Calendar on iPhone Duo" data-i18n-alt="alt.calendar" />
+          <div class="figure-img" data-lightbox-src="assets/duo-open-calendar-en.jpg" data-lang-shot="duo-open-calendar">
+            <img src="assets/duo-open-calendar-en.jpg" alt="Split Warm Paper Calendar on iPhone Duo" data-i18n-alt="alt.calendar" data-lang-shot="duo-open-calendar" />
           </div>
           <div class="fig-meta">
             <span class="fig-idx">01</span>
@@ -1037,8 +1037,8 @@
         </figure>
 
         <figure class="figure reveal">
-          <div class="figure-img" data-lightbox-src="assets/duo-open-map.jpg">
-            <img src="assets/duo-open-map.jpg" alt="Widescreen Footprint Map on iPhone Duo" data-i18n-alt="alt.map" />
+          <div class="figure-img" data-lightbox-src="assets/duo-open-map-en.jpg" data-lang-shot="duo-open-map">
+            <img src="assets/duo-open-map-en.jpg" alt="Widescreen Footprint Map on iPhone Duo" data-i18n-alt="alt.map" data-lang-shot="duo-open-map" />
           </div>
           <div class="fig-meta">
             <span class="fig-idx">02</span>
@@ -1216,6 +1216,7 @@
       el.addEventListener("click", () => {
         const img = el.querySelector("img");
         lightboxImg.src = img ? (img.currentSrc || img.getAttribute("src")) : el.dataset.lightboxSrc;
+        lightboxImg.dataset.from = el.getAttribute("data-lang-shot") || el.getAttribute("data-lightbox-dynamic") || "";
         lightbox.classList.add("open");
         document.body.style.overflow = "hidden";
       });
@@ -1586,6 +1587,18 @@
       const art = lang === "en" ? "en" : "zh";
       heroDuoImg.src = "assets/hero-duo-" + art + ".jpg";
       heroDuoMobileSrc.srcset = "assets/hero-duo-mobile-" + art + ".jpg";
+      document.querySelectorAll("[data-lang-shot]").forEach(el => {
+        const src = "assets/" + el.getAttribute("data-lang-shot") + "-" + art + ".jpg";
+        if (el.tagName === "IMG") el.src = src;
+        if (el.hasAttribute("data-lightbox-src")) el.setAttribute("data-lightbox-src", src);
+      });
+      if (lightbox.classList.contains("open") && lightboxImg.dataset.from) {
+        if (lightboxImg.dataset.from === "hero") {
+          lightboxImg.src = heroDuoImg.currentSrc || heroDuoImg.getAttribute("src");
+        } else {
+          lightboxImg.src = "assets/" + lightboxImg.dataset.from + "-" + art + ".jpg";
+        }
+      }
 
       if (persist) {
         try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
