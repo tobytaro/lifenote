@@ -514,11 +514,20 @@
       margin-top: -5px;
     }
 
-    /* Gallery Trio — Architectural Phones (Desktop) -> Snap Carousel (Mobile) */
+    /* Gallery Trio & Duo — Architectural Phones (Desktop) -> Snap Carousel (Mobile) */
     .phone-trio {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: clamp(24px, 4vw, 56px);
+      align-items: start;
+      padding-top: 8px;
+    }
+
+    .phone-duo {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 320px));
+      justify-content: center;
+      gap: clamp(28px, 6vw, 84px);
       align-items: start;
       padding-top: 8px;
     }
@@ -908,8 +917,10 @@
         padding-top: 20px;
       }
 
-      .phone-trio {
+      .phone-trio,
+      .phone-duo {
         display: flex;
+        justify-content: flex-start;
         overflow-x: auto;
         scroll-snap-type: x mandatory;
         -webkit-overflow-scrolling: touch;
@@ -920,7 +931,8 @@
         scrollbar-width: none;
       }
 
-      .phone-trio::-webkit-scrollbar { display: none; }
+      .phone-trio::-webkit-scrollbar,
+      .phone-duo::-webkit-scrollbar { display: none; }
 
       .phone-item {
         flex: 0 0 72vw;
@@ -981,8 +993,8 @@
       </a>
       <div class="issue-stamp">EST. 2011 &nbsp;·&nbsp; iOS &amp; ANDROID</div>
       <div class="masthead-right">
-        <a href="#stories" data-i18n="nav.stories">Stories</a>
         <a href="#craft" data-i18n="nav.craft">Warm Paper</a>
+        <a href="#stories" data-i18n="nav.stories">Stories</a>
         <a href="#devices" data-i18n="nav.devices">Fold &amp; Tablet</a>
         <a href="#plans" data-i18n="nav.plans">Free &amp; Pro</a>
         <a href="#faq" data-i18n="nav.faq">FAQ</a>
@@ -1026,48 +1038,11 @@
     </div>
   </section>
 
-  <!-- Chapter I: Magazine Stories -->
-  <section class="chapter" id="stories">
+  <!-- Chapter I: Warm Paper Craft & 100% Offline Intelligence -->
+  <section class="chapter" id="craft">
     <div class="wrap">
       <div class="chapter-head reveal">
         <span class="chapter-num">I.</span>
-        <h2 data-i18n="stories.title">Magazine Stories.</h2>
-        <p class="chapter-lead" data-i18n="stories.lead">
-          Bind scattered memories into curated warm-paper books across four editorial layouts — Travelogue, Chronicle, Gallery, and Essays — with custom covers and interactive footprint maps. 2 Stories free, unlimited with Pro.
-        </p>
-      </div>
-
-      <div class="book-spread">
-        <figure class="figure reveal">
-          <div class="figure-img" data-lightbox-src="assets/ipad-story-travel-en.jpg" data-lang-shot="ipad-story-travel">
-            <img src="assets/ipad-story-travel-en.jpg" alt="LifeNote Travelogue Story with custom cover and footprint map" data-i18n-alt="alt.storyTravel" data-lang-shot="ipad-story-travel" />
-          </div>
-          <div class="fig-meta">
-            <span class="fig-idx">01</span>
-            <span class="fig-title" data-i18n="stories.s1.t">Travelogue &amp; Interactive Map</span>
-          </div>
-          <p class="fig-note" data-i18n="stories.s1.d">Link entries across days and cities into a printed-style monograph with mapped stops.</p>
-        </figure>
-
-        <figure class="figure reveal">
-          <div class="figure-img" data-lightbox-src="assets/ipad-stories-en.jpg" data-lang-shot="ipad-stories">
-            <img src="assets/ipad-stories-en.jpg" alt="LifeNote Stories bookshelf across four editorial layouts" data-i18n-alt="alt.storiesShelf" data-lang-shot="ipad-stories" />
-          </div>
-          <div class="fig-meta">
-            <span class="fig-idx">02</span>
-            <span class="fig-title" data-i18n="stories.s2.t">Four Warm-Paper Layouts</span>
-          </div>
-          <p class="fig-note" data-i18n="stories.s2.d">Travelogue, Chronicle, Gallery, and Essays — 2 Stories included free, unlimited in Pro.</p>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- Chapter II: Warm Paper Craft & 100% Offline Intelligence -->
-  <section class="chapter chapter-tinted" id="craft">
-    <div class="wrap">
-      <div class="chapter-head reveal">
-        <span class="chapter-num">II.</span>
         <h2 data-i18n="craft.title">Warm Paper &amp; Offline Intelligence.</h2>
         <p class="chapter-lead" data-i18n="craft.lead">
           Titleless rice-paper pages in editorial serif, 100% offline voice transcription, free offline photo text recognition (OCR), and Pro offline semantic &amp; scene search — nothing leaves your device.
@@ -1087,21 +1062,56 @@
         </div>
 
         <div class="phone-item reveal">
-          <div class="phone-shell" data-lightbox-src="assets/iphone-story-en.jpg" data-lang-shot="iphone-story">
-            <img src="assets/iphone-story-en.jpg" alt="LifeNote Story View on Mobile" data-i18n-alt="alt.storyPhone" data-lang-shot="iphone-story" />
-          </div>
-          <div class="phone-caption-idx">02 · STORIES</div>
-          <h3 data-i18n="craft.p2.t">Bound Into Books</h3>
-          <p data-i18n="craft.p2.d">Custom covers, mapped routes, and four editorial layouts in your pocket.</p>
-        </div>
-
-        <div class="phone-item reveal">
           <div class="phone-shell" data-lightbox-src="assets/iphone-detail-en.jpg" data-lang-shot="iphone-detail">
             <img src="assets/iphone-detail-en.jpg" alt="Offline Voice Transcription and Searchable Detail Page" data-i18n-alt="alt.voice" data-lang-shot="iphone-detail" />
           </div>
-          <div class="phone-caption-idx">03 · OFFLINE</div>
-          <h3 data-i18n="craft.p3.t">Offline Search &amp; Voice</h3>
-          <p data-i18n="craft.p3.d">On-device voice transcription &amp; free photo OCR, plus Pro semantic and scene search.</p>
+          <div class="phone-caption-idx">02 · OFFLINE</div>
+          <h3 data-i18n="craft.p2.t">Offline Search &amp; Voice</h3>
+          <p data-i18n="craft.p2.d">On-device voice transcription &amp; free photo OCR, plus Pro semantic and scene search.</p>
+        </div>
+
+        <div class="phone-item reveal">
+          <div class="phone-shell" data-lightbox-src="assets/iphone-calendar-en.jpg" data-lang-shot="iphone-calendar">
+            <img src="assets/iphone-calendar-en.jpg" alt="Borderless Warm Paper Calendar on Mobile" data-i18n-alt="alt.calendarPhone" data-lang-shot="iphone-calendar" />
+          </div>
+          <div class="phone-caption-idx">03 · MEMORY</div>
+          <h3 data-i18n="craft.p3.t">Local Time &amp; Calendar</h3>
+          <p data-i18n="craft.p3.d">Every entry stays in its local event time zone, paired with a borderless paper calendar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chapter II: Magazine Stories -->
+  <section class="chapter chapter-tinted" id="stories">
+    <div class="wrap">
+      <div class="chapter-head reveal">
+        <span class="chapter-num">II.</span>
+        <h2 data-i18n="stories.title">Magazine Stories.</h2>
+        <p class="chapter-lead" data-i18n="stories.lead">
+          Bind scattered memories into curated warm-paper books across four editorial layouts — Travelogue, Chronicle, Gallery, and Essays — with custom covers and interactive footprint maps. 2 Stories free, unlimited with Pro.
+        </p>
+      </div>
+
+      <div class="swipe-hint" data-i18n="ui.swipeScreens">← Swipe screens · Tap to enlarge →</div>
+
+      <div class="phone-duo">
+        <div class="phone-item reveal">
+          <div class="phone-shell" data-lightbox-src="assets/iphone-story-en.jpg" data-lang-shot="iphone-story">
+            <img src="assets/iphone-story-en.jpg" alt="LifeNote Travelogue Story with custom cover and footprint map" data-i18n-alt="alt.storyTravel" data-lang-shot="iphone-story" />
+          </div>
+          <div class="phone-caption-idx">01 · TRAVELOGUE</div>
+          <h3 data-i18n="stories.s1.t">Travelogue &amp; Interactive Map</h3>
+          <p data-i18n="stories.s1.d">Link entries across days and cities into a printed-style monograph with mapped stops.</p>
+        </div>
+
+        <div class="phone-item reveal">
+          <div class="phone-shell" data-lightbox-src="assets/iphone-stories-en.jpg" data-lang-shot="iphone-stories">
+            <img src="assets/iphone-stories-en.jpg" alt="LifeNote Stories bookshelf across four editorial layouts" data-i18n-alt="alt.storiesShelf" data-lang-shot="iphone-stories" />
+          </div>
+          <div class="phone-caption-idx">02 · FOUR LAYOUTS</div>
+          <h3 data-i18n="stories.s2.t">Four Warm-Paper Layouts</h3>
+          <p data-i18n="stories.s2.d">Travelogue, Chronicle, Gallery, and Essays — 2 Stories included free, unlimited in Pro.</p>
         </div>
       </div>
     </div>
@@ -1434,10 +1444,10 @@
         "craft.lead": "Titleless rice-paper pages in editorial serif, 100% offline voice transcription, free offline photo text recognition (OCR), and Pro offline semantic & scene search — nothing leaves your device.",
         "craft.p1.t": "Titleless Journal",
         "craft.p1.d": "Photos, voice notes, pinned highlights, and quiet prose without form clutter.",
-        "craft.p2.t": "Bound Into Books",
-        "craft.p2.d": "Custom covers, mapped routes, and four editorial layouts in your pocket.",
-        "craft.p3.t": "Offline Search & Voice",
-        "craft.p3.d": "On-device voice transcription & free photo OCR, plus Pro semantic and scene search.",
+        "craft.p2.t": "Offline Search & Voice",
+        "craft.p2.d": "On-device voice transcription & free photo OCR, plus Pro semantic and scene search.",
+        "craft.p3.t": "Local Time & Calendar",
+        "craft.p3.d": "Every entry stays in its local event time zone, paired with a borderless paper calendar.",
         "devices.title": "Phone to Foldable & Tablet.",
         "devices.lead": "Crafted natively for every screen you carry — from one-handed outer displays and hinge-aware split layouts on iPhone Duo and Android foldables, to multi-column reading and keyboard shortcuts on iPad and Android tablets.",
         "devices.f1.t": "Pocket & Folded",
@@ -1516,7 +1526,7 @@
         "alt.storyTravel": "LifeNote Travelogue Story with custom cover and footprint map",
         "alt.storiesShelf": "LifeNote Stories bookshelf across four editorial layouts",
         "alt.journal": "Titleless Rice-Paper Journal Stream",
-        "alt.storyPhone": "LifeNote Story View on Mobile",
+        "alt.calendarPhone": "Borderless Warm Paper Calendar on Mobile",
         "alt.voice": "Offline Voice Transcription and Searchable Detail Page",
         "alt.duoHero": "LifeNote across folded, half-open, and unfolded multi-posture displays",
         "alt.ipadSplit": "Dual-column warm paper reading layout on tablet",
@@ -1550,10 +1560,10 @@
         "craft.lead": "纯无标题宣纸手记流、100% 离线语音转写与免费离线图片文字识别（OCR）；Pro 解锁离线语义与画面场景搜索，数据全程留在本地零上传。",
         "craft.p1.t": "无标题宣纸流",
         "craft.p1.d": "去除繁琐表单噪音，支持照片、语音、置顶与专注阅读。",
-        "craft.p2.t": "随身故事书",
-        "craft.p2.d": "自定义封面、足迹路线与四套杂志版式，在掌心翻阅。",
-        "craft.p3.t": "离线转写与搜图",
-        "craft.p3.d": "免费端侧语音转写与照片 OCR，Pro 解锁离线语义与场景搜索。",
+        "craft.p2.t": "离线转写与搜图",
+        "craft.p2.d": "免费端侧语音转写与照片 OCR，Pro 解锁离线语义与场景搜索。",
+        "craft.p3.t": "当地时区与暖纸月历",
+        "craft.p3.d": "记录按事件发生地时区呈现，搭配无边框暖纸月历按天回望。",
         "devices.title": "从手机，到折叠屏与平板。",
         "devices.lead": "原生适配你的每一块屏幕——从手机与折叠屏外屏单手速记、iPhone Duo 与 Android 折叠屏沿中缝自适应分栏，到 iPad 与 Android 平板多栏杂志阅读和完整键盘快捷键。",
         "devices.f1.t": "单手与折叠外屏",
@@ -1632,7 +1642,7 @@
         "alt.storyTravel": "LifeNote 漫游志故事页与互动足迹地图",
         "alt.storiesShelf": "LifeNote 故事集书架与四套纸面版式",
         "alt.journal": "无标题宣纸手记流",
-        "alt.storyPhone": "手机端 LifeNote 故事集阅读页",
+        "alt.calendarPhone": "手机端无边框暖纸月历",
         "alt.voice": "离线语音转写与可检索手记详情页",
         "alt.duoHero": "LifeNote 在折叠屏合盖、半折与展开三种形态下的界面",
         "alt.ipadSplit": "平板端双栏暖纸杂志阅读布局",
@@ -1666,10 +1676,10 @@
         "craft.lead": "純無標題宣紙手記流、100% 離線語音轉寫與免費離線圖片文字辨識（OCR）；Pro 解鎖離線語意與畫面場景搜尋，資料全程留在本機零上傳。",
         "craft.p1.t": "無標題宣紙流",
         "craft.p1.d": "去除繁瑣表單噪音，支援相片、語音、置頂與專注閱讀。",
-        "craft.p2.t": "隨身故事書",
-        "craft.p2.d": "自訂封面、足跡路線與四套雜誌版式，在掌心翻閱。",
-        "craft.p3.t": "離線轉寫與搜圖",
-        "craft.p3.d": "免費裝置端語音轉寫與相片 OCR，Pro 解鎖離線語意與場景搜尋。",
+        "craft.p2.t": "離線轉寫與搜圖",
+        "craft.p2.d": "免費裝置端語音轉寫與相片 OCR，Pro 解鎖離線語意與場景搜尋。",
+        "craft.p3.t": "當地時區與暖紙月曆",
+        "craft.p3.d": "記錄按事件發生地時區呈現，搭配無邊框暖紙月曆按天回望。",
         "devices.title": "從手機，到摺疊螢幕與平板。",
         "devices.lead": "原生適配你的每一塊螢幕——從手機與摺疊螢幕外屏單手速記、iPhone Duo 與 Android 摺疊螢幕沿中縫自適應分欄，到 iPad 與 Android 平板多欄雜誌閱讀和完整鍵盤快速鍵。",
         "devices.f1.t": "單手與摺疊外屏",
@@ -1748,7 +1758,7 @@
         "alt.storyTravel": "LifeNote 漫遊誌故事頁與互動足跡地圖",
         "alt.storiesShelf": "LifeNote 故事集書架與四套紙面版式",
         "alt.journal": "無標題宣紙手記流",
-        "alt.storyPhone": "手機端 LifeNote 故事集閱讀頁",
+        "alt.calendarPhone": "手機端無邊框暖紙月曆",
         "alt.voice": "離線語音轉寫與可檢索手記詳情頁",
         "alt.duoHero": "LifeNote 在摺疊螢幕闔上、半開與展開三種形態下的介面",
         "alt.ipadSplit": "平板端雙欄暖紙雜誌閱讀佈局",
