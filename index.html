@@ -403,21 +403,28 @@
       gap: 6px;
     }
 
-    /* Tablet Showcase Plate */
+    /* Tablet Showcase Spread */
     .tablet-showcase {
       margin-top: clamp(32px, 4.5vw, 52px);
       padding-top: clamp(28px, 4vw, 44px);
       border-top: 0.75px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      gap: clamp(22px, 3vw, 32px);
+    }
+
+    .tablet-header {
       display: grid;
-      grid-template-columns: 1.35fr 0.65fr;
-      gap: clamp(22px, 3.5vw, 48px);
-      align-items: center;
+      grid-template-columns: 1fr auto;
+      gap: 16px 32px;
+      align-items: end;
     }
 
     .tablet-copy {
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 10px;
+      max-width: 640px;
     }
 
     .tablet-copy .kicker {
@@ -874,7 +881,7 @@
         letter-spacing: 0.12em;
       }
       .book-spread { grid-template-columns: 1fr; gap: 30px; }
-      .tablet-showcase { grid-template-columns: 1fr; }
+      .tablet-header { grid-template-columns: 1fr; }
       .index-row { grid-template-columns: 44px 1fr; }
       .index-desc { grid-column: 2; }
       .plan-grid { grid-template-columns: 1fr; }
@@ -1071,12 +1078,12 @@
         </div>
 
         <div class="phone-item reveal">
-          <div class="phone-shell" data-lightbox-src="assets/iphone-calendar-en.jpg" data-lang-shot="iphone-calendar">
-            <img src="assets/iphone-calendar-en.jpg" alt="Borderless Warm Paper Calendar on Mobile" data-i18n-alt="alt.calendarPhone" data-lang-shot="iphone-calendar" />
+          <div class="phone-shell" data-lightbox-src="assets/iphone-poster-en.jpg" data-lang-shot="iphone-poster">
+            <img src="assets/iphone-poster-en.jpg" alt="Editorial Monograph Poster Studio" data-i18n-alt="alt.poster" data-lang-shot="iphone-poster" />
           </div>
-          <div class="phone-caption-idx">03 · MEMORY</div>
-          <h3 data-i18n="craft.p3.t">Local Time &amp; Calendar</h3>
-          <p data-i18n="craft.p3.d">Every entry stays in its local event time zone, paired with a borderless paper calendar.</p>
+          <div class="phone-caption-idx">03 · MONOGRAPH</div>
+          <h3 data-i18n="craft.p3.t">Editorial Posters</h3>
+          <p data-i18n="craft.p3.d">Rice Paper, Warm Linen, Darkroom, and Collage prints ready to save or share.</p>
         </div>
       </div>
     </div>
@@ -1162,19 +1169,42 @@
       </div>
 
       <div class="tablet-showcase reveal">
-        <div class="figure-img" data-lightbox-src="assets/ipad-split-en.jpg" data-lang-shot="ipad-split">
-          <img src="assets/ipad-split-en.jpg" alt="Dual-column warm paper reading layout on tablet" data-i18n-alt="alt.ipadSplit" data-lang-shot="ipad-split" />
-        </div>
-        <div class="tablet-copy">
-          <span class="kicker" data-i18n="devices.tab.kicker">Multi-Column Reading</span>
-          <h3 data-i18n="devices.tab.t">Spacious like an open book.</h3>
-          <p data-i18n="devices.tab.d">Browse your timeline on the left and read full-bleed entries on the right — on iPad, Android tablets, and unfolded screens — with quick keyboard navigation built in.</p>
+        <div class="tablet-header">
+          <div class="tablet-copy">
+            <span class="kicker" data-i18n="devices.tab.kicker">iPad &amp; Android Tablets</span>
+            <h3 data-i18n="devices.tab.t">Spacious like an open book.</h3>
+            <p data-i18n="devices.tab.d">Browse your timeline on the left and read full-bleed entries or widescreen Magazine Stories on the right — with split-screen multitasking and keyboard shortcuts built in.</p>
+          </div>
           <div class="kbd-row" aria-hidden="true">
             <span class="kbd-pill">⌘ / Ctrl + N</span>
             <span class="kbd-pill">⌘ / Ctrl + F</span>
             <span class="kbd-pill">⌘ / Ctrl + E</span>
             <span class="kbd-pill">⌘ / Ctrl + S</span>
           </div>
+        </div>
+
+        <div class="book-spread">
+          <figure class="figure reveal">
+            <div class="figure-img" data-lightbox-src="assets/ipad-split-en.jpg" data-lang-shot="ipad-split">
+              <img src="assets/ipad-split-en.jpg" alt="Dual-column warm paper reading layout on tablet" data-i18n-alt="alt.ipadSplit" data-lang-shot="ipad-split" />
+            </div>
+            <div class="fig-meta">
+              <span class="fig-idx">01</span>
+              <span class="fig-title" data-i18n="devices.tab.p1.t">Dual-Column Monograph</span>
+            </div>
+            <p class="fig-note" data-i18n="devices.tab.p1.d">Collapsible timeline sidebar alongside full-page reading and voice transcripts.</p>
+          </figure>
+
+          <figure class="figure reveal">
+            <div class="figure-img" data-lightbox-src="assets/ipad-story-travel-en.jpg" data-lang-shot="ipad-story-travel">
+              <img src="assets/ipad-story-travel-en.jpg" alt="Widescreen Magazine Story with route map on tablet" data-i18n-alt="alt.ipadStory" data-lang-shot="ipad-story-travel" />
+            </div>
+            <div class="fig-meta">
+              <span class="fig-idx">02</span>
+              <span class="fig-title" data-i18n="devices.tab.p2.t">Widescreen Story Spread</span>
+            </div>
+            <p class="fig-note" data-i18n="devices.tab.p2.d">Large-canvas covers, mapped travel stops, and editorial chapters on iPad and Android tablets.</p>
+          </figure>
         </div>
       </div>
     </div>
@@ -1191,28 +1221,26 @@
         </p>
       </div>
 
-      <div class="book-spread">
-        <figure class="figure reveal">
-          <div class="figure-img" data-lightbox-src="assets/ipad-calendar-en.jpg" data-lang-shot="ipad-calendar">
-            <img src="assets/ipad-calendar-en.jpg" alt="Warm Paper Calendar paired with journal entries" data-i18n-alt="alt.calendar" data-lang-shot="ipad-calendar" />
-          </div>
-          <div class="fig-meta">
-            <span class="fig-idx">01</span>
-            <span class="fig-title" data-i18n="tp.c1.t">Warm Paper Calendar</span>
-          </div>
-          <p class="fig-note" data-i18n="tp.c1.d">Terracotta dots mark each lived day, paired side-by-side with entries in their local event time zone.</p>
-        </figure>
+      <div class="swipe-hint" data-i18n="ui.swipeScreens">← Swipe screens · Tap to enlarge →</div>
 
-        <figure class="figure reveal">
-          <div class="figure-img" data-lightbox-src="assets/ipad-map-en.jpg" data-lang-shot="ipad-map">
-            <img src="assets/ipad-map-en.jpg" alt="Footprint Map with photo, audio, and text pins" data-i18n-alt="alt.map" data-lang-shot="ipad-map" />
+      <div class="phone-duo">
+        <div class="phone-item reveal">
+          <div class="phone-shell" data-lightbox-src="assets/iphone-calendar-en.jpg" data-lang-shot="iphone-calendar">
+            <img src="assets/iphone-calendar-en.jpg" alt="Warm Paper Calendar paired with journal entries" data-i18n-alt="alt.calendar" data-lang-shot="iphone-calendar" />
           </div>
-          <div class="fig-meta">
-            <span class="fig-idx">02</span>
-            <span class="fig-title" data-i18n="tp.c2.t">Pure Footprint Map</span>
+          <div class="phone-caption-idx">01 · CALENDAR</div>
+          <h3 data-i18n="tp.c1.t">Warm Paper Calendar</h3>
+          <p data-i18n="tp.c1.d">Terracotta dots mark each lived day, paired with entries in their local event time zone.</p>
+        </div>
+
+        <div class="phone-item reveal">
+          <div class="phone-shell" data-lightbox-src="assets/iphone-map-en.jpg" data-lang-shot="iphone-map">
+            <img src="assets/iphone-map-en.jpg" alt="Footprint Map with photo, audio, and text pins" data-i18n-alt="alt.map" data-lang-shot="iphone-map" />
           </div>
-          <p class="fig-note" data-i18n="tp.c2.d">Photo, audio, and text pins with list view — plus animated footprint replay in LifeNote Pro.</p>
-        </figure>
+          <div class="phone-caption-idx">02 · FOOTPRINT MAP</div>
+          <h3 data-i18n="tp.c2.t">Pure Footprint Map</h3>
+          <p data-i18n="tp.c2.d">Photo, audio, and text pins with list view — plus animated footprint replay in LifeNote Pro.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -1446,8 +1474,8 @@
         "craft.p1.d": "Photos, voice notes, pinned highlights, and quiet prose without form clutter.",
         "craft.p2.t": "Offline Search & Voice",
         "craft.p2.d": "On-device voice transcription & free photo OCR, plus Pro semantic and scene search.",
-        "craft.p3.t": "Local Time & Calendar",
-        "craft.p3.d": "Every entry stays in its local event time zone, paired with a borderless paper calendar.",
+        "craft.p3.t": "Editorial Posters",
+        "craft.p3.d": "Rice Paper, Warm Linen, Darkroom, and Collage prints ready to save or share.",
         "devices.title": "Phone to Foldable & Tablet.",
         "devices.lead": "Crafted natively for every screen you carry — from one-handed outer displays and hinge-aware split layouts on iPhone Duo and Android foldables, to multi-column reading and keyboard shortcuts on iPad and Android tablets.",
         "devices.f1.t": "Pocket & Folded",
@@ -1456,9 +1484,13 @@
         "devices.f2.d": "Adaptive 50/50 hinge-aware layouts on iPhone Duo and Android foldables.",
         "devices.f3.t": "iPad & Android Tablets",
         "devices.f3.d": "Multi-column magazine spreads, split-screen multitasking, and full keyboard shortcuts.",
-        "devices.tab.kicker": "Multi-Column Reading",
+        "devices.tab.kicker": "iPad & Android Tablets",
         "devices.tab.t": "Spacious like an open book.",
-        "devices.tab.d": "Browse your timeline on the left and read full-bleed entries on the right — on iPad, Android tablets, and unfolded screens — with quick keyboard navigation built in.",
+        "devices.tab.d": "Browse your timeline on the left and read full-bleed entries or widescreen Magazine Stories on the right — with split-screen multitasking and keyboard shortcuts built in.",
+        "devices.tab.p1.t": "Dual-Column Monograph",
+        "devices.tab.p1.d": "Collapsible timeline sidebar alongside full-page reading and voice transcripts.",
+        "devices.tab.p2.t": "Widescreen Story Spread",
+        "devices.tab.p2.d": "Large-canvas covers, mapped travel stops, and editorial chapters on iPad and Android tablets.",
         "tp.title": "Time & Places.",
         "tp.lead": "Revisit every remembered day on a borderless paper calendar, or explore your journeys on an uncluttered Footprint Map with photo, voice, and text pins, list view, and Pro animated trail replay.",
         "tp.c1.t": "Warm Paper Calendar",
@@ -1526,10 +1558,11 @@
         "alt.storyTravel": "LifeNote Travelogue Story with custom cover and footprint map",
         "alt.storiesShelf": "LifeNote Stories bookshelf across four editorial layouts",
         "alt.journal": "Titleless Rice-Paper Journal Stream",
-        "alt.calendarPhone": "Borderless Warm Paper Calendar on Mobile",
+        "alt.poster": "Editorial Monograph Poster Studio",
         "alt.voice": "Offline Voice Transcription and Searchable Detail Page",
         "alt.duoHero": "LifeNote across folded, half-open, and unfolded multi-posture displays",
         "alt.ipadSplit": "Dual-column warm paper reading layout on tablet",
+        "alt.ipadStory": "Widescreen Magazine Story with route map on tablet",
         "alt.calendar": "Warm Paper Calendar paired with journal entries",
         "alt.map": "Footprint Map with photo, audio, and text pins",
         "alt.lightbox": "Full resolution preview"
@@ -1562,8 +1595,8 @@
         "craft.p1.d": "去除繁琐表单噪音，支持照片、语音、置顶与专注阅读。",
         "craft.p2.t": "离线转写与搜图",
         "craft.p2.d": "免费端侧语音转写与照片 OCR，Pro 解锁离线语义与场景搜索。",
-        "craft.p3.t": "当地时区与暖纸月历",
-        "craft.p3.d": "记录按事件发生地时区呈现，搭配无边框暖纸月历按天回望。",
+        "craft.p3.t": "典藏杂志海报",
+        "craft.p3.d": "温润米纸、暖麻画卡、暗房炭墨与拼贴版式，一键保存或分享。",
         "devices.title": "从手机，到折叠屏与平板。",
         "devices.lead": "原生适配你的每一块屏幕——从手机与折叠屏外屏单手速记、iPhone Duo 与 Android 折叠屏沿中缝自适应分栏，到 iPad 与 Android 平板多栏杂志阅读和完整键盘快捷键。",
         "devices.f1.t": "单手与折叠外屏",
@@ -1572,9 +1605,13 @@
         "devices.f2.d": "支持 iPhone Duo 与 Android 折叠屏半折分屏及展开双栏画册阅读。",
         "devices.f3.t": "iPad 与 Android 平板",
         "devices.f3.d": "宽裕多栏杂志排版、分屏多任务与完整键盘快捷键，写长文同样顺手。",
-        "devices.tab.kicker": "多栏杂志阅读",
+        "devices.tab.kicker": "iPad 与 Android 平板",
         "devices.tab.t": "像摊开一本纸书般从容。",
-        "devices.tab.d": "在 iPad、Android 平板与展开大屏上，左侧浏览时光流、右侧沉浸阅读整页图文，内置快捷键高效切换与检索。",
+        "devices.tab.d": "在 iPad 与 Android 平板上，左侧浏览时光流、右侧沉浸阅读整页手记或宽幅故事画册，支持分屏多任务与键盘快捷键。",
+        "devices.tab.p1.t": "双栏手记阅读",
+        "devices.tab.p1.d": "可折叠时间轴侧栏与满幅杂志单页并排，同步查看语音转写与落款。",
+        "devices.tab.p2.t": "宽幅故事画册",
+        "devices.tab.p2.d": "大画幅故事封面、互动足迹路线与图文章节，在平板上舒展呈现。",
         "tp.title": "时间与足迹。",
         "tp.lead": "在无边框暖纸月历中回望每一天，或在纯净的足迹地图上浏览照片、语音与文字图钉、切换列表视图，并在 Pro 中动态回放足迹轨迹。",
         "tp.c1.t": "暖纸月历",
@@ -1642,10 +1679,11 @@
         "alt.storyTravel": "LifeNote 漫游志故事页与互动足迹地图",
         "alt.storiesShelf": "LifeNote 故事集书架与四套纸面版式",
         "alt.journal": "无标题宣纸手记流",
-        "alt.calendarPhone": "手机端无边框暖纸月历",
+        "alt.poster": "典藏杂志海报工作室",
         "alt.voice": "离线语音转写与可检索手记详情页",
         "alt.duoHero": "LifeNote 在折叠屏合盖、半折与展开三种形态下的界面",
         "alt.ipadSplit": "平板端双栏暖纸杂志阅读布局",
+        "alt.ipadStory": "平板端宽幅漫游志故事与互动足迹地图",
         "alt.calendar": "暖纸月历与手记流联动界面",
         "alt.map": "纯净足迹地图与照片、语音、文字图钉",
         "alt.lightbox": "全分辨率预览"
@@ -1678,8 +1716,8 @@
         "craft.p1.d": "去除繁瑣表單噪音，支援相片、語音、置頂與專注閱讀。",
         "craft.p2.t": "離線轉寫與搜圖",
         "craft.p2.d": "免費裝置端語音轉寫與相片 OCR，Pro 解鎖離線語意與場景搜尋。",
-        "craft.p3.t": "當地時區與暖紙月曆",
-        "craft.p3.d": "記錄按事件發生地時區呈現，搭配無邊框暖紙月曆按天回望。",
+        "craft.p3.t": "典藏雜誌海報",
+        "craft.p3.d": "溫潤米紙、暖麻畫卡、暗房炭墨與拼貼版式，一鍵儲存或分享。",
         "devices.title": "從手機，到摺疊螢幕與平板。",
         "devices.lead": "原生適配你的每一塊螢幕——從手機與摺疊螢幕外屏單手速記、iPhone Duo 與 Android 摺疊螢幕沿中縫自適應分欄，到 iPad 與 Android 平板多欄雜誌閱讀和完整鍵盤快速鍵。",
         "devices.f1.t": "單手與摺疊外屏",
@@ -1688,9 +1726,13 @@
         "devices.f2.d": "支援 iPhone Duo 與 Android 摺疊螢幕半折分屏及展開雙欄畫冊閱讀。",
         "devices.f3.t": "iPad 與 Android 平板",
         "devices.f3.d": "寬裕多欄雜誌排版、分割畫面多工與完整鍵盤快速鍵，寫長文同樣順手。",
-        "devices.tab.kicker": "多欄雜誌閱讀",
+        "devices.tab.kicker": "iPad 與 Android 平板",
         "devices.tab.t": "像攤開一本紙書般從容。",
-        "devices.tab.d": "在 iPad、Android 平板與展開大螢幕上，左側瀏覽時光流、右側沉浸閱讀整頁圖文，內建快速鍵高效切換與檢索。",
+        "devices.tab.d": "在 iPad 與 Android 平板上，左側瀏覽時光流、右側沉浸閱讀整頁手記或寬幅故事畫冊，支援分割畫面多工與鍵盤快速鍵。",
+        "devices.tab.p1.t": "雙欄手記閱讀",
+        "devices.tab.p1.d": "可摺疊時間軸側欄與滿幅雜誌單頁並排，同步查看語音轉寫與落款。",
+        "devices.tab.p2.t": "寬幅故事畫冊",
+        "devices.tab.p2.d": "大畫幅故事封面、互動足跡路線與圖文章節，在平板上舒展呈現。",
         "tp.title": "時間與足跡。",
         "tp.lead": "在無邊框暖紙月曆中回望每一天，或在純淨的足跡地圖上瀏覽相片、語音與文字圖釘、切換列表檢視，並在 Pro 中動態回放足跡軌跡。",
         "tp.c1.t": "暖紙月曆",
@@ -1758,10 +1800,11 @@
         "alt.storyTravel": "LifeNote 漫遊誌故事頁與互動足跡地圖",
         "alt.storiesShelf": "LifeNote 故事集書架與四套紙面版式",
         "alt.journal": "無標題宣紙手記流",
-        "alt.calendarPhone": "手機端無邊框暖紙月曆",
+        "alt.poster": "典藏雜誌海報工作室",
         "alt.voice": "離線語音轉寫與可檢索手記詳情頁",
         "alt.duoHero": "LifeNote 在摺疊螢幕闔上、半開與展開三種形態下的介面",
         "alt.ipadSplit": "平板端雙欄暖紙雜誌閱讀佈局",
+        "alt.ipadStory": "平板端寬幅漫遊誌故事與互動足跡地圖",
         "alt.calendar": "暖紙月曆與手記流聯動介面",
         "alt.map": "純淨足跡地圖與相片、語音、文字圖釘",
         "alt.lightbox": "全解析度預覽"
