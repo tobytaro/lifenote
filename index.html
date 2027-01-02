@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#FAF8F5" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-  <title>LifeNote 4.1 — Private Local-First Journal</title>
-  <meta name="description" content="Free to download now. A private, local-first iOS personal journal. Originally launched in 2011, rebuilt for today." />
+  <title>LifeNote — Private, Local-First Journal</title>
+  <meta name="description" content="Free to download now on iPhone, iPad, and Android. A private, local-first personal journal born in 2011 and rebuilt for today." />
   <link rel="canonical" href="https://lifenote.ttgamestudio.com/" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/app-icon.png" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://lifenote.ttgamestudio.com/" />
-  <meta property="og:title" content="LifeNote 4.1 — Private Local-First Journal" />
-  <meta property="og:description" content="Free to download now. A private, local-first iOS personal journal. Originally launched in 2011, rebuilt for today." />
+  <meta property="og:title" content="LifeNote — Private, Local-First Journal" />
+  <meta property="og:description" content="Free to download now on iPhone, iPad, and Android. A private, local-first personal journal born in 2011 and rebuilt for today." />
   <meta property="og:image" content="https://lifenote.ttgamestudio.com/assets/og-cover.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="LifeNote 4.1 — Private Local-First Journal" />
-  <meta name="twitter:description" content="Free to download now. A private, local-first iOS personal journal. Originally launched in 2011, rebuilt for today." />
+  <meta name="twitter:title" content="LifeNote — Private, Local-First Journal" />
+  <meta name="twitter:description" content="Free to download now on iPhone, iPad, and Android. A private, local-first personal journal born in 2011 and rebuilt for today." />
   <meta name="twitter:image" content="https://lifenote.ttgamestudio.com/assets/og-cover.jpg" />
 
   <style>
@@ -216,10 +216,10 @@
 
     .hero-copy {
       display: grid;
-      grid-template-columns: 1.4fr auto;
-      gap: 18px 32px;
+      grid-template-columns: 1.25fr auto;
+      gap: 20px 32px;
       align-items: end;
-      padding: 22px 0 8px;
+      padding: 24px 0 12px;
       border-bottom: 0.75px solid var(--rule);
     }
 
@@ -234,11 +234,11 @@
 
     .hero-copy h1 {
       font-family: var(--serif);
-      font-size: clamp(26px, 3.4vw, 42px);
+      font-size: clamp(26px, 3.3vw, 42px);
       font-weight: 600;
       letter-spacing: -0.024em;
       line-height: 1.15;
-      max-width: 18ch;
+      max-width: 22ch;
     }
 
     html[lang^="zh"] .hero-copy h1 {
@@ -250,7 +250,7 @@
       margin-top: 12px;
       font-size: clamp(14.5px, 1.5vw, 16px);
       color: var(--ink-sec);
-      max-width: 540px;
+      max-width: 560px;
       line-height: 1.62;
     }
 
@@ -258,11 +258,18 @@
       display: flex;
       flex-direction: column;
       align-items: flex-end;
-      gap: 8px;
+      gap: 10px;
       padding-bottom: 4px;
     }
 
-    .appstore-btn {
+    .store-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+
+    .store-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -275,25 +282,39 @@
       font-size: 14px;
       font-weight: 600;
       letter-spacing: 0.01em;
-      box-shadow: 0 10px 24px rgba(29, 23, 16, 0.16);
-      transition: transform 0.25s var(--ease), background 0.2s ease;
+      white-space: nowrap;
+      box-shadow: 0 10px 24px rgba(29, 23, 16, 0.15);
+      transition: transform 0.25s var(--ease), background 0.2s ease, border-color 0.2s ease;
     }
 
-    .appstore-btn:hover {
+    .store-btn:hover {
       transform: translateY(-1px);
       background: #2a2724;
     }
 
-    .appstore-btn svg {
+    .store-btn.secondary {
+      background: var(--canvas-hi);
+      color: var(--ink);
+      border: 1px solid rgba(29, 27, 25, 0.22);
+      box-shadow: 0 6px 18px rgba(29, 23, 16, 0.06);
+    }
+
+    .store-btn.secondary:hover {
+      background: #f5f1ea;
+      border-color: rgba(29, 27, 25, 0.42);
+    }
+
+    .store-btn svg {
       width: 16px;
       height: 16px;
       fill: currentColor;
+      flex-shrink: 0;
     }
 
     .hero-req {
       font-family: var(--mono);
       font-size: 11px;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.05em;
       color: var(--ink-ter);
       text-align: right;
     }
@@ -338,7 +359,7 @@
       grid-column: 2;
       font-size: clamp(14.5px, 1.5vw, 15.5px);
       color: var(--ink-sec);
-      max-width: 560px;
+      max-width: 620px;
       line-height: 1.62;
     }
 
@@ -380,6 +401,69 @@
       display: flex;
       flex-direction: column;
       gap: 6px;
+    }
+
+    /* Tablet Showcase Spread */
+    .tablet-showcase {
+      margin-top: clamp(32px, 4.5vw, 52px);
+      padding-top: clamp(28px, 4vw, 44px);
+      border-top: 0.75px solid var(--rule);
+      display: flex;
+      flex-direction: column;
+      gap: clamp(22px, 3vw, 32px);
+    }
+
+    .tablet-header {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 16px 32px;
+      align-items: end;
+    }
+
+    .tablet-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 640px;
+    }
+
+    .tablet-copy .kicker {
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .tablet-copy h3 {
+      font-family: var(--serif);
+      font-size: clamp(22px, 2.5vw, 30px);
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .tablet-copy p {
+      font-size: 14.5px;
+      color: var(--ink-sec);
+      line-height: 1.65;
+    }
+
+    .kbd-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .kbd-pill {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--ink-sec);
+      background: var(--canvas-hi);
+      border: 0.75px solid var(--rule);
+      border-radius: 6px;
+      padding: 4px 8px;
     }
 
     .figure {
@@ -437,11 +521,20 @@
       margin-top: -5px;
     }
 
-    /* Gallery Trio — Architectural Staggered Phones (Desktop) -> Snap Carousel (Mobile) */
+    /* Gallery Trio & Duo — Architectural Phones (Desktop) -> Snap Carousel (Mobile) */
     .phone-trio {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: clamp(24px, 4vw, 56px);
+      align-items: start;
+      padding-top: 8px;
+    }
+
+    .phone-duo {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 320px));
+      justify-content: center;
+      gap: clamp(28px, 6vw, 84px);
       align-items: start;
       padding-top: 8px;
     }
@@ -495,7 +588,7 @@
     .phone-item p {
       font-size: 13.5px;
       color: var(--ink-sec);
-      max-width: 260px;
+      max-width: 280px;
       margin: 0 auto;
     }
 
@@ -537,7 +630,7 @@
     .index-desc {
       font-size: 15px;
       color: var(--ink-sec);
-      max-width: 580px;
+      max-width: 600px;
     }
 
     .index-desc a {
@@ -625,12 +718,16 @@
     .plan-foot p {
       font-size: 14.5px;
       color: var(--ink-sec);
-      max-width: 760px;
+      max-width: 780px;
     }
 
     .plan-download {
       align-items: flex-start;
       padding-top: 8px;
+    }
+
+    .plan-download .store-buttons {
+      justify-content: flex-start;
     }
 
     /* FAQ */
@@ -654,7 +751,7 @@
     .faq-item p {
       font-size: 15px;
       color: var(--ink-sec);
-      max-width: 760px;
+      max-width: 780px;
     }
 
     .faq-item a {
@@ -681,22 +778,30 @@
       font-size: 11px;
       letter-spacing: 0.18em;
       color: var(--ink-ter);
-      margin-bottom: 16px;
+      margin-bottom: 18px;
     }
 
     .footer-cta {
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 8px;
-      margin-bottom: 22px;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .footer-cta .store-buttons {
+      justify-content: center;
+    }
+
+    .footer-cta .hero-req {
+      text-align: center;
     }
 
     .colophon-links {
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 12px 26px;
+      gap: 8px 24px;
       font-size: 13.5px;
       color: var(--ink-sec);
       margin-bottom: 14px;
@@ -764,18 +869,19 @@
     }
 
     /* ===================================================================
-       MOBILE & TABLET DEDICATED CRAFT (iPhone 375px–430px & iPhone Duo)
+       MOBILE & TABLET DEDICATED CRAFT (iPhone, Android, Foldables, iPad)
        =================================================================== */
-    @media (max-width: 1100px) {
+    @media (max-width: 1120px) {
       .masthead-right a { display: none; }
     }
 
-    @media (max-width: 900px) {
+    @media (max-width: 960px) {
       .issue-stamp {
         font-size: 10px;
         letter-spacing: 0.12em;
       }
       .book-spread { grid-template-columns: 1fr; gap: 30px; }
+      .tablet-header { grid-template-columns: 1fr; }
       .index-row { grid-template-columns: 44px 1fr; }
       .index-desc { grid-column: 2; }
       .plan-grid { grid-template-columns: 1fr; }
@@ -784,6 +890,7 @@
         align-items: start;
       }
       .hero-cta { align-items: flex-start; }
+      .hero-cta .store-buttons { justify-content: flex-start; }
       .hero-req { text-align: left; }
       .hero-copy h1 { max-width: none; }
     }
@@ -817,8 +924,10 @@
         padding-top: 20px;
       }
 
-      .phone-trio {
+      .phone-trio,
+      .phone-duo {
         display: flex;
+        justify-content: flex-start;
         overflow-x: auto;
         scroll-snap-type: x mandatory;
         -webkit-overflow-scrolling: touch;
@@ -829,16 +938,13 @@
         scrollbar-width: none;
       }
 
-      .phone-trio::-webkit-scrollbar { display: none; }
+      .phone-trio::-webkit-scrollbar,
+      .phone-duo::-webkit-scrollbar { display: none; }
 
       .phone-item {
         flex: 0 0 72vw;
         max-width: 268px;
         scroll-snap-align: center;
-      }
-
-      .phone-item.elevated {
-        transform: none;
       }
 
       .phone-shell {
@@ -871,8 +977,12 @@
         margin-top: -3px;
       }
 
-      .appstore-btn {
+      .store-buttons {
         width: 100%;
+      }
+
+      .store-btn {
+        flex: 1 1 200px;
       }
 
       .hero-cta { width: 100%; }
@@ -888,13 +998,14 @@
         <img src="assets/app-icon.png" alt="LifeNote" />
         <span class="brand-title">LifeNote</span>
       </a>
-      <div class="issue-stamp">ISSUE 4.1 &nbsp;·&nbsp; 2011 — 2026</div>
+      <div class="issue-stamp">EST. 2011 &nbsp;·&nbsp; iOS &amp; ANDROID</div>
       <div class="masthead-right">
-        <a href="#duo" data-i18n="nav.duo">iPhone Duo</a>
         <a href="#craft" data-i18n="nav.craft">Warm Paper</a>
+        <a href="#stories" data-i18n="nav.stories">Stories</a>
+        <a href="#devices" data-i18n="nav.devices">Fold &amp; Tablet</a>
         <a href="#plans" data-i18n="nav.plans">Free &amp; Pro</a>
         <a href="#faq" data-i18n="nav.faq">FAQ</a>
-        <a class="nav-download" href="https://apps.apple.com/app/id423209888" target="_blank" rel="noopener" data-i18n="nav.download">Download</a>
+        <a class="nav-download" href="#hero" data-i18n="nav.download">Download</a>
         <div class="lang-switch" role="group" aria-label="Language">
           <button type="button" data-lang="en" aria-pressed="true">EN</button>
           <button type="button" data-lang="zh-Hans" aria-pressed="false">简</button>
@@ -908,80 +1019,40 @@
   <section class="opening" id="hero">
     <div class="wrap">
       <div class="hero-plate">
-        <img src="assets/video-poster.jpg?v=2" alt="LifeNote Warm Paper journal on a sunlit wooden desk" data-i18n-alt="alt.heroPoster" />
+        <img src="assets/video-poster-en.jpg" alt="LifeNote Warm Paper journal on a sunlit wooden desk" data-i18n-alt="alt.heroPoster" data-lang-shot="video-poster" />
       </div>
 
       <div class="hero-copy">
         <div>
-          <p class="hero-kicker" data-i18n="hero.kicker">Free to download now</p>
-          <h1 data-i18n="hero.title">Private, local-first iOS personal journal</h1>
-          <p class="hero-lead" data-i18n="hero.lead">Born in 2011, rebuilt for today. A calm Warm Paper diary for words, photos, and voice — kept on your iPhone.</p>
+          <p class="hero-kicker" data-i18n="hero.kicker">Free to download · iOS &amp; Android</p>
+          <h1 data-i18n="hero.title">LifeNote — Private, Local-First Journal</h1>
+          <p class="hero-lead" data-i18n="hero.lead">Born in 2011, rebuilt for today. A calm Warm Paper journal for words, photos, and voice — across iPhone, iPad, and Android.</p>
         </div>
         <div class="hero-cta">
-          <a class="appstore-btn" href="https://apps.apple.com/app/id423209888" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.63c.03 3.16 2.77 4.21 2.8 4.22-.02.07-.44 1.5-1.44 2.97-.87 1.27-1.77 2.53-3.19 2.56-1.4.03-1.85-.83-3.45-.83-1.6 0-2.1.8-3.42.86-1.37.05-2.42-1.37-3.3-2.63-1.8-2.6-3.17-7.35-1.33-10.56.92-1.59 2.56-2.6 4.34-2.63 1.35-.03 2.63.91 3.45.91.82 0 2.37-1.13 4-.96.68.03 2.59.27 3.82 2.07-.1.06-2.28 1.33-2.28 3.99zM14.7 5.3c.73-.88 1.22-2.11 1.09-3.33-1.05.04-2.32.7-3.07 1.58-.68.78-1.27 2.03-1.11 3.23 1.17.09 2.36-.6 3.09-1.48z"/></svg>
-            <span data-i18n="cta.download">Download on the App Store</span>
-          </a>
-          <p class="hero-req" data-i18n="hero.req">iPhone · Requires iOS 18.0 or later</p>
+          <div class="store-buttons">
+            <a class="store-btn" href="https://apps.apple.com/app/id423209888" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.63c.03 3.16 2.77 4.21 2.8 4.22-.02.07-.44 1.5-1.44 2.97-.87 1.27-1.77 2.53-3.19 2.56-1.4.03-1.85-.83-3.45-.83-1.6 0-2.1.8-3.42.86-1.37.05-2.42-1.37-3.3-2.63-1.8-2.6-3.17-7.35-1.33-10.56.92-1.59 2.56-2.6 4.34-2.63 1.35-.03 2.63.91 3.45.91.82 0 2.37-1.13 4-.96.68.03 2.59.27 3.82 2.07-.1.06-2.28 1.33-2.28 3.99zM14.7 5.3c.73-.88 1.22-2.11 1.09-3.33-1.05.04-2.32.7-3.07 1.58-.68.78-1.27 2.03-1.11 3.23 1.17.09 2.36-.6 3.09-1.48z"/></svg>
+              <span data-i18n="cta.appstore">App Store</span>
+            </a>
+            <a class="store-btn secondary" href="https://play.google.com/store/apps/details?id=com.tobytaro.lifenote" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l.1.1 9.2-9.2v-.2L3.7 2.3l-.1.1zm12.3 12.7-3-3.1v-.2l3-3.1.1.1 3.6 2.1c1 .6 1 1.6 0 2.2l-3.6 2-.1 0zm-11.2 6.8 10.2-5.8-2.8-2.8-7.4 8.6zm0-19.8 7.4 8.6 2.8-2.8L4.7 2.1z"/></svg>
+              <span data-i18n="cta.googleplay">Google Play</span>
+            </a>
+          </div>
+          <p class="hero-req" data-i18n="hero.req">iOS 18.0+ (iPhone &amp; iPad) · Android (Google Play)</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Chapter I: iPhone Duo -->
-  <section class="chapter" id="duo">
+  <!-- Chapter I: Warm Paper Craft & 100% Offline Intelligence -->
+  <section class="chapter" id="craft">
     <div class="wrap">
       <div class="chapter-head reveal">
         <span class="chapter-num">I.</span>
-        <h2 data-i18n="duo.title">Folded to Unfolded.</h2>
-        <p class="chapter-lead" data-i18n="duo.lead">
-          Native three-posture design for iPhone Duo — effortless one-handed capture when closed, 50/50 split along the hinge when half-open, and dual-column magazine reading when unfolded.
-        </p>
-      </div>
-
-      <div class="duo-hero-seamless reveal" data-lightbox-dynamic="hero">
-        <picture>
-          <source id="heroDuoMobileSrc" media="(max-width: 680px)" srcset="assets/hero-duo-mobile-en.jpg" />
-          <img id="heroDuoImg" src="assets/hero-duo-en.jpg" alt="LifeNote 4.1 across Closed, Half-Open, and Fully Open iPhone Duo postures" data-i18n-alt="alt.duoHero" />
-        </picture>
-      </div>
-
-      <div class="duo-notes">
-        <div class="duo-note-item">
-          <div class="fig-meta">
-            <span class="fig-idx">01</span>
-            <span class="fig-title" data-i18n="duo.f1.t">Closed · 5.4" Outer</span>
-          </div>
-          <p class="fig-note" data-i18n="duo.f1.d">Vertical Liquid Glass side dock &amp; long-press "+" capture orbs.</p>
-        </div>
-
-        <div class="duo-note-item">
-          <div class="fig-meta">
-            <span class="fig-idx">02</span>
-            <span class="fig-title" data-i18n="duo.f2.t">Half-Open · Flex Split</span>
-          </div>
-          <p class="fig-note" data-i18n="duo.f2.d">50/50 adaptive split along the hinge using iOS division reserved regions.</p>
-        </div>
-
-        <div class="duo-note-item">
-          <div class="fig-meta">
-            <span class="fig-idx">03</span>
-            <span class="fig-title" data-i18n="duo.f3.t">Fully Open · 7.6" Spread</span>
-          </div>
-          <p class="fig-note" data-i18n="duo.f3.d">Dual-column magazine view with vertical page-turn gestures.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Chapter II: Warm Paper Monograph Gallery -->
-  <section class="chapter chapter-tinted" id="craft">
-    <div class="wrap">
-      <div class="chapter-head reveal">
-        <span class="chapter-num">II.</span>
-        <h2 data-i18n="craft.title">Warm Paper Minimalism.</h2>
+        <h2 data-i18n="craft.title">Warm Paper &amp; Offline Intelligence.</h2>
         <p class="chapter-lead" data-i18n="craft.lead">
-          Titleless rice-paper pages set in Apple’s New York serif, inline voice waveforms with 100% offline transcription, and collectible Monograph Posters.
+          Titleless rice-paper pages in editorial serif, 100% offline voice transcription, free offline photo text recognition (OCR), and Pro offline semantic &amp; scene search — nothing leaves your device.
         </p>
       </div>
 
@@ -994,75 +1065,194 @@
           </div>
           <div class="phone-caption-idx">01 · STREAM</div>
           <h3 data-i18n="craft.p1.t">Titleless Journal</h3>
-          <p data-i18n="craft.p1.d">Photos, voice notes, and quiet prose without form clutter.</p>
+          <p data-i18n="craft.p1.d">Photos, voice notes, pinned highlights, and quiet prose without form clutter.</p>
+        </div>
+
+        <div class="phone-item reveal">
+          <div class="phone-shell" data-lightbox-src="assets/iphone-detail-en.jpg" data-lang-shot="iphone-detail">
+            <img src="assets/iphone-detail-en.jpg" alt="Offline Voice Transcription and Searchable Detail Page" data-i18n-alt="alt.voice" data-lang-shot="iphone-detail" />
+          </div>
+          <div class="phone-caption-idx">02 · OFFLINE</div>
+          <h3 data-i18n="craft.p2.t">Offline Search &amp; Voice</h3>
+          <p data-i18n="craft.p2.d">On-device voice transcription &amp; free photo OCR, plus Pro semantic and scene search.</p>
         </div>
 
         <div class="phone-item reveal">
           <div class="phone-shell" data-lightbox-src="assets/iphone-poster-en.jpg" data-lang-shot="iphone-poster">
             <img src="assets/iphone-poster-en.jpg" alt="Editorial Monograph Poster Studio" data-i18n-alt="alt.poster" data-lang-shot="iphone-poster" />
           </div>
-          <div class="phone-caption-idx">02 · MONOGRAPH</div>
-          <h3 data-i18n="craft.p2.t">Editorial Posters</h3>
-          <p data-i18n="craft.p2.d">Rice Paper, Linen, and Darkroom prints in four layouts.</p>
-        </div>
-
-        <div class="phone-item reveal">
-          <div class="phone-shell" data-lightbox-src="assets/iphone-detail-en.jpg" data-lang-shot="iphone-detail">
-            <img src="assets/iphone-detail-en.jpg" alt="Offline Voice Transcription and Ambient Colophon" data-i18n-alt="alt.voice" data-lang-shot="iphone-detail" />
-          </div>
-          <div class="phone-caption-idx">03 · VOICE</div>
-          <h3 data-i18n="craft.p3.t">Offline Transcription</h3>
-          <p data-i18n="craft.p3.d">On-device Speech recognition paired with place &amp; weather imprints.</p>
+          <div class="phone-caption-idx">03 · MONOGRAPH</div>
+          <h3 data-i18n="craft.p3.t">Editorial Posters</h3>
+          <p data-i18n="craft.p3.d">Rice Paper, Warm Linen, Darkroom, and Collage prints ready to save or share.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Chapter III: Time & Places Spread -->
-  <section class="chapter">
+  <!-- Chapter II: Magazine Stories -->
+  <section class="chapter chapter-tinted" id="stories">
     <div class="wrap">
       <div class="chapter-head reveal">
-        <span class="chapter-num">III.</span>
-        <h2 data-i18n="tp.title">Time &amp; Places.</h2>
-        <p class="chapter-lead" data-i18n="tp.lead">
-          Revisit every remembered day on a borderless paper calendar, or replay your journeys across an uncluttered Apple Map.
+        <span class="chapter-num">II.</span>
+        <h2 data-i18n="stories.title">Magazine Stories.</h2>
+        <p class="chapter-lead" data-i18n="stories.lead">
+          Bind scattered memories into curated warm-paper books across four editorial layouts — Travelogue, Chronicle, Gallery, and Essays — with custom covers and interactive footprint maps. 2 Stories free, unlimited with Pro.
         </p>
       </div>
 
-      <div class="book-spread">
-        <figure class="figure reveal">
-          <div class="figure-img" data-lightbox-src="assets/duo-open-calendar-en.jpg" data-lang-shot="duo-open-calendar">
-            <img src="assets/duo-open-calendar-en.jpg" alt="Split Warm Paper Calendar on iPhone Duo" data-i18n-alt="alt.calendar" data-lang-shot="duo-open-calendar" />
-          </div>
-          <div class="fig-meta">
-            <span class="fig-idx">01</span>
-            <span class="fig-title" data-i18n="tp.c1.t">Split Warm Paper Calendar</span>
-          </div>
-          <p class="fig-note" data-i18n="tp.c1.d">Terracotta dots mark each lived day, paired side-by-side with entries.</p>
-        </figure>
+      <div class="swipe-hint" data-i18n="ui.swipeScreens">← Swipe screens · Tap to enlarge →</div>
 
-        <figure class="figure reveal">
-          <div class="figure-img" data-lightbox-src="assets/duo-open-map-en.jpg" data-lang-shot="duo-open-map">
-            <img src="assets/duo-open-map-en.jpg" alt="Widescreen Footprint Map on iPhone Duo" data-i18n-alt="alt.map" data-lang-shot="duo-open-map" />
+      <div class="phone-duo">
+        <div class="phone-item reveal">
+          <div class="phone-shell" data-lightbox-src="assets/iphone-story-en.jpg" data-lang-shot="iphone-story">
+            <img src="assets/iphone-story-en.jpg" alt="LifeNote Travelogue Story with custom cover and footprint map" data-i18n-alt="alt.storyTravel" data-lang-shot="iphone-story" />
           </div>
-          <div class="fig-meta">
-            <span class="fig-idx">02</span>
-            <span class="fig-title" data-i18n="tp.c2.t">Widescreen Footprint Map</span>
+          <div class="phone-caption-idx">01 · TRAVELOGUE</div>
+          <h3 data-i18n="stories.s1.t">Travelogue &amp; Interactive Map</h3>
+          <p data-i18n="stories.s1.d">Link entries across days and cities into a printed-style monograph with mapped stops.</p>
+        </div>
+
+        <div class="phone-item reveal">
+          <div class="phone-shell" data-lightbox-src="assets/iphone-stories-en.jpg" data-lang-shot="iphone-stories">
+            <img src="assets/iphone-stories-en.jpg" alt="LifeNote Stories bookshelf across four editorial layouts" data-i18n-alt="alt.storiesShelf" data-lang-shot="iphone-stories" />
           </div>
-          <p class="fig-note" data-i18n="tp.c2.d">Photo &amp; audio pins with animated journey trail replay in LifeNote Pro.</p>
-        </figure>
+          <div class="phone-caption-idx">02 · FOUR LAYOUTS</div>
+          <h3 data-i18n="stories.s2.t">Four Warm-Paper Layouts</h3>
+          <p data-i18n="stories.s2.d">Travelogue, Chronicle, Gallery, and Essays — 2 Stories included free, unlimited in Pro.</p>
+        </div>
       </div>
     </div>
   </section>
 
-  <!-- Chapter IV: Free vs Pro -->
-  <section class="chapter chapter-tinted" id="plans">
+  <!-- Chapter III: Phone to Foldable & Tablet -->
+  <section class="chapter" id="devices">
+    <div class="wrap">
+      <div class="chapter-head reveal">
+        <span class="chapter-num">III.</span>
+        <h2 data-i18n="devices.title">Phone to Foldable &amp; Tablet.</h2>
+        <p class="chapter-lead" data-i18n="devices.lead">
+          Crafted natively for every screen you carry — from one-handed outer displays and hinge-aware split layouts on iPhone Duo and Android foldables, to multi-column reading and keyboard shortcuts on iPad and Android tablets.
+        </p>
+      </div>
+
+      <div class="duo-hero-seamless reveal" data-lightbox-dynamic="hero">
+        <picture>
+          <source id="heroDuoMobileSrc" media="(max-width: 680px)" srcset="assets/hero-duo-mobile-en.jpg" />
+          <img id="heroDuoImg" src="assets/hero-duo-en.jpg" alt="LifeNote across folded, half-open, and unfolded multi-posture displays" data-i18n-alt="alt.duoHero" />
+        </picture>
+      </div>
+
+      <div class="duo-notes">
+        <div class="duo-note-item">
+          <div class="fig-meta">
+            <span class="fig-idx">01</span>
+            <span class="fig-title" data-i18n="devices.f1.t">Pocket &amp; Folded</span>
+          </div>
+          <p class="fig-note" data-i18n="devices.f1.d">Effortless one-handed capture on phones and foldable outer screens with quick capture orbs.</p>
+        </div>
+
+        <div class="duo-note-item">
+          <div class="fig-meta">
+            <span class="fig-idx">02</span>
+            <span class="fig-title" data-i18n="devices.f2.t">Foldable Split &amp; Spread</span>
+          </div>
+          <p class="fig-note" data-i18n="devices.f2.d">Adaptive 50/50 hinge-aware layouts on iPhone Duo and Android foldables.</p>
+        </div>
+
+        <div class="duo-note-item">
+          <div class="fig-meta">
+            <span class="fig-idx">03</span>
+            <span class="fig-title" data-i18n="devices.f3.t">iPad &amp; Android Tablets</span>
+          </div>
+          <p class="fig-note" data-i18n="devices.f3.d">Multi-column magazine spreads, split-screen multitasking, and full keyboard shortcuts.</p>
+        </div>
+      </div>
+
+      <div class="tablet-showcase reveal">
+        <div class="tablet-header">
+          <div class="tablet-copy">
+            <span class="kicker" data-i18n="devices.tab.kicker">iPad &amp; Android Tablets</span>
+            <h3 data-i18n="devices.tab.t">Spacious like an open book.</h3>
+            <p data-i18n="devices.tab.d">Browse your timeline on the left and read full-bleed entries or widescreen Magazine Stories on the right — with split-screen multitasking and keyboard shortcuts built in.</p>
+          </div>
+          <div class="kbd-row" aria-hidden="true">
+            <span class="kbd-pill">⌘ / Ctrl + N</span>
+            <span class="kbd-pill">⌘ / Ctrl + F</span>
+            <span class="kbd-pill">⌘ / Ctrl + E</span>
+            <span class="kbd-pill">⌘ / Ctrl + S</span>
+          </div>
+        </div>
+
+        <div class="book-spread">
+          <figure class="figure reveal">
+            <div class="figure-img" data-lightbox-src="assets/ipad-split-en.jpg" data-lang-shot="ipad-split">
+              <img src="assets/ipad-split-en.jpg" alt="Dual-column warm paper reading layout on tablet" data-i18n-alt="alt.ipadSplit" data-lang-shot="ipad-split" />
+            </div>
+            <div class="fig-meta">
+              <span class="fig-idx">01</span>
+              <span class="fig-title" data-i18n="devices.tab.p1.t">Dual-Column Monograph</span>
+            </div>
+            <p class="fig-note" data-i18n="devices.tab.p1.d">Collapsible timeline sidebar alongside full-page reading and voice transcripts.</p>
+          </figure>
+
+          <figure class="figure reveal">
+            <div class="figure-img" data-lightbox-src="assets/ipad-story-travel-en.jpg" data-lang-shot="ipad-story-travel">
+              <img src="assets/ipad-story-travel-en.jpg" alt="Widescreen Magazine Story with route map on tablet" data-i18n-alt="alt.ipadStory" data-lang-shot="ipad-story-travel" />
+            </div>
+            <div class="fig-meta">
+              <span class="fig-idx">02</span>
+              <span class="fig-title" data-i18n="devices.tab.p2.t">Widescreen Story Spread</span>
+            </div>
+            <p class="fig-note" data-i18n="devices.tab.p2.d">Large-canvas covers, mapped travel stops, and editorial chapters on iPad and Android tablets.</p>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chapter IV: Time & Places -->
+  <section class="chapter chapter-tinted" id="places">
     <div class="wrap">
       <div class="chapter-head reveal">
         <span class="chapter-num">IV.</span>
+        <h2 data-i18n="tp.title">Time &amp; Places.</h2>
+        <p class="chapter-lead" data-i18n="tp.lead">
+          Revisit every remembered day on a borderless paper calendar, or explore your journeys on an uncluttered Footprint Map with photo, voice, and text pins, list view, and Pro animated trail replay.
+        </p>
+      </div>
+
+      <div class="swipe-hint" data-i18n="ui.swipeScreens">← Swipe screens · Tap to enlarge →</div>
+
+      <div class="phone-duo">
+        <div class="phone-item reveal">
+          <div class="phone-shell" data-lightbox-src="assets/iphone-calendar-en.jpg" data-lang-shot="iphone-calendar">
+            <img src="assets/iphone-calendar-en.jpg" alt="Warm Paper Calendar paired with journal entries" data-i18n-alt="alt.calendar" data-lang-shot="iphone-calendar" />
+          </div>
+          <div class="phone-caption-idx">01 · CALENDAR</div>
+          <h3 data-i18n="tp.c1.t">Warm Paper Calendar</h3>
+          <p data-i18n="tp.c1.d">Terracotta dots mark each lived day, paired with entries in their local event time zone.</p>
+        </div>
+
+        <div class="phone-item reveal">
+          <div class="phone-shell" data-lightbox-src="assets/iphone-map-en.jpg" data-lang-shot="iphone-map">
+            <img src="assets/iphone-map-en.jpg" alt="Footprint Map with photo, audio, and text pins" data-i18n-alt="alt.map" data-lang-shot="iphone-map" />
+          </div>
+          <div class="phone-caption-idx">02 · FOOTPRINT MAP</div>
+          <h3 data-i18n="tp.c2.t">Pure Footprint Map</h3>
+          <p data-i18n="tp.c2.d">Photo, audio, and text pins with list view — plus animated footprint replay in LifeNote Pro.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chapter V: Free vs Pro -->
+  <section class="chapter" id="plans">
+    <div class="wrap">
+      <div class="chapter-head reveal">
+        <span class="chapter-num">V.</span>
         <h2 data-i18n="plans.title">Free to keep. Pro to go further.</h2>
         <p class="chapter-lead" data-i18n="plans.lead">
-          Core journaling stays free. LifeNote Pro is an optional in-app purchase — Monthly, Yearly, or Lifetime. See the App Store for local pricing.
+          Core journaling stays free forever. LifeNote Pro is an optional in-app purchase — Monthly, Yearly, or Lifetime. See the App Store and Google Play for local pricing.
         </p>
       </div>
 
@@ -1074,49 +1264,56 @@
           <ul>
             <li data-i18n="plans.free.f1">Titleless journal with photos, videos, and voice notes</li>
             <li data-i18n="plans.free.f2">100% offline on-device voice transcription</li>
-            <li data-i18n="plans.free.f3">Face ID, Touch ID, and independent passcode lock</li>
-            <li data-i18n="plans.free.f4">Warm Paper calendar and Footprint Map</li>
-            <li data-i18n="plans.free.f5">Lossless Vault export and import, including journals back to 2011</li>
-            <li data-i18n="plans.free.f6">Native iPhone Duo layouts across folded and unfolded postures</li>
+            <li data-i18n="plans.free.f3">Offline photo text recognition (OCR)</li>
+            <li data-i18n="plans.free.f4">Biometric &amp; independent passcode lock (Face ID, Touch ID, and Android biometrics)</li>
+            <li data-i18n="plans.free.f5">2 Magazine Stories, Warm Paper Calendar, and Footprint Map</li>
+            <li data-i18n="plans.free.f6">Permanently free Open Vault v2 lossless export &amp; import</li>
           </ul>
         </article>
 
         <article class="plan-card pro reveal">
           <div class="plan-label" data-i18n="plans.pro.label">Pro</div>
           <h3 data-i18n="plans.pro.title">LifeNote Pro</h3>
-          <p class="plan-note" data-i18n="plans.pro.note">Optional upgrade for backup, replay, and archival poster themes.</p>
+          <p class="plan-note" data-i18n="plans.pro.note">Optional upgrade for private sync, unlimited Stories, and offline semantic search.</p>
           <ul>
             <li data-i18n="plans.pro.f1">Everything in Free</li>
-            <li data-i18n="plans.pro.f2">Private iCloud Backup and restore, manual or automatic</li>
-            <li data-i18n="plans.pro.f3">Animated Footprint Map Replay</li>
-            <li data-i18n="plans.pro.f4">Warm Linen &amp; Darkroom poster papers, and Collage layout</li>
-            <li data-i18n="plans.pro.f5">Family Sharing for Pro purchases</li>
-            <li data-i18n="plans.pro.f6">Yearly plan includes a 14-day free trial</li>
+            <li data-i18n="plans.pro.f2">Private sync &amp; backup — personal iCloud on iOS; personal Google Drive AppData or custom SAF folder (Syncthing, Nextcloud, USB) on Android</li>
+            <li data-i18n="plans.pro.f3">Unlimited Magazine Stories</li>
+            <li data-i18n="plans.pro.f4">Offline semantic &amp; visual scene search</li>
+            <li data-i18n="plans.pro.f5">Scoped Memory Pack export (by Story, Tag, or Date Range)</li>
+            <li data-i18n="plans.pro.f6">Animated Footprint Replay, plus Warm Linen, Darkroom &amp; Collage poster themes</li>
+            <li data-i18n="plans.pro.f7">Family Sharing (iOS) · Yearly plan includes a 14-day free trial</li>
           </ul>
         </article>
       </div>
 
       <div class="plan-foot">
-        <p data-i18n="plans.iap">Available via Monthly, Yearly, or Lifetime in-app purchase. See the App Store for local pricing.</p>
-        <p data-i18n="plans.founding">Founding Pro: Early paid users automatically receive Founding Pro — a permanent Pro entitlement. Thank you for staying with us.</p>
+        <p data-i18n="plans.iap">Available via Monthly, Yearly, or Lifetime in-app purchase. See the App Store and Google Play for local pricing.</p>
+        <p data-i18n="plans.founding">Founding Pro: Early one-time buyers prior to v4.1 automatically receive Founding Pro — a permanent Pro entitlement. Thank you for staying with us.</p>
         <div class="hero-cta plan-download">
-          <a class="appstore-btn" href="https://apps.apple.com/app/id423209888" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.63c.03 3.16 2.77 4.21 2.8 4.22-.02.07-.44 1.5-1.44 2.97-.87 1.27-1.77 2.53-3.19 2.56-1.4.03-1.85-.83-3.45-.83-1.6 0-2.1.8-3.42.86-1.37.05-2.42-1.37-3.3-2.63-1.8-2.6-3.17-7.35-1.33-10.56.92-1.59 2.56-2.6 4.34-2.63 1.35-.03 2.63.91 3.45.91.82 0 2.37-1.13 4-.96.68.03 2.59.27 3.82 2.07-.1.06-2.28 1.33-2.28 3.99zM14.7 5.3c.73-.88 1.22-2.11 1.09-3.33-1.05.04-2.32.7-3.07 1.58-.68.78-1.27 2.03-1.11 3.23 1.17.09 2.36-.6 3.09-1.48z"/></svg>
-            <span data-i18n="cta.download">Download on the App Store</span>
-          </a>
+          <div class="store-buttons">
+            <a class="store-btn" href="https://apps.apple.com/app/id423209888" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.63c.03 3.16 2.77 4.21 2.8 4.22-.02.07-.44 1.5-1.44 2.97-.87 1.27-1.77 2.53-3.19 2.56-1.4.03-1.85-.83-3.45-.83-1.6 0-2.1.8-3.42.86-1.37.05-2.42-1.37-3.3-2.63-1.8-2.6-3.17-7.35-1.33-10.56.92-1.59 2.56-2.6 4.34-2.63 1.35-.03 2.63.91 3.45.91.82 0 2.37-1.13 4-.96.68.03 2.59.27 3.82 2.07-.1.06-2.28 1.33-2.28 3.99zM14.7 5.3c.73-.88 1.22-2.11 1.09-3.33-1.05.04-2.32.7-3.07 1.58-.68.78-1.27 2.03-1.11 3.23 1.17.09 2.36-.6 3.09-1.48z"/></svg>
+              <span data-i18n="cta.appstore">App Store</span>
+            </a>
+            <a class="store-btn secondary" href="https://play.google.com/store/apps/details?id=com.tobytaro.lifenote" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l.1.1 9.2-9.2v-.2L3.7 2.3l-.1.1zm12.3 12.7-3-3.1v-.2l3-3.1.1.1 3.6 2.1c1 .6 1 1.6 0 2.2l-3.6 2-.1 0zm-11.2 6.8 10.2-5.8-2.8-2.8-7.4 8.6zm0-19.8 7.4 8.6 2.8-2.8L4.7 2.1z"/></svg>
+              <span data-i18n="cta.googleplay">Google Play</span>
+            </a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Chapter V: Printed Index of Principles -->
-  <section class="chapter" id="principles">
+  <!-- Chapter VI: Printed Index of Principles -->
+  <section class="chapter chapter-tinted" id="principles">
     <div class="wrap">
       <div class="chapter-head reveal">
-        <span class="chapter-num">V.</span>
+        <span class="chapter-num">VI.</span>
         <h2 data-i18n="idx.title">Built to Outlast.</h2>
         <p class="chapter-lead" data-i18n="idx.lead">
-          Originally launched in 2011, rebuilt for today.
+          Originally launched in 2011, rebuilt in 2026 for a new decade of private writing.
         </p>
       </div>
 
@@ -1124,79 +1321,91 @@
         <div class="index-row reveal">
           <span class="index-num">01</span>
           <span class="index-term" data-i18n="idx.r1.t">Local-First Privacy</span>
-          <p class="index-desc" data-i18n="idx.r1.d">No accounts, no ads, no tracking. Entries stay on your iPhone; Pro optionally backs up to your personal iCloud. Secured with Face ID and an independent passcode.</p>
+          <p class="index-desc" data-i18n="idx.r1.d">No accounts, no ads, no tracking. Entries stay on your device; Pro syncs and backs up strictly to your own iCloud (iOS) or Google Drive AppData / custom SAF folder (Android). Secured with biometrics and an independent passcode.</p>
         </div>
 
         <div class="index-row reveal">
           <span class="index-num">02</span>
-          <span class="index-term" data-i18n="idx.r2.t">Lossless Vault</span>
-          <p class="index-desc" data-i18n="idx.r2.d">Export or import every word, original photo, audio clip, and location as an open, AI-ready LifeNote Vault — permanently free. Legacy journals back to 2011 migrate seamlessly.</p>
+          <span class="index-term" data-i18n="idx.r2.t">Cross-Platform Open Vault v2</span>
+          <p class="index-desc" data-i18n="idx.r2.d">Export or import every word, original photo, audio clip, and location as an open, AI-ready Open Vault v2 archive — permanently free. Move your library losslessly between iPhone, iPad, and Android, or migrate legacy journals back to 2011.</p>
         </div>
 
         <div class="index-row reveal">
           <span class="index-num">03</span>
-          <span class="index-term" data-i18n="idx.r3.t">Free, with optional Pro</span>
-          <p class="index-desc" data-i18n="idx.r3.d">LifeNote 4.1 is free to download in 6 languages. Optional Pro unlocks iCloud Backup, Footprint Replay, and Linen &amp; Darkroom Posters through Monthly, Yearly, or Lifetime in-app purchase.</p>
+          <span class="index-term" data-i18n="idx.r3.t">Free, with Optional Pro</span>
+          <p class="index-desc" data-i18n="idx.r3.d">Free to download on iOS and Android in 6 languages. Optional Pro unlocks private sync &amp; backup, unlimited Stories, offline semantic search, Memory Pack exports, Footprint Replay, and archival poster themes.</p>
         </div>
 
         <div class="index-row reveal">
           <span class="index-num">04</span>
           <span class="index-term" data-i18n="idx.r4.t">Founding Pro</span>
-          <p class="index-desc" data-i18n="idx.r4.d">Every user who purchased LifeNote prior to v4.1 is automatically recognized on upgrade with permanent Founding Pro access.</p>
+          <p class="index-desc" data-i18n="idx.r4.d">Early one-time buyers prior to v4.1 are automatically recognized on upgrade with permanent Founding Pro access.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Chapter VI: FAQ & Support -->
-  <section class="chapter chapter-tinted" id="faq">
+  <!-- Chapter VII: FAQ & Support -->
+  <section class="chapter" id="faq">
     <div class="wrap">
       <div class="chapter-head reveal">
-        <span class="chapter-num">VI.</span>
+        <span class="chapter-num">VII.</span>
         <h2 data-i18n="faq.title">Questions, answered quietly.</h2>
         <p class="chapter-lead" data-i18n="faq.lead">
-          Privacy, Founding Pro, Free versus Pro, and how to reach support.
+          Privacy, cross-platform migration, Founding Pro, Free versus Pro, and how to reach support.
         </p>
       </div>
 
       <div class="faq-list">
         <article class="faq-item reveal">
           <h3 data-i18n="faq.q1">Where does my journal live?</h3>
-          <p data-i18n="faq.a1">LifeNote is local-first. There are no accounts, ads, or tracking. Entries stay on your iPhone; Pro optionally backs up to your personal iCloud. Entries are locked with Face ID and an independent passcode. The developer never receives your journal content.</p>
+          <p data-i18n="faq.a1">LifeNote is local-first on both iOS and Android. There are no accounts, ads, or tracking. Entries stay on your device; Pro optionally syncs and backs up to your personal iCloud on iPhone and iPad, or to your personal Google Drive AppData or a custom SAF folder (such as Syncthing, Nextcloud, or USB storage) on Android. The developer never receives your journal content.</p>
         </article>
         <article class="faq-item reveal">
-          <h3 data-i18n="faq.q2">I paid for LifeNote before 4.1. What happens now?</h3>
-          <p data-i18n="faq.a2">Early paid users automatically become Founding Pro, with permanent Pro access. No extra purchase is required.</p>
+          <h3 data-i18n="faq.q2">How do I sync or migrate between iOS and Android?</h3>
+          <p data-i18n="faq.a2">Each platform syncs privately through its own personal cloud (iCloud on iOS/iPadOS; Google Drive AppData or a custom SAF folder on Android). Whenever you switch devices or move between iOS and Android, use the permanently free Open Vault v2 to export and import your full library losslessly.</p>
         </article>
         <article class="faq-item reveal">
-          <h3 data-i18n="faq.q3">What is the difference between Free and Pro?</h3>
-          <p data-i18n="faq.a3">Free includes the journal, offline transcription, lock, calendar, Footprint Map, and lossless Vault. Pro adds iCloud Backup, Footprint Map Replay, and Linen &amp; Darkroom posters. Pro is available as Monthly, Yearly, or Lifetime in-app purchase; see the App Store for local pricing.</p>
+          <h3 data-i18n="faq.q3">I purchased LifeNote prior to v4.1. What happens now?</h3>
+          <p data-i18n="faq.a3">Early one-time buyers prior to v4.1 automatically become Founding Pro, with permanent Pro access. No extra purchase is required.</p>
         </article>
         <article class="faq-item reveal">
-          <h3 data-i18n="faq.q4">How do I contact support?</h3>
-          <p><span data-i18n="faq.a4">Email</span> <a href="mailto:ty@ttgamestudio.com">ty@ttgamestudio.com</a><span data-i18n="faq.a4.p1">. </span><span data-i18n="faq.a4b">You can also read the</span> <a href="https://tobytaro.github.io/lifenote-privacy/" target="_blank" rel="noopener" data-i18n="foot.privacy">Privacy Policy</a><span data-i18n="faq.a4.p2">.</span></p>
+          <h3 data-i18n="faq.q4">What is the difference between Free and Pro?</h3>
+          <p data-i18n="faq.a4">Free includes the titleless journal, offline voice transcription, offline photo OCR, biometric/passcode lock, 2 Magazine Stories, Calendar, Footprint Map, and permanently free Open Vault v2. Pro adds private sync &amp; backup, unlimited Stories, offline semantic &amp; scene search, scoped Memory Pack export, Footprint Replay, and Warm Linen, Darkroom &amp; Collage posters. See the App Store and Google Play for local pricing.</p>
+        </article>
+        <article class="faq-item reveal">
+          <h3 data-i18n="faq.q5">How do I contact support?</h3>
+          <p><span data-i18n="faq.a5">Email</span> <a href="mailto:ty@ttgamestudio.com">ty@ttgamestudio.com</a><span data-i18n="faq.a5.p1">. </span><span data-i18n="faq.a5b">You can also read our</span> <a href="https://tobytaro.github.io/lifenote-privacy/" target="_blank" rel="noopener" data-i18n="foot.privacyIos">Privacy Policy (iOS)</a><span data-i18n="faq.a5.sep">, </span><a href="https://tobytaro.github.io/lifenote-privacy/android-privacy.html" target="_blank" rel="noopener" data-i18n="foot.privacyAndroid">Privacy Policy (Android)</a><span data-i18n="faq.a5.and"> and </span><a href="https://tobytaro.github.io/lifenote-privacy/terms" target="_blank" rel="noopener" data-i18n="foot.terms">Terms</a><span data-i18n="faq.a5.p2">.</span></p>
         </article>
       </div>
     </div>
   </section>
 
   <!-- Quiet Editorial Colophon -->
-  <footer>
+  <footer class="chapter-tinted">
     <div class="wrap">
       <div class="colophon-rule"></div>
       <div class="colophon-stamp">— LIFENOTE &nbsp;·&nbsp; 2011 — 2026 —</div>
       <div class="footer-cta">
-        <a class="appstore-btn" href="https://apps.apple.com/app/id423209888" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.63c.03 3.16 2.77 4.21 2.8 4.22-.02.07-.44 1.5-1.44 2.97-.87 1.27-1.77 2.53-3.19 2.56-1.4.03-1.85-.83-3.45-.83-1.6 0-2.1.8-3.42.86-1.37.05-2.42-1.37-3.3-2.63-1.8-2.6-3.17-7.35-1.33-10.56.92-1.59 2.56-2.6 4.34-2.63 1.35-.03 2.63.91 3.45.91.82 0 2.37-1.13 4-.96.68.03 2.59.27 3.82 2.07-.1.06-2.28 1.33-2.28 3.99zM14.7 5.3c.73-.88 1.22-2.11 1.09-3.33-1.05.04-2.32.7-3.07 1.58-.68.78-1.27 2.03-1.11 3.23 1.17.09 2.36-.6 3.09-1.48z"/></svg>
-          <span data-i18n="cta.download">Download on the App Store</span>
-        </a>
-        <p class="hero-req" data-i18n="hero.req">iPhone · Requires iOS 18.0 or later</p>
+        <div class="store-buttons">
+          <a class="store-btn" href="https://apps.apple.com/app/id423209888" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.63c.03 3.16 2.77 4.21 2.8 4.22-.02.07-.44 1.5-1.44 2.97-.87 1.27-1.77 2.53-3.19 2.56-1.4.03-1.85-.83-3.45-.83-1.6 0-2.1.8-3.42.86-1.37.05-2.42-1.37-3.3-2.63-1.8-2.6-3.17-7.35-1.33-10.56.92-1.59 2.56-2.6 4.34-2.63 1.35-.03 2.63.91 3.45.91.82 0 2.37-1.13 4-.96.68.03 2.59.27 3.82 2.07-.1.06-2.28 1.33-2.28 3.99zM14.7 5.3c.73-.88 1.22-2.11 1.09-3.33-1.05.04-2.32.7-3.07 1.58-.68.78-1.27 2.03-1.11 3.23 1.17.09 2.36-.6 3.09-1.48z"/></svg>
+            <span data-i18n="cta.appstore">App Store</span>
+          </a>
+          <a class="store-btn secondary" href="https://play.google.com/store/apps/details?id=com.tobytaro.lifenote" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.6 2.4c-.3.3-.5.8-.5 1.4v16.4c0 .6.2 1.1.5 1.4l.1.1 9.2-9.2v-.2L3.7 2.3l-.1.1zm12.3 12.7-3-3.1v-.2l3-3.1.1.1 3.6 2.1c1 .6 1 1.6 0 2.2l-3.6 2-.1 0zm-11.2 6.8 10.2-5.8-2.8-2.8-7.4 8.6zm0-19.8 7.4 8.6 2.8-2.8L4.7 2.1z"/></svg>
+            <span data-i18n="cta.googleplay">Google Play</span>
+          </a>
+        </div>
+        <p class="hero-req" data-i18n="hero.req">iOS 18.0+ (iPhone &amp; iPad) · Android (Google Play)</p>
       </div>
       <div class="colophon-links">
         <a href="https://apps.apple.com/app/id423209888" target="_blank" rel="noopener" data-i18n="foot.store">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.tobytaro.lifenote" target="_blank" rel="noopener" data-i18n="foot.play">Google Play</a>
         <a href="mailto:ty@ttgamestudio.com" data-i18n="foot.support">Support</a>
-        <a href="https://tobytaro.github.io/lifenote-privacy/" target="_blank" rel="noopener" data-i18n="foot.privacy">Privacy Policy</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener" data-i18n="foot.eula">Apple EULA</a>
+        <a href="https://tobytaro.github.io/lifenote-privacy/" target="_blank" rel="noopener" data-i18n="foot.privacyIos">Privacy Policy (iOS)</a>
+        <a href="https://tobytaro.github.io/lifenote-privacy/android-privacy.html" target="_blank" rel="noopener" data-i18n="foot.privacyAndroid">Privacy Policy (Android)</a>
+        <a href="https://tobytaro.github.io/lifenote-privacy/terms" target="_blank" rel="noopener" data-i18n="foot.terms">Terms</a>
       </div>
       <p class="colophon-credit" data-i18n="foot.copy">
         © 2011–2026 Toby Ye
@@ -1238,288 +1447,366 @@
 
     const i18n = {
       en: {
-        "meta.title": "LifeNote 4.1 — Private Local-First Journal",
-        "meta.desc": "Free to download now. A private, local-first iOS personal journal. Originally launched in 2011, rebuilt for today.",
-        "nav.duo": "iPhone Duo",
+        "meta.title": "LifeNote — Private, Local-First Journal",
+        "meta.desc": "Free to download now on iPhone, iPad, and Android. A private, local-first personal journal born in 2011 and rebuilt for today.",
+        "nav.stories": "Stories",
         "nav.craft": "Warm Paper",
+        "nav.devices": "Fold & Tablet",
         "nav.plans": "Free & Pro",
         "nav.faq": "FAQ",
         "nav.download": "Download",
         "ui.swipeScreens": "← Swipe screens · Tap to enlarge →",
-        "hero.kicker": "Free to download now",
-        "hero.title": "Private, local-first iOS personal journal",
-        "hero.lead": "Born in 2011, rebuilt for today. A calm Warm Paper diary for words, photos, and voice — kept on your iPhone.",
-        "hero.req": "iPhone · Requires iOS 18.0 or later",
-        "cta.download": "Download on the App Store",
-        "duo.title": "Folded to Unfolded.",
-        "duo.lead": "Native three-posture design for iPhone Duo — effortless one-handed capture when closed, 50/50 split along the hinge when half-open, and dual-column magazine reading when unfolded.",
-        "duo.f1.t": "Closed · 5.4\" Outer",
-        "duo.f1.d": "Vertical Liquid Glass side dock & long-press \"+\" capture orbs.",
-        "duo.f2.t": "Half-Open · Flex Split",
-        "duo.f2.d": "50/50 adaptive split along the hinge using iOS division reserved regions.",
-        "duo.f3.t": "Fully Open · 7.6\" Spread",
-        "duo.f3.d": "Dual-column magazine view with vertical page-turn gestures.",
-        "craft.title": "Warm Paper Minimalism.",
-        "craft.lead": "Titleless rice-paper pages set in Apple’s New York serif, inline voice waveforms with 100% offline transcription, and collectible Monograph Posters.",
+        "hero.kicker": "Free to download · iOS & Android",
+        "hero.title": "LifeNote — Private, Local-First Journal",
+        "hero.lead": "Born in 2011, rebuilt for today. A calm Warm Paper journal for words, photos, and voice — across iPhone, iPad, and Android.",
+        "hero.req": "iOS 18.0+ (iPhone & iPad) · Android (Google Play)",
+        "cta.appstore": "App Store",
+        "cta.googleplay": "Google Play",
+        "stories.title": "Magazine Stories.",
+        "stories.lead": "Bind scattered memories into curated warm-paper books across four editorial layouts — Travelogue, Chronicle, Gallery, and Essays — with custom covers and interactive footprint maps. 2 Stories free, unlimited with Pro.",
+        "stories.s1.t": "Travelogue & Interactive Map",
+        "stories.s1.d": "Link entries across days and cities into a printed-style monograph with mapped stops.",
+        "stories.s2.t": "Four Warm-Paper Layouts",
+        "stories.s2.d": "Travelogue, Chronicle, Gallery, and Essays — 2 Stories included free, unlimited in Pro.",
+        "craft.title": "Warm Paper & Offline Intelligence.",
+        "craft.lead": "Titleless rice-paper pages in editorial serif, 100% offline voice transcription, free offline photo text recognition (OCR), and Pro offline semantic & scene search — nothing leaves your device.",
         "craft.p1.t": "Titleless Journal",
-        "craft.p1.d": "Photos, voice notes, and quiet prose without form clutter.",
-        "craft.p2.t": "Editorial Posters",
-        "craft.p2.d": "Rice Paper, Linen, and Darkroom prints in four layouts.",
-        "craft.p3.t": "Offline Transcription",
-        "craft.p3.d": "On-device Speech recognition paired with place & weather imprints.",
+        "craft.p1.d": "Photos, voice notes, pinned highlights, and quiet prose without form clutter.",
+        "craft.p2.t": "Offline Search & Voice",
+        "craft.p2.d": "On-device voice transcription & free photo OCR, plus Pro semantic and scene search.",
+        "craft.p3.t": "Editorial Posters",
+        "craft.p3.d": "Rice Paper, Warm Linen, Darkroom, and Collage prints ready to save or share.",
+        "devices.title": "Phone to Foldable & Tablet.",
+        "devices.lead": "Crafted natively for every screen you carry — from one-handed outer displays and hinge-aware split layouts on iPhone Duo and Android foldables, to multi-column reading and keyboard shortcuts on iPad and Android tablets.",
+        "devices.f1.t": "Pocket & Folded",
+        "devices.f1.d": "Effortless one-handed capture on phones and foldable outer screens with quick capture orbs.",
+        "devices.f2.t": "Foldable Split & Spread",
+        "devices.f2.d": "Adaptive 50/50 hinge-aware layouts on iPhone Duo and Android foldables.",
+        "devices.f3.t": "iPad & Android Tablets",
+        "devices.f3.d": "Multi-column magazine spreads, split-screen multitasking, and full keyboard shortcuts.",
+        "devices.tab.kicker": "iPad & Android Tablets",
+        "devices.tab.t": "Spacious like an open book.",
+        "devices.tab.d": "Browse your timeline on the left and read full-bleed entries or widescreen Magazine Stories on the right — with split-screen multitasking and keyboard shortcuts built in.",
+        "devices.tab.p1.t": "Dual-Column Monograph",
+        "devices.tab.p1.d": "Collapsible timeline sidebar alongside full-page reading and voice transcripts.",
+        "devices.tab.p2.t": "Widescreen Story Spread",
+        "devices.tab.p2.d": "Large-canvas covers, mapped travel stops, and editorial chapters on iPad and Android tablets.",
         "tp.title": "Time & Places.",
-        "tp.lead": "Revisit every remembered day on a borderless paper calendar, or replay your journeys across an uncluttered Apple Map.",
-        "tp.c1.t": "Split Warm Paper Calendar",
-        "tp.c1.d": "Terracotta dots mark each lived day, paired side-by-side with entries.",
-        "tp.c2.t": "Widescreen Footprint Map",
-        "tp.c2.d": "Photo & audio pins with animated journey trail replay in LifeNote Pro.",
+        "tp.lead": "Revisit every remembered day on a borderless paper calendar, or explore your journeys on an uncluttered Footprint Map with photo, voice, and text pins, list view, and Pro animated trail replay.",
+        "tp.c1.t": "Warm Paper Calendar",
+        "tp.c1.d": "Terracotta dots mark each lived day, paired side-by-side with entries in their local event time zone.",
+        "tp.c2.t": "Pure Footprint Map",
+        "tp.c2.d": "Photo, audio, and text pins with list view — plus animated footprint replay in LifeNote Pro.",
         "plans.title": "Free to keep. Pro to go further.",
-        "plans.lead": "Core journaling stays free. LifeNote Pro is an optional in-app purchase — Monthly, Yearly, or Lifetime. See the App Store for local pricing.",
+        "plans.lead": "Core journaling stays free forever. LifeNote Pro is an optional in-app purchase — Monthly, Yearly, or Lifetime. See the App Store and Google Play for local pricing.",
         "plans.free.label": "Free",
         "plans.free.title": "LifeNote Free",
         "plans.free.note": "The complete private journal, free to download and keep.",
         "plans.free.f1": "Titleless journal with photos, videos, and voice notes",
         "plans.free.f2": "100% offline on-device voice transcription",
-        "plans.free.f3": "Face ID, Touch ID, and independent passcode lock",
-        "plans.free.f4": "Warm Paper calendar and Footprint Map",
-        "plans.free.f5": "Lossless Vault export and import, including journals back to 2011",
-        "plans.free.f6": "Native iPhone Duo layouts across folded and unfolded postures",
+        "plans.free.f3": "Offline photo text recognition (OCR)",
+        "plans.free.f4": "Biometric & independent passcode lock (Face ID, Touch ID, and Android biometrics)",
+        "plans.free.f5": "2 Magazine Stories, Warm Paper Calendar, and Footprint Map",
+        "plans.free.f6": "Permanently free Open Vault v2 lossless export & import",
         "plans.pro.label": "Pro",
         "plans.pro.title": "LifeNote Pro",
-        "plans.pro.note": "Optional upgrade for backup, replay, and archival poster themes.",
+        "plans.pro.note": "Optional upgrade for private sync, unlimited Stories, and offline semantic search.",
         "plans.pro.f1": "Everything in Free",
-        "plans.pro.f2": "Private iCloud Backup and restore, manual or automatic",
-        "plans.pro.f3": "Animated Footprint Map Replay",
-        "plans.pro.f4": "Warm Linen & Darkroom poster papers, and Collage layout",
-        "plans.pro.f5": "Family Sharing for Pro purchases",
-        "plans.pro.f6": "Yearly plan includes a 14-day free trial",
-        "plans.iap": "Available via Monthly, Yearly, or Lifetime in-app purchase. See the App Store for local pricing.",
-        "plans.founding": "Founding Pro: Early paid users automatically receive Founding Pro — a permanent Pro entitlement. Thank you for staying with us.",
+        "plans.pro.f2": "Private sync & backup — personal iCloud on iOS; personal Google Drive AppData or custom SAF folder (Syncthing, Nextcloud, USB) on Android",
+        "plans.pro.f3": "Unlimited Magazine Stories",
+        "plans.pro.f4": "Offline semantic & visual scene search",
+        "plans.pro.f5": "Scoped Memory Pack export (by Story, Tag, or Date Range)",
+        "plans.pro.f6": "Animated Footprint Replay, plus Warm Linen, Darkroom & Collage poster themes",
+        "plans.pro.f7": "Family Sharing (iOS) · Yearly plan includes a 14-day free trial",
+        "plans.iap": "Available via Monthly, Yearly, or Lifetime in-app purchase. See the App Store and Google Play for local pricing.",
+        "plans.founding": "Founding Pro: Early one-time buyers prior to v4.1 automatically receive Founding Pro — a permanent Pro entitlement. Thank you for staying with us.",
         "idx.title": "Built to Outlast.",
-        "idx.lead": "Originally launched in 2011, rebuilt for today.",
+        "idx.lead": "Originally launched in 2011, rebuilt in 2026 for a new decade of private writing.",
         "idx.r1.t": "Local-First Privacy",
-        "idx.r1.d": "No accounts, no ads, no tracking. Entries stay on your iPhone; Pro optionally backs up to your personal iCloud. Secured with Face ID and an independent passcode.",
-        "idx.r2.t": "Lossless Vault",
-        "idx.r2.d": "Export or import every word, original photo, audio clip, and location as an open, AI-ready LifeNote Vault — permanently free. Legacy journals back to 2011 migrate seamlessly.",
-        "idx.r3.t": "Free, with optional Pro",
-        "idx.r3.d": "LifeNote 4.1 is free to download in 6 languages. Optional Pro unlocks iCloud Backup, Footprint Replay, and Linen & Darkroom Posters through Monthly, Yearly, or Lifetime in-app purchase.",
+        "idx.r1.d": "No accounts, no ads, no tracking. Entries stay on your device; Pro syncs and backs up strictly to your own iCloud (iOS) or Google Drive AppData / custom SAF folder (Android). Secured with biometrics and an independent passcode.",
+        "idx.r2.t": "Cross-Platform Open Vault v2",
+        "idx.r2.d": "Export or import every word, original photo, audio clip, and location as an open, AI-ready Open Vault v2 archive — permanently free. Move your library losslessly between iPhone, iPad, and Android, or migrate legacy journals back to 2011.",
+        "idx.r3.t": "Free, with Optional Pro",
+        "idx.r3.d": "Free to download on iOS and Android in 6 languages. Optional Pro unlocks private sync & backup, unlimited Stories, offline semantic search, Memory Pack exports, Footprint Replay, and archival poster themes.",
         "idx.r4.t": "Founding Pro",
-        "idx.r4.d": "Every user who purchased LifeNote prior to v4.1 is automatically recognized on upgrade with permanent Founding Pro access.",
+        "idx.r4.d": "Early one-time buyers prior to v4.1 are automatically recognized on upgrade with permanent Founding Pro access.",
         "faq.title": "Questions, answered quietly.",
-        "faq.lead": "Privacy, Founding Pro, Free versus Pro, and how to reach support.",
+        "faq.lead": "Privacy, cross-platform migration, Founding Pro, Free versus Pro, and how to reach support.",
         "faq.q1": "Where does my journal live?",
-        "faq.a1": "LifeNote is local-first. There are no accounts, ads, or tracking. Entries stay on your iPhone; Pro optionally backs up to your personal iCloud. Entries are locked with Face ID and an independent passcode. The developer never receives your journal content.",
-        "faq.q2": "I paid for LifeNote before 4.1. What happens now?",
-        "faq.a2": "Early paid users automatically become Founding Pro, with permanent Pro access. No extra purchase is required.",
-        "faq.q3": "What is the difference between Free and Pro?",
-        "faq.a3": "Free includes the journal, offline transcription, lock, calendar, Footprint Map, and lossless Vault. Pro adds iCloud Backup, Footprint Map Replay, and Linen & Darkroom posters. Pro is available as Monthly, Yearly, or Lifetime in-app purchase; see the App Store for local pricing.",
-        "faq.q4": "How do I contact support?",
-        "faq.a4": "Email",
-        "faq.a4.p1": ". ",
-        "faq.a4b": "You can also read the",
-        "faq.a4.p2": ".",
+        "faq.a1": "LifeNote is local-first on both iOS and Android. There are no accounts, ads, or tracking. Entries stay on your device; Pro optionally syncs and backs up to your personal iCloud on iPhone and iPad, or to your personal Google Drive AppData or a custom SAF folder (such as Syncthing, Nextcloud, or USB storage) on Android. The developer never receives your journal content.",
+        "faq.q2": "How do I sync or migrate between iOS and Android?",
+        "faq.a2": "Each platform syncs privately through its own personal cloud (iCloud on iOS/iPadOS; Google Drive AppData or a custom SAF folder on Android). Whenever you switch devices or move between iOS and Android, use the permanently free Open Vault v2 to export and import your full library losslessly.",
+        "faq.q3": "I purchased LifeNote prior to v4.1. What happens now?",
+        "faq.a3": "Early one-time buyers prior to v4.1 automatically become Founding Pro, with permanent Pro access. No extra purchase is required.",
+        "faq.q4": "What is the difference between Free and Pro?",
+        "faq.a4": "Free includes the titleless journal, offline voice transcription, offline photo OCR, biometric/passcode lock, 2 Magazine Stories, Calendar, Footprint Map, and permanently free Open Vault v2. Pro adds private sync & backup, unlimited Stories, offline semantic & scene search, scoped Memory Pack export, Footprint Replay, and Warm Linen, Darkroom & Collage posters. See the App Store and Google Play for local pricing.",
+        "faq.q5": "How do I contact support?",
+        "faq.a5": "Email",
+        "faq.a5.p1": ". ",
+        "faq.a5b": "You can also read our",
+        "faq.a5.sep": ", ",
+        "faq.a5.and": " and ",
+        "faq.a5.p2": ".",
         "foot.store": "App Store",
+        "foot.play": "Google Play",
         "foot.support": "Support",
-        "foot.privacy": "Privacy Policy",
-        "foot.eula": "Apple EULA",
+        "foot.privacyIos": "Privacy Policy (iOS)",
+        "foot.privacyAndroid": "Privacy Policy (Android)",
+        "foot.terms": "Terms",
         "foot.copy": "© 2011–2026 Toby Ye",
         "alt.heroPoster": "LifeNote Warm Paper journal on a sunlit wooden desk",
-        "alt.duoHero": "LifeNote 4.1 across Closed, Half-Open, and Fully Open iPhone Duo postures",
+        "alt.storyTravel": "LifeNote Travelogue Story with custom cover and footprint map",
+        "alt.storiesShelf": "LifeNote Stories bookshelf across four editorial layouts",
         "alt.journal": "Titleless Rice-Paper Journal Stream",
         "alt.poster": "Editorial Monograph Poster Studio",
-        "alt.voice": "Offline Voice Transcription and Ambient Colophon",
-        "alt.calendar": "Split Warm Paper Calendar on iPhone Duo",
-        "alt.map": "Widescreen Footprint Map on iPhone Duo",
+        "alt.voice": "Offline Voice Transcription and Searchable Detail Page",
+        "alt.duoHero": "LifeNote across folded, half-open, and unfolded multi-posture displays",
+        "alt.ipadSplit": "Dual-column warm paper reading layout on tablet",
+        "alt.ipadStory": "Widescreen Magazine Story with route map on tablet",
+        "alt.calendar": "Warm Paper Calendar paired with journal entries",
+        "alt.map": "Footprint Map with photo, audio, and text pins",
         "alt.lightbox": "Full resolution preview"
       },
       "zh-Hans": {
-        "meta.title": "LifeNote 4.1 — 本地优先的私人日记",
-        "meta.desc": "现已免费下载。本地优先的 iOS 私人日记应用。始于 2011 年，焕新回归。",
-        "nav.duo": "iPhone Duo",
-        "nav.craft": "暖纸美学",
+        "meta.title": "LifeNote — 私密、本地优先的个人记录",
+        "meta.desc": "现已免费下载，支持 iPhone、iPad 与 Android。始于 2011 年，2026 年重构回归的暖纸私人手记。",
+        "nav.stories": "故事集",
+        "nav.craft": "暖纸与离线智能",
+        "nav.devices": "折叠屏与平板",
         "nav.plans": "免费与 Pro",
         "nav.faq": "常见问题",
         "nav.download": "下载",
         "ui.swipeScreens": "← 左右滑动画面 · 轻点放大 →",
-        "hero.kicker": "现已免费下载",
-        "hero.title": "本地优先的 iOS 私人日记",
-        "hero.lead": "始于 2011 年，焕新回归。温润暖纸手记，文字、照片与语音都留在你的 iPhone 上。",
-        "hero.req": "适用于 iPhone · 需要 iOS 18.0 或更高版本",
-        "cta.download": "前往 App Store 下载",
-        "duo.title": "一折一展，皆成画册。",
-        "duo.lead": "专为 iPhone Duo 打造的原生三形态设计——合盖单手速记、半折沿中缝 50/50 分栏、完全展开进入双栏杂志阅读。",
-        "duo.f1.t": "合盖 · 5.4\" 外屏",
-        "duo.f1.d": "垂直液态玻璃侧边 Dock 与长按「+」悬浮拍照/录音球。",
-        "duo.f2.t": "半展开 · 折角分屏",
-        "duo.f2.d": "读取 iOS 原生折痕保留区，自然沿中缝精准 50/50 分栏。",
-        "duo.f3.t": "完全展开 · 7.6\" 双栏",
-        "duo.f3.d": "左侧时光流、右侧满幅杂志单页，支持顺滑垂直翻页。",
-        "craft.title": "温润纸感，时光留白。",
-        "craft.lead": "纯无标题宣纸手记流、New York 衬线排版、100% 端侧离线语音转写，以及可一键导出的典藏杂志海报。",
+        "hero.kicker": "现已免费下载 · iOS & Android",
+        "hero.title": "私密、本地优先的个人记录",
+        "hero.lead": "始于 2011 年，2026 年重构回归。温润暖纸手记，文字、照片与语音都留在你的 iPhone、iPad 与 Android 设备上。",
+        "hero.req": "iOS 18.0+（iPhone 与 iPad）· Android（Google Play）",
+        "cta.appstore": "App Store 下载",
+        "cta.googleplay": "Google Play 下载",
+        "stories.title": "故事集，装订成册。",
+        "stories.lead": "将散落的记忆装订成 4 种温润纸面版式电子画册——漫游志、编年史、影集与随笔集，支持自定义封面与可互动足迹地图。免费版含 2 本，Pro 不限数量。",
+        "stories.s1.t": "漫游志与互动足迹地图",
+        "stories.s1.d": "将跨时间、跨城市的记录串联成纸质画册，在地图上按站重温每段旅程。",
+        "stories.s2.t": "四套温润纸面版式",
+        "stories.s2.d": "漫游志、编年史、影集、随笔集随心切换——免费版含 2 本，Pro 无限装订。",
+        "craft.title": "温润纸感，离线智能。",
+        "craft.lead": "纯无标题宣纸手记流、100% 离线语音转写与免费离线图片文字识别（OCR）；Pro 解锁离线语义与画面场景搜索，数据全程留在本地零上传。",
         "craft.p1.t": "无标题宣纸流",
-        "craft.p1.d": "去除繁琐表单噪音，专注文字、光影与原声本身。",
-        "craft.p2.t": "典藏杂志海报",
-        "craft.p2.d": "温润米纸、暖麻画卡、暗房炭墨三套收藏纸张与四款版式。",
-        "craft.p3.t": "端侧离线转写",
-        "craft.p3.d": "语音全程本地离线转为文字，附带静默地名与天气落款。",
+        "craft.p1.d": "去除繁琐表单噪音，支持照片、语音、置顶与专注阅读。",
+        "craft.p2.t": "离线转写与搜图",
+        "craft.p2.d": "免费端侧语音转写与照片 OCR，Pro 解锁离线语义与场景搜索。",
+        "craft.p3.t": "典藏杂志海报",
+        "craft.p3.d": "温润米纸、暖麻画卡、暗房炭墨与拼贴版式，一键保存或分享。",
+        "devices.title": "从手机，到折叠屏与平板。",
+        "devices.lead": "原生适配你的每一块屏幕——从手机与折叠屏外屏单手速记、iPhone Duo 与 Android 折叠屏沿中缝自适应分栏，到 iPad 与 Android 平板多栏杂志阅读和完整键盘快捷键。",
+        "devices.f1.t": "单手与折叠外屏",
+        "devices.f1.d": "手机与折叠屏外屏流畅单手记录，长按「+」唤起快捷拍照与录音球。",
+        "devices.f2.t": "折叠屏分栏与展开",
+        "devices.f2.d": "支持 iPhone Duo 与 Android 折叠屏半折分屏及展开双栏画册阅读。",
+        "devices.f3.t": "iPad 与 Android 平板",
+        "devices.f3.d": "宽裕多栏杂志排版、分屏多任务与完整键盘快捷键，写长文同样顺手。",
+        "devices.tab.kicker": "iPad 与 Android 平板",
+        "devices.tab.t": "像摊开一本纸书般从容。",
+        "devices.tab.d": "在 iPad 与 Android 平板上，左侧浏览时光流、右侧沉浸阅读整页手记或宽幅故事画册，支持分屏多任务与键盘快捷键。",
+        "devices.tab.p1.t": "双栏手记阅读",
+        "devices.tab.p1.d": "可折叠时间轴侧栏与满幅杂志单页并排，同步查看语音转写与落款。",
+        "devices.tab.p2.t": "宽幅故事画册",
+        "devices.tab.p2.d": "大画幅故事封面、互动足迹路线与图文章节，在平板上舒展呈现。",
         "tp.title": "时间与足迹。",
-        "tp.lead": "在无边框暖纸月历中回望每一天，或在清净的 Apple 地图上重走去过的远方。",
-        "tp.c1.t": "双栏暖纸月历",
-        "tp.c1.d": "陶土橙小圆点温柔标记记录日，大屏左右实时联动。",
-        "tp.c2.t": "宽屏足迹地图",
-        "tp.c2.d": "照片与声景图钉聚合，LifeNote Pro 支持虚线轨迹动画回放。",
+        "tp.lead": "在无边框暖纸月历中回望每一天，或在纯净的足迹地图上浏览照片、语音与文字图钉、切换列表视图，并在 Pro 中动态回放足迹轨迹。",
+        "tp.c1.t": "暖纸月历",
+        "tp.c1.d": "陶土橙小圆点温柔标记每个记录日，按事件当地时区与手记流联动呈现。",
+        "tp.c2.t": "纯净足迹地图",
+        "tp.c2.d": "支持照片、语音与文字图钉及列表视图，LifeNote Pro 支持动态足迹回放。",
         "plans.title": "免费可用，Pro 更深一层。",
-        "plans.lead": "核心日记功能永久免费。LifeNote Pro 为可选应用内购买，支持按月、按年或终生买断。具体价格以 App Store 当地显示为准。",
+        "plans.lead": "核心日记功能永久免费。LifeNote Pro 为可选应用内购买，支持按月、按年或终生买断。具体价格见 App Store 与 Google Play 当地页面。",
         "plans.free.label": "免费",
         "plans.free.title": "LifeNote 免费版",
-        "plans.free.note": "完整的私人日记，免费下载，长久可用。",
+        "plans.free.note": "完整的私人记录工具，免费下载，长久可用。",
         "plans.free.f1": "无标题手记，支持照片、视频与语音",
-        "plans.free.f2": "100% 端侧离线语音转写",
-        "plans.free.f3": "Face ID、Touch ID 与独立应用密码锁",
-        "plans.free.f4": "暖纸月历与足迹地图",
-        "plans.free.f5": "无损记忆库导出与导入，含 2011 年起的旧日记",
-        "plans.free.f6": "iPhone Duo 合盖、半折与展开的原生布局",
+        "plans.free.f2": "100% 离线端侧语音转写",
+        "plans.free.f3": "免费离线照片文字识别（OCR）",
+        "plans.free.f4": "生物识别与独立密码锁（Face ID / Touch ID / Android 生物识别）",
+        "plans.free.f5": "2 本故事集、暖纸月历与足迹地图",
+        "plans.free.f6": "永久免费 Open Vault v2 无损导出与导入",
         "plans.pro.label": "Pro",
         "plans.pro.title": "LifeNote Pro",
-        "plans.pro.note": "可选升级，解锁备份、回放与典藏海报主题。",
+        "plans.pro.note": "可选升级，解锁私有同步备份、无限故事集与离线语义搜索。",
         "plans.pro.f1": "包含免费版全部功能",
-        "plans.pro.f2": "私人 iCloud 备份与恢复，支持手动或自动",
-        "plans.pro.f3": "足迹地图轨迹动画回放",
-        "plans.pro.f4": "暖麻与暗房海报纸张，以及拼贴版式",
-        "plans.pro.f5": "Pro 购买支持家人共享",
-        "plans.pro.f6": "按年订阅含 14 天免费试用",
-        "plans.iap": "可通过按月、按年或终生买断的应用内购买升级。具体价格以 App Store 当地显示为准。",
-        "plans.founding": "创始 Pro：早期付费用户将自动获得创始 Pro，永久享有 Pro 权益。致敬一路以来的信任。",
-        "idx.title": "始于 2011 年，焕新回归。",
-        "idx.lead": "一位独立开发者打造的私人记忆底片库。",
+        "plans.pro.f2": "私有同步与备份（iOS 使用个人 iCloud；Android 使用个人 Google Drive AppData 或自选 SAF 文件夹，如 Syncthing / Nextcloud / USB）",
+        "plans.pro.f3": "无限故事集",
+        "plans.pro.f4": "离线语义与画面场景搜索",
+        "plans.pro.f5": "按范围导出 Memory Pack（按故事、标签或日期范围）",
+        "plans.pro.f6": "动态足迹回放，以及 Warm Linen、Darkroom 与 Collage 典藏海报主题",
+        "plans.pro.f7": "家人共享（iOS）· 按年订阅含 14 天免费试用",
+        "plans.iap": "可通过按月、按年或终生买断升级。具体价格见 App Store 与 Google Play 当地页面。",
+        "plans.founding": "创始 Pro：v4.1 之前的早期一次性购买用户将自动获得创始 Pro，永久享有 Pro 权益。感谢一路相伴。",
+        "idx.title": "为长久保存而生。",
+        "idx.lead": "2011 年诞生，2026 年重构回归。",
         "idx.r1.t": "本地优先隐私",
-        "idx.r1.d": "无账号、无广告、无追踪。日记保存在你的 iPhone 上；Pro 可选择备份到你自己的 iCloud。支持 Face ID 与独立应用密码锁。",
-        "idx.r2.t": "无损开放记忆库",
-        "idx.r2.d": "文字、原图、音频与地点信息随时一键无损导出/导入（AI-Ready），永久免费；2011 年起的旧日记无缝平滑迁移。",
+        "idx.r1.d": "无账号、无广告、无追踪。记录留在你的设备上；Pro 仅同步备份至你的个人 iCloud（iOS）或 Google Drive AppData / 自选 SAF 文件夹（Android），并由生物识别与独立密码锁守护。",
+        "idx.r2.t": "跨平台 Open Vault v2",
+        "idx.r2.d": "文字、原图、音频与地点信息随时一键无损导出/导入（AI-Ready），永久免费。支持在 iPhone、iPad 与 Android 之间无损迁移，并兼容 2011 年起的旧日记。",
         "idx.r3.t": "免费下载，可选 Pro",
-        "idx.r3.d": "LifeNote 4.1 现已免费下载，支持 6 种语言。可选 Pro 通过按月、按年或终生买断解锁 iCloud 备份、足迹回放与暖麻、暗房海报。",
+        "idx.r3.d": "现已于 iOS 与 Android 免费下载，支持 6 种语言。可选 Pro 解锁私有同步备份、无限故事集、离线语义搜索、按范围导出 Memory Pack、动态足迹回放与典藏海报主题。",
         "idx.r4.t": "创始 Pro 致敬",
-        "idx.r4.d": "所有 4.1 之前付费购买过本应用的用户，升级后自动识别，永久享有创始 Pro。",
+        "idx.r4.d": "v4.1 之前的早期一次性购买用户升级后自动识别，永久享有创始 Pro 权益。",
         "faq.title": "常见问题。",
-        "faq.lead": "隐私、创始 Pro、免费与 Pro 的区别，以及如何联系支持。",
+        "faq.lead": "隐私边界、跨平台迁移、创始 Pro、免费与 Pro 的区别，以及如何联系支持。",
         "faq.q1": "我的日记存在哪里？",
-        "faq.a1": "LifeNote 坚持本地优先。无账号、无广告、无追踪。日记保存在你的 iPhone 上；Pro 可选择备份到你自己的 iCloud，并以 Face ID 和独立密码锁保护。开发者不会收到你的日记内容。",
-        "faq.q2": "我在 4.1 之前付费购买过，现在会怎样？",
-        "faq.a2": "早期付费用户将自动成为创始 Pro，永久享有 Pro 权益，无需再次购买。",
-        "faq.q3": "免费版和 Pro 有什么区别？",
-        "faq.a3": "免费版包含日记、离线转写、密码锁、月历、足迹地图与无损记忆库。Pro 额外提供 iCloud 备份、足迹回放，以及暖麻与暗房海报。Pro 支持按月、按年或终生买断，具体价格以 App Store 当地显示为准。",
-        "faq.q4": "如何联系支持？",
-        "faq.a4": "请发送邮件至",
-        "faq.a4.p1": "。",
-        "faq.a4b": "也可阅读",
-        "faq.a4.p2": "。",
+        "faq.a1": "LifeNote 在 iOS 与 Android 上均坚持本地优先，无账号、无广告、无追踪。日记保存在你的设备上；Pro 可选同步备份至你的个人 iCloud（iPhone / iPad），或个人 Google Drive AppData 及自选 SAF 文件夹（如 Syncthing / Nextcloud / USB，Android）。开发者无法获取你的任何日记内容。",
+        "faq.q2": "iOS 和 Android 之间怎么同步或迁移？",
+        "faq.a2": "两端各自走独立的私有云通道（iOS / iPadOS 使用个人 iCloud；Android 使用个人 Google Drive AppData 或自选 SAF 文件夹）。如需在 iOS 与 Android 之间跨平台迁移或互导，可随时使用永久免费的 Open Vault v2 无损导出并导入完整记忆库。",
+        "faq.q3": "我在 v4.1 之前购买过 LifeNote，现在会怎样？",
+        "faq.a3": "v4.1 之前的早期一次性购买用户将自动成为创始 Pro，永久享有 Pro 权益，无需再次购买。",
+        "faq.q4": "免费版和 Pro 有什么区别？",
+        "faq.a4": "免费版包含无标题日记、离线语音转写、离线照片 OCR、生物识别与独立密码锁、2 本故事集、日历、足迹地图以及永久免费的 Open Vault v2。Pro 额外提供私有同步与备份、无限故事集、离线语义与场景搜索、按范围导出 Memory Pack、动态足迹回放，以及 Warm Linen、Darkroom 与 Collage 海报主题。具体价格见 App Store 与 Google Play 当地页面。",
+        "faq.q5": "如何联系支持？",
+        "faq.a5": "请发送邮件至",
+        "faq.a5.p1": "。",
+        "faq.a5b": "也可阅读",
+        "faq.a5.sep": "、",
+        "faq.a5.and": "与",
+        "faq.a5.p2": "。",
         "foot.store": "App Store",
+        "foot.play": "Google Play",
         "foot.support": "支持邮箱",
-        "foot.privacy": "隐私政策",
-        "foot.eula": "Apple 标准条款",
+        "foot.privacyIos": "隐私政策（iOS）",
+        "foot.privacyAndroid": "隐私政策（Android）",
+        "foot.terms": "使用条款",
         "foot.copy": "© 2011–2026 Toby Ye",
         "alt.heroPoster": "阳光木桌上的 LifeNote 暖纸日记",
-        "alt.duoHero": "LifeNote 4.1 在 iPhone Duo 合盖、半折与完全展开三种形态下的界面",
+        "alt.storyTravel": "LifeNote 漫游志故事页与互动足迹地图",
+        "alt.storiesShelf": "LifeNote 故事集书架与四套纸面版式",
         "alt.journal": "无标题宣纸手记流",
         "alt.poster": "典藏杂志海报工作室",
-        "alt.voice": "离线语音转写与静默落款",
-        "alt.calendar": "iPhone Duo 上的双栏暖纸月历",
-        "alt.map": "iPhone Duo 上的宽屏足迹地图",
+        "alt.voice": "离线语音转写与可检索手记详情页",
+        "alt.duoHero": "LifeNote 在折叠屏合盖、半折与展开三种形态下的界面",
+        "alt.ipadSplit": "平板端双栏暖纸杂志阅读布局",
+        "alt.ipadStory": "平板端宽幅漫游志故事与互动足迹地图",
+        "alt.calendar": "暖纸月历与手记流联动界面",
+        "alt.map": "纯净足迹地图与照片、语音、文字图钉",
         "alt.lightbox": "全分辨率预览"
       },
       "zh-Hant": {
-        "meta.title": "LifeNote 4.1 — 本機優先的私人日記",
-        "meta.desc": "現已免費下載。本機優先的 iOS 私人日記 App。始於 2011 年，煥新回歸。",
-        "nav.duo": "iPhone Duo",
-        "nav.craft": "暖紙美學",
+        "meta.title": "LifeNote — 私密、本機優先的個人記錄",
+        "meta.desc": "現已免費下載，支援 iPhone、iPad 與 Android。始於 2011 年，2026 年重構回歸的暖紙私人手記。",
+        "nav.stories": "故事集",
+        "nav.craft": "暖紙與離線智慧",
+        "nav.devices": "摺疊螢幕與平板",
         "nav.plans": "免費與 Pro",
         "nav.faq": "常見問題",
         "nav.download": "下載",
         "ui.swipeScreens": "← 左右滑動畫面 · 輕點放大 →",
-        "hero.kicker": "現已免費下載",
-        "hero.title": "本機優先的 iOS 私人日記",
-        "hero.lead": "始於 2011 年，煥新回歸。溫潤暖紙手記，文字、照片與語音都留在你的 iPhone 上。",
-        "hero.req": "適用於 iPhone · 需要 iOS 18.0 或以上版本",
-        "cta.download": "前往 App Store 下載",
-        "duo.title": "一摺一展，皆成畫冊。",
-        "duo.lead": "專為 iPhone Duo 打造的原生三形態設計——闔上單手速記、半開沿中縫 50/50 分欄、完全展開進入雙欄雜誌閱讀。",
-        "duo.f1.t": "闔上 · 5.4\" 外螢幕",
-        "duo.f1.d": "垂直液態玻璃側邊 Dock 與長按「+」懸浮拍照／錄音球。",
-        "duo.f2.t": "半開 · 摺角分屏",
-        "duo.f2.d": "讀取 iOS 原生摺痕保留區，自然沿中縫精準 50/50 分欄。",
-        "duo.f3.t": "完全展開 · 7.6\" 雙欄",
-        "duo.f3.d": "左側時光流、右側滿幅雜誌單頁，支援順暢垂直翻頁。",
-        "craft.title": "溫潤紙感，時光留白。",
-        "craft.lead": "純無標題宣紙手記流、New York 襯線排版、100% 裝置端離線語音轉寫，以及可一鍵匯出的典藏雜誌海報。",
+        "hero.kicker": "現已免費下載 · iOS & Android",
+        "hero.title": "私密、本機優先的個人記錄",
+        "hero.lead": "始於 2011 年，2026 年重構回歸。溫潤暖紙手記，文字、相片與語音都留在你的 iPhone、iPad 與 Android 裝置上。",
+        "hero.req": "iOS 18.0+（iPhone 與 iPad）· Android（Google Play）",
+        "cta.appstore": "App Store 下載",
+        "cta.googleplay": "Google Play 下載",
+        "stories.title": "故事集，裝訂成冊。",
+        "stories.lead": "將散落的記憶裝訂成 4 種溫潤紙面版式電子畫冊——漫遊誌、編年史、影集與隨筆集，支援自訂封面與可互動足跡地圖。免費版含 2 本，Pro 不限數量。",
+        "stories.s1.t": "漫遊誌與互動足跡地圖",
+        "stories.s1.d": "將跨時間、跨城市的記錄串聯成紙質畫冊，在地圖上按站重溫每段旅程。",
+        "stories.s2.t": "四套溫潤紙面版式",
+        "stories.s2.d": "漫遊誌、編年史、影集、隨筆集隨心切換——免費版含 2 本，Pro 無限裝訂。",
+        "craft.title": "溫潤紙感，離線智慧。",
+        "craft.lead": "純無標題宣紙手記流、100% 離線語音轉寫與免費離線圖片文字辨識（OCR）；Pro 解鎖離線語意與畫面場景搜尋，資料全程留在本機零上傳。",
         "craft.p1.t": "無標題宣紙流",
-        "craft.p1.d": "去除繁瑣表單噪音，專注文字、光影與原聲本身。",
-        "craft.p2.t": "典藏雜誌海報",
-        "craft.p2.d": "溫潤米紙、暖麻畫卡、暗房炭墨三套收藏紙張與四款版式。",
-        "craft.p3.t": "裝置端離線轉寫",
-        "craft.p3.d": "語音全程在本機離線轉為文字，附帶靜默地名與天氣落款。",
+        "craft.p1.d": "去除繁瑣表單噪音，支援相片、語音、置頂與專注閱讀。",
+        "craft.p2.t": "離線轉寫與搜圖",
+        "craft.p2.d": "免費裝置端語音轉寫與相片 OCR，Pro 解鎖離線語意與場景搜尋。",
+        "craft.p3.t": "典藏雜誌海報",
+        "craft.p3.d": "溫潤米紙、暖麻畫卡、暗房炭墨與拼貼版式，一鍵儲存或分享。",
+        "devices.title": "從手機，到摺疊螢幕與平板。",
+        "devices.lead": "原生適配你的每一塊螢幕——從手機與摺疊螢幕外屏單手速記、iPhone Duo 與 Android 摺疊螢幕沿中縫自適應分欄，到 iPad 與 Android 平板多欄雜誌閱讀和完整鍵盤快速鍵。",
+        "devices.f1.t": "單手與摺疊外屏",
+        "devices.f1.d": "手機與摺疊螢幕外屏流暢單手記錄，長按「+」喚起快捷拍照與錄音球。",
+        "devices.f2.t": "摺疊螢幕分欄與展開",
+        "devices.f2.d": "支援 iPhone Duo 與 Android 摺疊螢幕半折分屏及展開雙欄畫冊閱讀。",
+        "devices.f3.t": "iPad 與 Android 平板",
+        "devices.f3.d": "寬裕多欄雜誌排版、分割畫面多工與完整鍵盤快速鍵，寫長文同樣順手。",
+        "devices.tab.kicker": "iPad 與 Android 平板",
+        "devices.tab.t": "像攤開一本紙書般從容。",
+        "devices.tab.d": "在 iPad 與 Android 平板上，左側瀏覽時光流、右側沉浸閱讀整頁手記或寬幅故事畫冊，支援分割畫面多工與鍵盤快速鍵。",
+        "devices.tab.p1.t": "雙欄手記閱讀",
+        "devices.tab.p1.d": "可摺疊時間軸側欄與滿幅雜誌單頁並排，同步查看語音轉寫與落款。",
+        "devices.tab.p2.t": "寬幅故事畫冊",
+        "devices.tab.p2.d": "大畫幅故事封面、互動足跡路線與圖文章節，在平板上舒展呈現。",
         "tp.title": "時間與足跡。",
-        "tp.lead": "在無邊框暖紙月曆中回望每一天，或在清靜的 Apple 地圖上重走去過的遠方。",
-        "tp.c1.t": "雙欄暖紙月曆",
-        "tp.c1.d": "陶土橙小圓點溫柔標記記錄日，大螢幕左右即時連動。",
-        "tp.c2.t": "寬螢幕足跡地圖",
-        "tp.c2.d": "照片與聲景圖釘聚合，LifeNote Pro 支援虛線軌跡動畫回放。",
+        "tp.lead": "在無邊框暖紙月曆中回望每一天，或在純淨的足跡地圖上瀏覽相片、語音與文字圖釘、切換列表檢視，並在 Pro 中動態回放足跡軌跡。",
+        "tp.c1.t": "暖紙月曆",
+        "tp.c1.d": "陶土橙小圓點溫柔標記每個記錄日，按事件當地時區與手記流聯動呈現。",
+        "tp.c2.t": "純淨足跡地圖",
+        "tp.c2.d": "支援相片、語音與文字圖釘及列表檢視，LifeNote Pro 支援動態足跡回放。",
         "plans.title": "免費可用，Pro 更深一層。",
-        "plans.lead": "核心日記功能永久免費。LifeNote Pro 為可選 App 內購買，支援按月、按年或終身買斷。實際價格以 App Store 當地顯示為準。",
+        "plans.lead": "核心日記功能永久免費。LifeNote Pro 為可選 App 內購買，支援按月、按年或終身買斷。實際價格見 App Store 與 Google Play 當地頁面。",
         "plans.free.label": "免費",
         "plans.free.title": "LifeNote 免費版",
-        "plans.free.note": "完整的私人日記，免費下載，長久可用。",
-        "plans.free.f1": "無標題手記，支援照片、影片與語音",
-        "plans.free.f2": "100% 裝置端離線語音轉寫",
-        "plans.free.f3": "Face ID、Touch ID 與獨立 App 密碼鎖",
-        "plans.free.f4": "暖紙月曆與足跡地圖",
-        "plans.free.f5": "無損記憶庫匯出與匯入，含 2011 年起的舊日記",
-        "plans.free.f6": "iPhone Duo 闔上、半開與展開的原生佈局",
+        "plans.free.note": "完整的私人記錄工具，免費下載，長久可用。",
+        "plans.free.f1": "無標題手記，支援相片、影片與語音",
+        "plans.free.f2": "100% 離線裝置端語音轉寫",
+        "plans.free.f3": "免費離線相片文字辨識（OCR）",
+        "plans.free.f4": "生物辨識與獨立密碼鎖（Face ID / Touch ID / Android 生物辨識）",
+        "plans.free.f5": "2 本故事集、暖紙月曆與足跡地圖",
+        "plans.free.f6": "永久免費 Open Vault v2 無損匯出與匯入",
         "plans.pro.label": "Pro",
         "plans.pro.title": "LifeNote Pro",
-        "plans.pro.note": "可選升級，解鎖備份、回放與典藏海報主題。",
+        "plans.pro.note": "可選升級，解鎖私有同步備份、無限故事集與離線語意搜尋。",
         "plans.pro.f1": "包含免費版全部功能",
-        "plans.pro.f2": "私人 iCloud 備份與回復，支援手動或自動",
-        "plans.pro.f3": "足跡地圖軌跡動畫回放",
-        "plans.pro.f4": "暖麻與暗房海報紙張，以及拼貼版式",
-        "plans.pro.f5": "Pro 購買支援家人共享",
-        "plans.pro.f6": "按年訂閱含 14 天免費試用",
-        "plans.iap": "可透過按月、按年或終身買斷的 App 內購買升級。實際價格以 App Store 當地顯示為準。",
-        "plans.founding": "創始 Pro：早期付費用戶將自動獲得創始 Pro，永久保有 Pro 權益。致敬一路以來的信任。",
-        "idx.title": "始於 2011 年，煥新回歸。",
-        "idx.lead": "一位獨立開發者打造的私人記憶底片庫。",
+        "plans.pro.f2": "私有同步與備份（iOS 使用個人 iCloud；Android 使用個人 Google Drive AppData 或自選 SAF 資料夾，如 Syncthing / Nextcloud / USB）",
+        "plans.pro.f3": "無限故事集",
+        "plans.pro.f4": "離線語意與畫面場景搜尋",
+        "plans.pro.f5": "按範圍匯出 Memory Pack（按故事、標籤或日期範圍）",
+        "plans.pro.f6": "動態足跡回放，以及 Warm Linen、Darkroom 與 Collage 典藏海報主題",
+        "plans.pro.f7": "家人共享（iOS）· 按年訂閱含 14 天免費試用",
+        "plans.iap": "可透過按月、按年或終身買斷升級。實際價格見 App Store 與 Google Play 當地頁面。",
+        "plans.founding": "創始 Pro：v4.1 之前的早期一次性購買用戶將自動獲得創始 Pro，永久享有 Pro 權益。感謝一路相伴。",
+        "idx.title": "為長久保存而生。",
+        "idx.lead": "2011 年誕生，2026 年重構回歸。",
         "idx.r1.t": "本機優先隱私",
-        "idx.r1.d": "無帳號、無廣告、無追蹤。日記保存在你的 iPhone 上；Pro 可選擇備份至你自己的 iCloud。支援 Face ID 與獨立 App 密碼鎖。",
-        "idx.r2.t": "無損開放記憶庫",
-        "idx.r2.d": "文字、原圖、音訊與地點資訊隨時一鍵無損匯出／匯入（AI-Ready），永久免費；2011 年起的舊日記無縫平滑遷移。",
+        "idx.r1.d": "無帳號、無廣告、無追蹤。記錄留在你的裝置上；Pro 僅同步備份至你的個人 iCloud（iOS）或 Google Drive AppData / 自選 SAF 資料夾（Android），並由生物辨識與獨立密碼鎖守護。",
+        "idx.r2.t": "跨平台 Open Vault v2",
+        "idx.r2.d": "文字、原圖、音訊與地點資訊隨時一鍵無損匯出／匯入（AI-Ready），永久免費。支援在 iPhone、iPad 與 Android 之間無損遷移，並相容 2011 年起的舊日記。",
         "idx.r3.t": "免費下載，可選 Pro",
-        "idx.r3.d": "LifeNote 4.1 現已免費下載，支援 6 種語言。可選 Pro 透過按月、按年或終身買斷解鎖 iCloud 備份、足跡回放與暖麻、暗房海報。",
+        "idx.r3.d": "現已於 iOS 與 Android 免費下載，支援 6 種語言。可選 Pro 解鎖私有同步備份、無限故事集、離線語意搜尋、按範圍匯出 Memory Pack、動態足跡回放與典藏海報主題。",
         "idx.r4.t": "創始 Pro 致敬",
-        "idx.r4.d": "所有 4.1 之前付費購買過本 App 的用戶，升級後自動識別，永久保有創始 Pro。",
+        "idx.r4.d": "v4.1 之前的早期一次性購買用戶升級後自動識別，永久享有創始 Pro 權益。",
         "faq.title": "常見問題。",
-        "faq.lead": "隱私、創始 Pro、免費與 Pro 的差異，以及如何聯絡支援。",
+        "faq.lead": "隱私邊界、跨平台遷移、創始 Pro、免費與 Pro 的差異，以及如何聯絡支援。",
         "faq.q1": "我的日記存在哪裡？",
-        "faq.a1": "LifeNote 堅持本機優先。無帳號、無廣告、無追蹤。日記保存在你的 iPhone 上；Pro 可選擇備份至你自己的 iCloud，並以 Face ID 和獨立密碼鎖保護。開發者不會收到你的日記內容。",
-        "faq.q2": "我在 4.1 之前付費購買過，現在會怎樣？",
-        "faq.a2": "早期付費用戶將自動成為創始 Pro，永久保有 Pro 權益，無需再次購買。",
-        "faq.q3": "免費版和 Pro 有什麼差異？",
-        "faq.a3": "免費版包含日記、離線轉寫、密碼鎖、月曆、足跡地圖與無損記憶庫。Pro 額外提供 iCloud 備份、足跡回放，以及暖麻與暗房海報。Pro 支援按月、按年或終身買斷，實際價格以 App Store 當地顯示為準。",
-        "faq.q4": "如何聯絡支援？",
-        "faq.a4": "請寄信至",
-        "faq.a4.p1": "。",
-        "faq.a4b": "也可閱讀",
-        "faq.a4.p2": "。",
+        "faq.a1": "LifeNote 在 iOS 與 Android 上均堅持本機優先，無帳號、無廣告、無追蹤。日記保存在你的裝置上；Pro 可選同步備份至你的個人 iCloud（iPhone / iPad），或個人 Google Drive AppData 及自選 SAF 資料夾（如 Syncthing / Nextcloud / USB，Android）。開發者無法取得你的任何日記內容。",
+        "faq.q2": "iOS 和 Android 之間怎麼同步或遷移？",
+        "faq.a2": "兩端各自走獨立的私有雲通道（iOS / iPadOS 使用個人 iCloud；Android 使用個人 Google Drive AppData 或自選 SAF 資料夾）。如需在 iOS 與 Android 之間跨平台遷移或互導，可隨時使用永久免費的 Open Vault v2 無損匯出並匯入完整記憶庫。",
+        "faq.q3": "我在 v4.1 之前購買過 LifeNote，現在會怎樣？",
+        "faq.a3": "v4.1 之前的早期一次性購買用戶將自動成為創始 Pro，永久享有 Pro 權益，無需再次購買。",
+        "faq.q4": "免費版和 Pro 有什麼差異？",
+        "faq.a4": "免費版包含無標題日記、離線語音轉寫、離線相片 OCR、生物辨識與獨立密碼鎖、2 本故事集、月曆、足跡地圖以及永久免費的 Open Vault v2。Pro 額外提供私有同步與備份、無限故事集、離線語意與場景搜尋、按範圍匯出 Memory Pack、動態足跡回放，以及 Warm Linen、Darkroom 與 Collage 海報主題。實際價格見 App Store 與 Google Play 當地頁面。",
+        "faq.q5": "如何聯絡支援？",
+        "faq.a5": "請寄信至",
+        "faq.a5.p1": "。",
+        "faq.a5b": "也可閱讀",
+        "faq.a5.sep": "、",
+        "faq.a5.and": "與",
+        "faq.a5.p2": "。",
         "foot.store": "App Store",
+        "foot.play": "Google Play",
         "foot.support": "支援信箱",
-        "foot.privacy": "隱私權政策",
-        "foot.eula": "Apple 標準條款",
+        "foot.privacyIos": "隱私權政策（iOS）",
+        "foot.privacyAndroid": "隱私權政策（Android）",
+        "foot.terms": "使用條款",
         "foot.copy": "© 2011–2026 Toby Ye",
         "alt.heroPoster": "陽光木桌上的 LifeNote 暖紙日記",
-        "alt.duoHero": "LifeNote 4.1 在 iPhone Duo 闔上、半開與完全展開三種形態下的介面",
+        "alt.storyTravel": "LifeNote 漫遊誌故事頁與互動足跡地圖",
+        "alt.storiesShelf": "LifeNote 故事集書架與四套紙面版式",
         "alt.journal": "無標題宣紙手記流",
         "alt.poster": "典藏雜誌海報工作室",
-        "alt.voice": "離線語音轉寫與靜默落款",
-        "alt.calendar": "iPhone Duo 上的雙欄暖紙月曆",
-        "alt.map": "iPhone Duo 上的寬螢幕足跡地圖",
+        "alt.voice": "離線語音轉寫與可檢索手記詳情頁",
+        "alt.duoHero": "LifeNote 在摺疊螢幕闔上、半開與展開三種形態下的介面",
+        "alt.ipadSplit": "平板端雙欄暖紙雜誌閱讀佈局",
+        "alt.ipadStory": "平板端寬幅漫遊誌故事與互動足跡地圖",
+        "alt.calendar": "暖紙月曆與手記流聯動介面",
+        "alt.map": "純淨足跡地圖與相片、語音、文字圖釘",
         "alt.lightbox": "全解析度預覽"
       }
     };
@@ -1589,11 +1876,10 @@
         btn.setAttribute("aria-pressed", btn.getAttribute("data-lang") === lang ? "true" : "false");
       });
 
-      const art = lang === "en" ? "en" : "zh";
-      heroDuoImg.src = "assets/hero-duo-" + art + ".jpg";
-      heroDuoMobileSrc.srcset = "assets/hero-duo-mobile-" + art + ".jpg";
+      heroDuoImg.src = "assets/hero-duo-" + lang + ".jpg";
+      heroDuoMobileSrc.srcset = "assets/hero-duo-mobile-" + lang + ".jpg";
       document.querySelectorAll("[data-lang-shot]").forEach(el => {
-        const src = "assets/" + el.getAttribute("data-lang-shot") + "-" + art + ".jpg";
+        const src = "assets/" + el.getAttribute("data-lang-shot") + "-" + lang + ".jpg";
         if (el.tagName === "IMG") el.src = src;
         if (el.hasAttribute("data-lightbox-src")) el.setAttribute("data-lightbox-src", src);
       });
@@ -1601,7 +1887,7 @@
         if (lightboxImg.dataset.from === "hero") {
           lightboxImg.src = heroDuoImg.currentSrc || heroDuoImg.getAttribute("src");
         } else {
-          lightboxImg.src = "assets/" + lightboxImg.dataset.from + "-" + art + ".jpg";
+          lightboxImg.src = "assets/" + lightboxImg.dataset.from + "-" + lang + ".jpg";
         }
       }
 
@@ -1614,7 +1900,8 @@
       btn.addEventListener("click", () => applyLang(btn.getAttribute("data-lang"), true));
     });
 
-    applyLang(readStoredLang() || detectBrowserLang(), false);
+    const urlLang = new URLSearchParams(window.location.search).get("lang");
+    applyLang((urlLang && i18n[urlLang]) ? urlLang : (readStoredLang() || detectBrowserLang()), false);
   </script>
 </body>
 </html>
